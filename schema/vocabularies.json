@@ -322,6 +322,13 @@
       "title": "Eva"
     },
     {
+      "id": "everrouter",
+      "title": "EverRouter",
+      "category": "chemistry",
+      "homepage": "https://everrouter.quantabricks.xyz",
+      "description": "Curated molecular design endpoints (protein folding & ensembles, binder design, GPU GNINA docking, OpenMM/orb-mol MD, retrosynthesis, OpenADMET, CSP, OCR, and read-only wet-lab sourcing) via QuantaBricks EverRouter."
+    },
+    {
       "id": "expression-atlas",
       "title": "EMBL-EBI Expression Atlas",
       "category": "expression",
@@ -2213,169 +2220,514 @@
       "id": "alphafold2",
       "title": "AlphaFold 2",
       "task": "structure prediction",
-      "description": "Predicts protein structures from sequence."
+      "description": "Predicts protein structures from sequence.",
+      "display": {
+        "en": {
+          "summary": "Predict monomer and multimer protein 3D structures with high accuracy.",
+          "description": "High-accuracy protein monomer and multimer 3D structure prediction using evolutionary alignments, with per-residue pLDDT and PAE confidence."
+        },
+        "zh": {
+          "summary": "高精度预测蛋白单体与多聚体的 3D 折叠结构",
+          "description": "输入蛋白单体或多聚体序列，结合多序列比对预测高精度三维结构，并输出逐残基 pLDDT 置信度。"
+        }
+      }
     },
     {
       "id": "alphafold3",
       "title": "AlphaFold 3",
       "task": "structure prediction",
-      "description": "Predicts structures of complexes of proteins, nucleic acids and ligands."
+      "description": "Predicts structures of complexes of proteins, nucleic acids and ligands.",
+      "display": {
+        "en": {
+          "summary": "Predict 3D interaction structures across proteins, DNA/RNA, ions, and ligands.",
+          "description": "Diffusion-based biomolecular interaction structure predictor across proteins, nucleic acids, ions, covalent modifications, and small-molecule ligands."
+        },
+        "zh": {
+          "summary": "预测蛋白、核酸、离子与配体的 3D 互作结构（扩散模型）",
+          "description": "输入蛋白、DNA/RNA、金属离子或小分子配体，基于扩散生成框架预测多分子互作三维复合物结构。"
+        }
+      }
     },
     {
       "id": "alphagenome",
-      "title": "Alphagenome"
+      "title": "Alphagenome",
+      "description": "Google DeepMind regulatory genomics model that scores how coding and non-coding DNA variants affect RNA expression, splicing, chromatin accessibility, and transcription factor binding.",
+      "display": {
+        "en": {
+          "summary": "Predict how DNA variants alter gene expression, splicing, and chromatin.",
+          "description": "Google DeepMind regulatory genomics model that scores how coding and non-coding DNA variants affect RNA expression, splicing, chromatin accessibility, and transcription factor binding."
+        },
+        "zh": {
+          "summary": "预测 DNA 变异对基因表达、剪接与染色质调控的影响",
+          "description": "输入基因组位点或变异，预测非编码与编码变异对 RNA 表达、剪接、染色质开放性及转录因子结合的多模态调控效应。"
+        }
+      }
     },
     {
       "id": "biot5",
-      "title": "Biot5"
+      "title": "Biot5",
+      "description": "Bio-chemical text-and-structure language model bridging molecules, protein sequences, and natural language for text-guided molecule editing, IUPAC naming, and function or localization prediction.",
+      "display": {
+        "en": {
+          "summary": "Cross-modal AI for molecule editing, IUPAC naming, and protein function.",
+          "description": "Bio-chemical text-and-structure language model bridging molecules, protein sequences, and natural language for text-guided molecule editing, IUPAC naming, and function or localization prediction."
+        },
+        "zh": {
+          "summary": "跨模态分子与蛋白大模型：文本改分子、查命名与预测功能",
+          "description": "打通化学结构、蛋白序列与自然语言的生物化学多模态模型，支持按文本指令优化分子、识别 IUPAC 名称及预测蛋白功能与亚细胞定位。"
+        }
+      }
     },
     {
       "id": "boltz-2",
       "title": "Boltz-2",
       "task": "structure and affinity prediction",
-      "description": "Predicts biomolecular complex structures and binding affinity."
+      "description": "Predicts biomolecular complex structures and binding affinity.",
+      "display": {
+        "en": {
+          "summary": "Predict 3D complex structures and small-molecule binding affinity together.",
+          "description": "Jointly models biomolecular complex 3D structures and small-molecule binding affinities, helping prioritize hits before synthesis."
+        },
+        "zh": {
+          "summary": "联合预测复合物 3D 结构与小分子结合亲和力",
+          "description": "同时预测蛋白-核酸-小分子复合物三维结构及小分子结合亲和力，用于先导化合物筛选与排序。"
+        }
+      }
     },
     {
       "id": "boltzgen",
-      "title": "Boltzgen"
+      "title": "Boltzgen",
+      "description": "All-atom generative diffusion model that co-designs protein backbones and side chains directly around small-molecule ligands, binding pockets, or target interfaces.",
+      "display": {
+        "en": {
+          "summary": "All-atom diffusion model for designing proteins around ligands and targets.",
+          "description": "All-atom generative diffusion model that co-designs protein backbones and side chains directly around small-molecule ligands, binding pockets, or target interfaces."
+        },
+        "zh": {
+          "summary": "全原子扩散模型，围绕配体或靶点协同设计蛋白骨架与侧链",
+          "description": "支持全原子级扩散生成，无需分步逆折叠，直接围绕小分子配体或目标蛋白界面协同生成蛋白骨架与侧链构象。"
+        }
+      }
     },
     {
       "id": "borzoi",
       "title": "Borzoi",
       "task": "expression from sequence",
-      "description": "Predicts gene expression and chromatin tracks from DNA sequence."
+      "description": "Predicts gene expression and chromatin tracks from DNA sequence.",
+      "display": {
+        "en": {
+          "summary": "Predict cell-type RNA expression and splicing directly from DNA sequence.",
+          "description": "Long-range sequence-to-expression regulatory model predicting cell-type-specific RNA-seq coverage, transcription, and splicing variant effects."
+        },
+        "zh": {
+          "summary": "从 DNA 序列预测不同细胞类型的基因表达与剪接",
+          "description": "输入长程基因组序列或 VCF 变异，预测细胞类型特异性的 RNA-seq 表达水平与可变剪接信号变化。"
+        }
+      }
     },
     {
       "id": "chai-1",
       "title": "Chai-1",
       "task": "structure prediction",
-      "description": "Predicts structures of proteins, nucleic acids and small-molecule complexes."
+      "description": "Predicts structures of proteins, nucleic acids and small-molecule complexes.",
+      "display": {
+        "en": {
+          "summary": "Unified 3D structure prediction for proteins, ligands, and nucleic acids.",
+          "description": "Multi-modal foundation model for unified protein, small-molecule, and nucleic acid complex prediction with optional experimental restraint guidance."
+        },
+        "zh": {
+          "summary": "统一预测蛋白、小分子与核酸复合物的 3D 结构",
+          "description": "支持蛋白、小分子配体与核酸的多模态复合物三维建模，并可结合实验距离约束提高预测准确度。"
+        }
+      }
     },
     {
       "id": "codefp",
-      "title": "Codefp"
+      "title": "Codefp",
+      "description": "Function-guided generative protein model that designs novel amino acid sequences conditioned on target Gene Ontology (GO) functional terms.",
+      "display": {
+        "en": {
+          "summary": "Generate de novo protein sequences conditioned on Gene Ontology functions.",
+          "description": "Function-guided generative protein model that designs novel amino acid sequences conditioned on target Gene Ontology (GO) functional terms."
+        },
+        "zh": {
+          "summary": "按指定 GO 功能标签从头生成目标功能蛋白序列",
+          "description": "输入期望的 Gene Ontology（GO）生物功能标签，条件生成满足特定功能约束的全新氨基酸序列。"
+        }
+      }
     },
     {
       "id": "diffdock",
       "title": "DiffDock",
       "task": "molecular docking",
-      "description": "Docks small molecules into protein structures."
+      "description": "Docks small molecules into protein structures.",
+      "display": {
+        "en": {
+          "summary": "Predict 3D binding poses of small molecules on protein targets (blind/pocket).",
+          "description": "Diffusion-based molecular docking for small-molecule ligands against protein receptors, supporting blind whole-protein search and pocket sampling."
+        },
+        "zh": {
+          "summary": "预测小分子在蛋白靶点上的 3D 结合姿态（支持盲对接）",
+          "description": "输入蛋白受体与小分子配体，预测三维结合姿态并输出置信度打分，支持未知结合位点盲对接及指定口袋采样。"
+        }
+      }
     },
     {
       "id": "esm2",
       "title": "ESM-2",
       "task": "protein language model",
-      "description": "Protein language model for embeddings and variant effects."
+      "description": "Protein language model for embeddings and variant effects.",
+      "display": {
+        "en": {
+          "summary": "Score protein variant effects and extract sequence embeddings at scale.",
+          "description": "Evolutionary-scale protein language model providing per-residue embeddings, sequence fitness scoring, and zero-shot variant effect prediction."
+        },
+        "zh": {
+          "summary": "评估蛋白突变效应并提取序列进化特征向量",
+          "description": "基于大规模蛋白语言模型提取残基级表征嵌入，预测零样本氨基酸突变效应并为序列适应度打分。"
+        }
+      }
     },
     {
       "id": "esmc",
       "title": "ESM C",
       "task": "protein language model",
-      "description": "ESM Cambrian protein language model for embeddings."
+      "description": "ESM Cambrian protein language model for embeddings.",
+      "display": {
+        "en": {
+          "summary": "Next-gen protein language model for embeddings, contacts, and mutations.",
+          "description": "Next-generation ESM Cambrian protein language model delivering stronger per-residue representations, contact prediction, and zero-shot mutation effect scoring than ESM-2."
+        },
+        "zh": {
+          "summary": "新一代蛋白语言模型，用于序列特征提取与突变效应打分",
+          "description": "ESM-2 的新一代升级蛋白语言模型，提供更高精度的残基级表征嵌入、残基接触预测与零样本突变效应评分。"
+        }
+      }
     },
     {
       "id": "esmfold",
       "title": "ESMFold",
       "task": "structure prediction",
-      "description": "Fast single-sequence protein structure prediction."
+      "description": "Fast single-sequence protein structure prediction.",
+      "display": {
+        "en": {
+          "summary": "Fast protein 3D structure prediction from a single sequence without MSA.",
+          "description": "Single-sequence, MSA-free protein 3D structure prediction powered by the ESM-2 language model—ideal for fast screening or orphan proteins."
+        },
+        "zh": {
+          "summary": "免多序列比对，单条序列快速预测蛋白 3D 结构",
+          "description": "无需耗时检索 MSA 多序列比对，直接从单条氨基酸序列快速生成 3D 结构，适合高通量初筛或孤儿蛋白。"
+        }
+      }
     },
     {
       "id": "esmfold2",
       "title": "ESMFold2",
       "task": "structure prediction",
-      "description": "Protein structure prediction from the ESM family."
+      "description": "Protein structure prediction from the ESM family.",
+      "display": {
+        "en": {
+          "summary": "All-atom co-folding for proteins, DNA/RNA, and ligands (single or MSA).",
+          "description": "Biohub all-atom biomolecular structure predictor supporting proteins, DNA, RNA, ligands, and modified residues in both fast single-sequence and MSA-assisted modes."
+        },
+        "zh": {
+          "summary": "全原子预测蛋白、核酸与配体复合物（支持单序列和 MSA）",
+          "description": "Biohub 新一代全原子复合物折叠模型，支持蛋白、DNA/RNA、小分子配体与修饰残基，兼顾单序列高速推理与 MSA 高精度模式。"
+        }
+      }
     },
     {
       "id": "evo2",
       "title": "Evo 2",
       "task": "DNA language model",
-      "description": "DNA language model for sequence scoring and generation."
+      "description": "DNA language model for sequence scoring and generation.",
+      "display": {
+        "en": {
+          "summary": "Long-context DNA/RNA sequence modeling and variant pathogenicity scoring.",
+          "description": "Long-context genomic foundation model supporting DNA/RNA sequence design, regulatory element analysis, and zero-shot variant pathogenicity scoring."
+        },
+        "zh": {
+          "summary": "长上下文 DNA/RNA 序列设计及变异致病性预测",
+          "description": "覆盖跨物种基因组序列的超长上下文基础模型，可用于 DNA/RNA 序列生成、调控元件分析与变异致病性评估。"
+        }
+      }
     },
     {
       "id": "gears",
-      "title": "Gears"
+      "title": "Gears",
+      "description": "Graph-based virtual-cell perturbation model predicting single-cell transcriptional responses to single or multi-gene CRISPR knockouts and activations, including unseen gene combinations.",
+      "display": {
+        "en": {
+          "summary": "Predict single-cell gene expression responses to CRISPR perturbations.",
+          "description": "Graph-based virtual-cell perturbation model predicting single-cell transcriptional responses to single or multi-gene CRISPR knockouts and activations, including unseen gene combinations."
+        },
+        "zh": {
+          "summary": "预测单细胞在 CRISPR 基因敲除或激活后的转录组变化",
+          "description": "基于基因共表达与本体知识图的虚拟细胞扰动模型，预测单基因及多基因 CRISPR 扰动（含未见过组合）后的单细胞表达响应。"
+        }
+      }
     },
     {
       "id": "geneformer",
-      "title": "Geneformer"
+      "title": "Geneformer",
+      "description": "Context-aware single-cell transcriptome foundation model pretrained on large human cell atlases for cell-state classification, gene embedding extraction, and in silico perturbation.",
+      "display": {
+        "en": {
+          "summary": "Single-cell transformer for cell annotation, gene networks, and shifts.",
+          "description": "Context-aware single-cell transcriptome foundation model pretrained on large human cell atlases for cell-state classification, gene embedding extraction, and in silico perturbation."
+        },
+        "zh": {
+          "summary": "单细胞转录组基座模型：细胞状态分类与虚拟基因扰动",
+          "description": "在大规模人类单细胞转录组上预训练的 Transformer 模型，可用于细胞类型分类、基因网络表征提取及虚拟扰动分析。"
+        }
+      }
     },
     {
       "id": "graphmvp",
-      "title": "Graphmvp"
+      "title": "Graphmvp",
+      "description": "3D-pre-trained molecular graph model predicting absorption, distribution, metabolism, excretion, and toxicity (ADMET) endpoints such as BBB permeability and hERG risk.",
+      "display": {
+        "en": {
+          "summary": "Predict small-molecule ADMET properties using 2D/3D molecular graphs.",
+          "description": "3D-pre-trained molecular graph model predicting absorption, distribution, metabolism, excretion, and toxicity (ADMET) endpoints such as BBB permeability and hERG risk."
+        },
+        "zh": {
+          "summary": "融合 2D/3D 分子图预测小分子 ADMET 成药性与毒性",
+          "description": "结合 2D 拓扑与 3D 构象预训练的分子图模型，预测血脑屏障通透性、代谢稳定性、毒性等药物 ADMET 关键性质。"
+        }
+      }
     },
     {
       "id": "iggm",
-      "title": "Iggm"
+      "title": "Iggm",
+      "description": "Generative antibody design model that constructs CDR sequences and structures conditioned on an antigen 3D structure and target epitope, and supports affinity maturation.",
+      "display": {
+        "en": {
+          "summary": "Design de novo antibodies and mature affinity against target epitopes.",
+          "description": "Generative antibody design model that constructs CDR sequences and structures conditioned on an antigen 3D structure and target epitope, and supports affinity maturation."
+        },
+        "zh": {
+          "summary": "面向指定抗原表位从头设计抗体或优化结合亲和力",
+          "description": "输入抗原三维结构与目标表位，从头生成抗体 CDR 序列与结构，并支持对现有候选抗体进行亲和力成熟优化。"
+        }
+      }
     },
     {
       "id": "ithaca",
-      "title": "Ithaca"
+      "title": "Ithaca",
+      "description": "Deep neural network for epigraphy that restores damaged characters, estimates historical dates, and attributes geographic origins of ancient Greek inscriptions.",
+      "display": {
+        "en": {
+          "summary": "Restore missing text, date, and locate ancient Greek inscriptions.",
+          "description": "Deep neural network for epigraphy that restores damaged characters, estimates historical dates, and attributes geographic origins of ancient Greek inscriptions."
+        },
+        "zh": {
+          "summary": "残缺古希腊铭文文本补全、年代推断与地理溯源模型",
+          "description": "面向古典铭文学的深度神经网络模型，用于修复破损古希腊铭文缺失字符、推断铭刻年代并定位地理出处。"
+        }
+      }
     },
     {
       "id": "langcell",
-      "title": "Langcell"
+      "title": "Langcell",
+      "description": "Language-aligned single-cell foundation model that pairs scRNA-seq profiles with biological text descriptions for zero-shot and few-shot cell-type annotation.",
+      "display": {
+        "en": {
+          "summary": "Zero-shot single-cell type annotation by aligning cells with text.",
+          "description": "Language-aligned single-cell foundation model that pairs scRNA-seq profiles with biological text descriptions for zero-shot and few-shot cell-type annotation."
+        },
+        "zh": {
+          "summary": "结合文本语义实现单细胞零样本与少样本细胞类型注释",
+          "description": "将单细胞转录组表达谱与生物学文本描述对齐的跨模态模型，支持零样本及少样本细胞类型识别与注释。"
+        }
+      }
     },
     {
       "id": "ligandmpnn",
       "title": "LigandMPNN",
       "task": "sequence design",
-      "description": "Sequence design aware of ligands, nucleic acids and metals."
+      "description": "Sequence design aware of ligands, nucleic acids and metals.",
+      "display": {
+        "en": {
+          "summary": "Design sequences and side chains around ligands, DNA/RNA, or metal ions.",
+          "description": "Context-aware protein sequence and side-chain conformation design directly conditioned on bound small molecules, nucleotides, and metal ions."
+        },
+        "zh": {
+          "summary": "围绕配体、核酸或金属离子设计蛋白口袋序列与侧链",
+          "description": "在保留小分子配体、核苷酸或金属离子三维口袋环境的前提下，协同设计周围氨基酸序列与侧链构象。"
+        }
+      }
     },
     {
       "id": "molcraft",
       "title": "MolCraft",
       "task": "molecule generation",
-      "description": "Generates molecules for a binding pocket."
+      "description": "Generates molecules for a binding pocket.",
+      "display": {
+        "en": {
+          "summary": "Generate and optimize 3D small molecules directly inside a protein pocket.",
+          "description": "Structure-based 3D small-molecule generation and lead optimization directly conditioned on target protein binding pockets."
+        },
+        "zh": {
+          "summary": "面向蛋白 3D 结合口袋从头生成并优化小分子药物",
+          "description": "输入蛋白靶点三维结合口袋，直接生成构象合理、类药性与结合亲和力更优的新型小分子候选物。"
+        }
+      }
     },
     {
       "id": "mutaplm",
-      "title": "Mutaplm"
+      "title": "Mutaplm",
+      "description": "Protein language model specialized for mutation interpretation and engineering, predicting functional impacts of amino acid substitutions alongside human-readable mechanistic explanations.",
+      "display": {
+        "en": {
+          "summary": "Predict protein mutation effects with natural-language explanations.",
+          "description": "Protein language model specialized for mutation interpretation and engineering, predicting functional impacts of amino acid substitutions alongside human-readable mechanistic explanations."
+        },
+        "zh": {
+          "summary": "预测蛋白氨基酸突变效应并生成可读机理说明",
+          "description": "面向蛋白突变解读与定向改造的语言模型，既评估氨基酸替换的功能影响，也能以自然语言解释潜在结构与功能机制。"
+        }
+      }
     },
     {
       "id": "openfold3",
       "title": "OpenFold3",
       "task": "structure prediction",
-      "description": "Open reproduction of AlphaFold3 for complex structure prediction."
+      "description": "Open reproduction of AlphaFold3 for complex structure prediction.",
+      "display": {
+        "en": {
+          "summary": "Predict 3D structures of protein, RNA, DNA, and ligand complexes.",
+          "description": "Predicts 3D structures of biomolecular complexes across proteins, RNA, DNA, and small-molecule ligands with per-atom and interface confidence scores."
+        },
+        "zh": {
+          "summary": "预测蛋白、核酸与小分子复合物的 3D 结合结构",
+          "description": "输入蛋白、RNA、DNA 序列或小分子配体，预测生物大分子复合物的三维结合结构并输出置信度评估。"
+        }
+      }
     },
     {
       "id": "prodigy",
-      "title": "Prodigy"
+      "title": "Prodigy",
+      "description": "Structure-based predictor that estimates protein-protein and protein-ligand binding free energy (ΔG) and dissociation constant (Kd) from interfacial contacts in a PDB complex.",
+      "display": {
+        "en": {
+          "summary": "Estimate binding affinity (ΔG / Kd) from a 3D protein complex structure.",
+          "description": "Structure-based predictor that estimates protein-protein and protein-ligand binding free energy (ΔG) and dissociation constant (Kd) from interfacial contacts in a PDB complex."
+        },
+        "zh": {
+          "summary": "根据蛋白复合物 3D 结构估算结合自由能 ΔG 与亲和力 Kd",
+          "description": "输入蛋白-蛋白或复合物 PDB 三维结构，基于界面残基接触特征快速估算结合自由能（ΔG）与解离常数（Kd）。"
+        }
+      }
     },
     {
       "id": "proteinmpnn",
       "title": "ProteinMPNN",
       "task": "sequence design",
-      "description": "Designs sequences that fold to a given backbone."
+      "description": "Designs sequences that fold to a given backbone.",
+      "display": {
+        "en": {
+          "summary": "Design amino acid sequences that fold into a target protein backbone.",
+          "description": "Inverse folding sequence design for given protein 3D backbones, supporting fixed active-site positions and symmetric multi-chain oligomers."
+        },
+        "zh": {
+          "summary": "输入蛋白 3D 骨架，设计稳定折叠的氨基酸序列",
+          "description": "给定目标蛋白三维骨架，设计高稳定性与高表达的氨基酸序列（逆折叠设计），支持锁定关键位点和对称寡聚体。"
+        }
+      }
     },
     {
       "id": "rfdiffusion",
       "title": "RFdiffusion",
       "task": "backbone design",
-      "description": "Generates new protein backbones and binders."
+      "description": "Generates new protein backbones and binders.",
+      "display": {
+        "en": {
+          "summary": "Generate de novo protein backbones, motif scaffolds, and target binders.",
+          "description": "Denoising diffusion model for de novo protein backbone generation, functional motif scaffolding, and high-affinity binder design."
+        },
+        "zh": {
+          "summary": "从头生成全新蛋白骨架、功能支架与靶向结合蛋白",
+          "description": "基于扩散生成模型从头构建蛋白三维骨架，适用于功能基序支架搭建、对称组装体及靶向结合蛋白设计。"
+        }
+      }
     },
     {
       "id": "scgpt",
       "title": "scGPT",
       "task": "single-cell foundation model",
-      "description": "Foundation model for single-cell transcriptomics."
+      "description": "Foundation model for single-cell transcriptomics.",
+      "display": {
+        "en": {
+          "summary": "Single-cell foundation model for cell annotation and perturbation prediction.",
+          "description": "Single-cell multi-omic generative foundation model for automated cell-type annotation, genetic perturbation response prediction, and gene regulatory network inference."
+        },
+        "zh": {
+          "summary": "单细胞基座模型：细胞注释、基因扰动预测与网络推断",
+          "description": "输入单细胞矩阵（如 .h5ad），完成跨数据集细胞类型自动注释、基因敲除/过表达扰动预测及调控网络构建。"
+        }
+      }
     },
     {
       "id": "solublempnn",
       "title": "SolubleMPNN",
       "task": "sequence design",
-      "description": "Sequence design that favours soluble proteins."
+      "description": "Sequence design that favours soluble proteins.",
+      "display": {
+        "en": {
+          "summary": "Design protein sequences optimized for high solubility and expression.",
+          "description": "Inverse-folding model trained on soluble proteins to redesign backbones for higher cytosolic solubility, reduced aggregation, and better E. coli expression."
+        },
+        "zh": {
+          "summary": "针对给定蛋白骨架设计更高可溶性与易表达的序列",
+          "description": "基于可溶性蛋白数据微调的逆折叠设计模型，在保持目标三维骨架的同时减少聚集风险，提高大肠杆菌等体系的可溶性表达。"
+        }
+      }
     },
     {
       "id": "stofm",
-      "title": "Stofm"
+      "title": "Stofm",
+      "description": "Spatial transcriptomics foundation model combining cell expression encoding with SE(2)-equivariant spatial attention to learn tissue-context cell embeddings and niches.",
+      "display": {
+        "en": {
+          "summary": "Spatial transcriptomics foundation model for tissue-aware embeddings.",
+          "description": "Spatial transcriptomics foundation model combining cell expression encoding with SE(2)-equivariant spatial attention to learn tissue-context cell embeddings and niches."
+        },
+        "zh": {
+          "summary": "融合空间位置信息的空间转录组基座模型与微环境表征",
+          "description": "面向空间转录组数据的基础模型，结合细胞表达谱与空间几何关系学习微环境表征，用于空间域划分与细胞生态位分析。"
+        }
+      }
     },
     {
       "id": "tfold",
-      "title": "Tfold"
+      "title": "Tfold",
+      "description": "Dedicated structural prediction model for full antibodies, nanobodies, CDR loops, and antigen-antibody complexes directly from amino acid sequences.",
+      "display": {
+        "en": {
+          "summary": "Predict 3D structures of antibodies, nanobodies, and antigen complexes.",
+          "description": "Dedicated structural prediction model for full antibodies, nanobodies, CDR loops, and antigen-antibody complexes directly from amino acid sequences."
+        },
+        "zh": {
+          "summary": "专用于抗体、纳米抗体及抗原-抗体复合物的 3D 结构预测",
+          "description": "输入抗体、纳米抗体或抗原序列，精准预测可变区 CDR 环构象及抗原-抗体复合物三维结合结构。"
+        }
+      }
     },
     {
       "id": "txgnn",
-      "title": "Txgnn"
+      "title": "Txgnn",
+      "description": "Graph neural network over biomedical knowledge graphs (PrimeKG) for zero-shot drug repurposing, indication prediction, and multi-hop disease target prioritization.",
+      "display": {
+        "en": {
+          "summary": "Predict drug-repurposing candidates and targets via a biomedical graph.",
+          "description": "Graph neural network over biomedical knowledge graphs (PrimeKG) for zero-shot drug repurposing, indication prediction, and multi-hop disease target prioritization."
+        },
+        "zh": {
+          "summary": "基于生物医学知识图谱预测老药新用与疾病候选靶点",
+          "description": "在 PrimeKG 生物医学知识图谱上开展多跳图神经网络推理，用于零样本药物重定位、新适应症发现与疾病治疗靶点排序。"
+        }
+      }
     }
   ],
   "taskGroups": [
@@ -2525,6 +2877,25 @@
       "hosts": [
         "api.chem-space.com",
         "*.chem-space.com"
+      ]
+    },
+    {
+      "id": "everrouter",
+      "title": "EverRouter API",
+      "kind": "api_key",
+      "homepage": "https://everrouter.quantabricks.xyz/api",
+      "help": "Personal EverRouter prepaid API key (hub_...) for curated molecular design endpoints and read-only wet-lab sourcing.",
+      "envVar": "EVERROUTER_API_KEY",
+      "terms": {
+        "url": "https://everrouter.quantabricks.xyz/terms.html",
+        "summary": {
+          "en": "EverRouter is a third-party compute gateway operated by QuantaBricks LLC that routes submitted molecular inputs to external providers. Tumbleweed Scientific makes no guarantee regarding third-party data privacy or retention, and paid compute requests deduct from your EverRouter credit balance.",
+          "zh": "EverRouter 是由 QuantaBricks LLC 运营的第三方分子计算路由平台，会将提交的分子结构与参数转发至上游算力提供方。科学风滚草无法对第三方数据隐私或留存提供保障，付费计算请求将从您的 EverRouter 预付余额中扣费。"
+        }
+      },
+      "hosts": [
+        "ai-gateway.tumbleweedscientific.com",
+        "everrouter.quantabricks.xyz"
       ]
     },
     {

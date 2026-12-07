@@ -62,87 +62,297 @@
             "connectors": {
               "bio-chembl": {
                 "title": "ChEMBL",
-                "description": "Query ChEMBL bioactive molecules, drug targets, bioactivity assays, and mechanisms."
+                "description": "Query ChEMBL bioactive molecules, drug targets, bioactivity assays, and mechanisms.",
+                "display": {
+                  "en": {
+                    "summary": "Look up bioactive compounds, drug targets, and IC50/Ki assay data.",
+                    "description": "Search ChEMBL for bioactive small molecules, approved drugs, protein targets, mechanisms of action, and measured IC50/Ki bioactivity assays."
+                  },
+                  "zh": {
+                    "summary": "查小分子活性数据（IC50/Ki）、药物靶点与作用机制",
+                    "description": "检索 ChEMBL 中的生物活性小分子、已上市药物、蛋白靶点、作用机制及实验测定的 IC50/Ki 活性数据。"
+                  }
+                }
               },
               "bio-cellguide": {
                 "title": "CELLxGENE CellGuide",
-                "description": "Explore canonical cell types, marker genes, and single-cell reference ontologies in CELLxGENE."
+                "description": "Explore canonical cell types, marker genes, and single-cell reference ontologies in CELLxGENE.",
+                "display": {
+                  "en": {
+                    "summary": "Explore cell types, marker genes, and single-cell reference ontologies.",
+                    "description": "Browse CELLxGENE CellGuide for canonical cell-type definitions, tissue distributions, and marker genes across curated human single-cell atlases."
+                  },
+                  "zh": {
+                    "summary": "查标准细胞类型定义、Marker 基因与单细胞参考图谱",
+                    "description": "浏览 CELLxGENE CellGuide 的标准细胞类型本体、组织分布与高置信度标记基因，辅助单细胞分群与注释。"
+                  }
+                }
               },
               "bio-clinical-genomics": {
                 "title": "Clinical Genomics",
-                "description": "Query ClinGen gene-disease validity, dosage sensitivity, actionability, and CIViC somatic cancer variants."
+                "description": "Query ClinGen gene-disease validity, dosage sensitivity, actionability, and CIViC somatic cancer variants.",
+                "display": {
+                  "en": {
+                    "summary": "Check gene-disease validity (ClinGen) and cancer variant evidence (CIViC).",
+                    "description": "Look up ClinGen gene-disease validity, dosage sensitivity, and clinical actionability alongside CIViC somatic cancer variant interpretations."
+                  },
+                  "zh": {
+                    "summary": "查基因-疾病致病证据（ClinGen）与肿瘤变异解读（CIViC）",
+                    "description": "查询 ClinGen 基因-疾病有效性、剂量敏感性与临床可干预性评估，以及 CIViC 肿瘤体细胞变异的临床证据。"
+                  }
+                }
               },
               "bio-open-targets": {
                 "title": "Open Targets",
-                "description": "Query Open Targets Platform for target-disease association scores, drug candidates, mechanisms of action, and GraphQL evidence."
+                "description": "Query Open Targets Platform for target-disease association scores, drug candidates, mechanisms of action, and GraphQL evidence.",
+                "display": {
+                  "en": {
+                    "summary": "Evaluate target-disease evidence, genetic support, and drug pipelines.",
+                    "description": "Explore Open Targets Platform to score target-disease associations, inspect genetic and literature evidence, and review clinical drug candidates."
+                  },
+                  "zh": {
+                    "summary": "查靶点-疾病关联评分、遗传学证据与在研药物管线",
+                    "description": "检索 Open Targets 平台的靶点-疾病关联证据、人类遗传学与文献支撑、靶点成药性及在研药物作用机制。"
+                  }
+                }
               },
               "bio-clinical-trials": {
                 "title": "ClinicalTrials.gov",
-                "description": "Search registered clinical studies, eligibility criteria, endpoints, and trial status."
+                "description": "Search registered clinical studies, eligibility criteria, endpoints, and trial status.",
+                "display": {
+                  "en": {
+                    "summary": "Search clinical trials by disease, drug, phase, eligibility, and status.",
+                    "description": "Query ClinicalTrials.gov for registered clinical studies, trial designs, inclusion criteria, primary endpoints, enrollment status, and results."
+                  },
+                  "zh": {
+                    "summary": "检索临床试验设计、入排标准、主要终点与招募进展",
+                    "description": "按疾病、药物或靶点检索 ClinicalTrials.gov 注册临床研究，查看分期、入排标准、终点指标及最新状态。"
+                  }
+                }
               },
               "bio-variants": {
                 "title": "Human Variants",
-                "description": "Look up population allele frequencies, CADD deleteriousness, ClinVar classifications, and dbSNP rsIDs."
+                "description": "Look up population allele frequencies, CADD deleteriousness, ClinVar classifications, and dbSNP rsIDs.",
+                "display": {
+                  "en": {
+                    "summary": "Check variant allele frequencies, ClinVar pathogenicity, and CADD scores.",
+                    "description": "Look up human genetic variants across gnomAD population frequencies, ClinVar clinical classifications, CADD deleteriousness scores, and dbSNP rsIDs."
+                  },
+                  "zh": {
+                    "summary": "查变异人群频率（gnomAD）、ClinVar 致病性与 CADD 评分",
+                    "description": "一站查询人类遗传变异的 gnomAD 人群等位基因频率、ClinVar 临床致病性分级、CADD 危害性打分与 dbSNP rsID。"
+                  }
+                }
               },
               "bio-drug-regulatory": {
                 "title": "FDA Drug Regulatory",
-                "description": "Query openFDA drug approvals, prescribing labels, adverse events, and recalls."
+                "description": "Query openFDA drug approvals, prescribing labels, adverse events, and recalls.",
+                "display": {
+                  "en": {
+                    "summary": "Search FDA drug approvals, prescribing labels, adverse events, and recalls.",
+                    "description": "Look up openFDA regulatory records including FDA drug approvals, official prescribing labels, FAERS adverse event reports, and product recalls."
+                  },
+                  "zh": {
+                    "summary": "查 FDA 药物获批信息、说明书、不良事件与召回记录",
+                    "description": "检索 openFDA 中的美国 FDA 药品批准记录、官方处方说明书、FAERS 药物不良反应报告及召回信息。"
+                  }
+                }
               },
               "bio-zinc": {
                 "title": "ZINC22",
-                "description": "Search ZINC22 purchasable screening compounds, conformers, and vendor catalogs."
+                "description": "Search ZINC22 purchasable screening compounds, conformers, and vendor catalogs.",
+                "display": {
+                  "en": {
+                    "summary": "Find purchasable screening compounds and vendor catalogs in ZINC22.",
+                    "description": "Search ZINC22 for commercially available small molecules, 3D conformers, physicochemical filters, and supplier catalogs for virtual screening."
+                  },
+                  "zh": {
+                    "summary": "检索 ZINC22 可购买小分子化合物库与供应商目录",
+                    "description": "在 ZINC22 中按结构或性质检索可采购小分子、三维构象及供应商货号，用于虚拟筛选与化合物采购。"
+                  }
+                }
               },
               "bio-genes-ontologies": {
                 "title": "Genes & Ontologies",
-                "description": "Resolve gene annotations, GO terms, OLS ontologies, UniProt entries, and Reactome pathways."
+                "description": "Resolve gene annotations, GO terms, OLS ontologies, UniProt entries, and Reactome pathways.",
+                "display": {
+                  "en": {
+                    "summary": "Look up gene records, UniProt proteins, GO terms, and Reactome pathways.",
+                    "description": "Resolve gene IDs and annotations across MyGene, UniProt protein entries, QuickGO Gene Ontology terms, EMBL-EBI OLS ontologies, and Reactome pathways."
+                  },
+                  "zh": {
+                    "summary": "查基因注释、UniProt 蛋白、GO 术语与 Reactome 通路",
+                    "description": "统一解析基因编号与注释（MyGene）、UniProt 蛋白条目、QuickGO 与 OLS 生物本体及 Reactome 信号通路。"
+                  }
+                }
               },
               "bio-rna": {
                 "title": "RNA Families (Rfam)",
-                "description": "Query Rfam non-coding RNA families, covariance models, secondary structures, and alignments."
+                "description": "Query Rfam non-coding RNA families, covariance models, secondary structures, and alignments.",
+                "display": {
+                  "en": {
+                    "summary": "Explore non-coding RNA families, secondary structures, and alignments.",
+                    "description": "Search Rfam for non-coding RNA families, consensus secondary structures, covariance models, and sequence alignments across organisms."
+                  },
+                  "zh": {
+                    "summary": "查非编码 RNA 家族、二级结构模型与序列比对",
+                    "description": "检索 Rfam 数据库中的非编码 RNA 家族注释、保守二级结构、协方差模型及跨物种多序列比对。"
+                  }
+                }
               },
               "bio-cancer-models": {
                 "title": "Cancer Models",
-                "description": "Explore DepMap CRISPR/RNAi dependencies, drug sensitivities, and cBioPortal cancer genomics cohorts."
+                "description": "Explore DepMap CRISPR/RNAi dependencies, drug sensitivities, and cBioPortal cancer genomics cohorts.",
+                "display": {
+                  "en": {
+                    "summary": "Check cancer cell-line dependencies (DepMap) and tumor cohorts (cBioPortal).",
+                    "description": "Explore DepMap CRISPR/RNAi gene dependency and drug sensitivity profiles alongside cBioPortal clinical tumor genomics cohorts."
+                  },
+                  "zh": {
+                    "summary": "查癌细胞系基因依赖性（DepMap）与肿瘤队列（cBioPortal）",
+                    "description": "查询 DepMap 的 CRISPR/RNAi 细胞系基因依赖度与药敏数据，以及 cBioPortal 肿瘤临床基因组队列变异信息。"
+                  }
+                }
               },
               "bio-chemistry": {
                 "title": "Small-Molecule Chemistry",
-                "description": "Query PubChem compounds, ChEBI chemical entities, Rhea biochemical reactions, and BindingDB affinities."
+                "description": "Query PubChem compounds, ChEBI chemical entities, Rhea biochemical reactions, and BindingDB affinities.",
+                "display": {
+                  "en": {
+                    "summary": "Look up compounds, chemical entities, reactions, and binding affinities.",
+                    "description": "Search PubChem compounds, ChEBI chemical ontologies, Rhea balanced biochemical reactions, and BindingDB protein-ligand binding affinities."
+                  },
+                  "zh": {
+                    "summary": "查小分子结构、生化反应与结合亲和力（PubChem/BindingDB）",
+                    "description": "整合查询 PubChem 化合物性质、ChEBI 化学实体本体、Rhea 酶促生化反应及 BindingDB 蛋白-配体亲和力数据。"
+                  }
+                }
               },
               "bio-structures-interactions": {
                 "title": "Structures & Interactions",
-                "description": "Retrieve experimental and predicted 3D structures from PDB, AlphaFold DB, and EMDB plus IntAct and Complex Portal complexes."
+                "description": "Retrieve experimental and predicted 3D structures from PDB, AlphaFold DB, and EMDB plus IntAct and Complex Portal complexes.",
+                "display": {
+                  "en": {
+                    "summary": "Fetch 3D structures (PDB/AlphaFold/EMDB) and protein complex records.",
+                    "description": "Retrieve experimental and predicted 3D structures from RCSB PDB, AlphaFold DB, and EMDB, plus macromolecular interactions from IntAct and Complex Portal."
+                  },
+                  "zh": {
+                    "summary": "查 3D 蛋白结构（PDB/AlphaFold/EMDB）与互作复合物",
+                    "description": "获取 RCSB PDB 实验结构、AlphaFold DB 预测结构与 EMDB 电镜密度图，并查询 IntAct 及 Complex Portal 复合物互作。"
+                  }
+                }
               },
               "bio-protein-annotation": {
                 "title": "Protein Annotation",
-                "description": "Query InterPro/Pfam protein domains, Human Protein Atlas expression, and STRING interaction networks."
+                "description": "Query InterPro/Pfam protein domains, Human Protein Atlas expression, and STRING interaction networks.",
+                "display": {
+                  "en": {
+                    "summary": "Inspect protein domains, tissue expression (HPA), and STRING networks.",
+                    "description": "Look up InterPro and Pfam protein families and domains, Human Protein Atlas tissue/subcellular expression, and STRING protein-protein interaction networks."
+                  },
+                  "zh": {
+                    "summary": "查蛋白结构域（InterPro）、组织表达（HPA）与互作网络",
+                    "description": "查询 InterPro/Pfam 蛋白结构域与家族注释、Human Protein Atlas 组织及亚细胞定位，以及 STRING 蛋白互作网络。"
+                  }
+                }
               },
               "bio-research-resources": {
                 "title": "Research Resources",
-                "description": "Search federal research funding opportunities on Grants.gov and validated antibodies in the Antibody Registry."
+                "description": "Search federal research funding opportunities on Grants.gov and validated antibodies in the Antibody Registry.",
+                "display": {
+                  "en": {
+                    "summary": "Search U.S. research grants (Grants.gov) and validated antibodies (RRID).",
+                    "description": "Find federal research funding opportunities on Grants.gov and look up validated antibodies and RRID identifiers in the Antibody Registry."
+                  },
+                  "zh": {
+                    "summary": "查美国科研基金项目（Grants.gov）与已验证抗体（RRID）",
+                    "description": "检索 Grants.gov 联邦科研资助机会，并在 Antibody Registry 中核查实验抗体信息与 RRID 唯一标识。"
+                  }
+                }
               },
               "bio-human-genetics": {
                 "title": "Human Genetics",
-                "description": "Explore GWAS Catalog associations, eQTL Catalogue summary statistics, and PheWeb phenome-wide associations."
+                "description": "Explore GWAS Catalog associations, eQTL Catalogue summary statistics, and PheWeb phenome-wide associations.",
+                "display": {
+                  "en": {
+                    "summary": "Explore GWAS trait associations, eQTL summary stats, and PheWeb cohorts.",
+                    "description": "Query GWAS Catalog variant-trait associations, eQTL Catalogue expression quantitative trait loci, and PheWeb phenome-wide association results."
+                  },
+                  "zh": {
+                    "summary": "查 GWAS 性状关联、eQTL 调控统计与 PheWeb 表型谱",
+                    "description": "检索 GWAS Catalog 变异-表型关联、eQTL Catalogue 组织表达数量性状位点，以及 PheWeb 全表型关联研究结果。"
+                  }
+                }
               },
               "bio-expression": {
                 "title": "Gene & Tissue Expression",
-                "description": "Query GTEx multi-tissue RNA expression and eQTLs alongside PanglaoDB single-cell marker expression."
+                "description": "Query GTEx multi-tissue RNA expression and eQTLs alongside PanglaoDB single-cell marker expression.",
+                "display": {
+                  "en": {
+                    "summary": "Check multi-tissue gene expression (GTEx) and single-cell markers.",
+                    "description": "Look up normal human multi-tissue RNA expression and eQTLs in GTEx alongside single-cell marker gene references in PanglaoDB."
+                  },
+                  "zh": {
+                    "summary": "查人体多组织基因表达（GTEx）与单细胞 Marker 参考",
+                    "description": "查询 GTEx 人体各正常组织的基因表达水平与 eQTL 效应，同时对照 PanglaoDB 单细胞标记基因目录。"
+                  }
+                }
               },
               "bio-omics-archives": {
                 "title": "Omics Archives",
-                "description": "Search public multi-omics repositories across NCBI GEO, ArrayExpress, PRIDE proteomics, MetaboLights, and MGnify."
+                "description": "Search public multi-omics repositories across NCBI GEO, ArrayExpress, PRIDE proteomics, MetaboLights, and MGnify.",
+                "display": {
+                  "en": {
+                    "summary": "Search public omics datasets across GEO, ArrayExpress, PRIDE, and MGnify.",
+                    "description": "Discover public transcriptomics, proteomics, metabolomics, and microbiome datasets across NCBI GEO, ArrayExpress, PRIDE, MetaboLights, and MGnify."
+                  },
+                  "zh": {
+                    "summary": "检索 GEO、ArrayExpress、PRIDE 等公开多组学数据集",
+                    "description": "跨库搜索 NCBI GEO、ArrayExpress 转录组、PRIDE 蛋白组、MetaboLights 代谢组及 MGnify 宏基因组公开数据。"
+                  }
+                }
               },
               "bio-biomart": {
                 "title": "Ensembl BioMart",
-                "description": "Run cross-species gene, transcript, homolog, and identifier batch queries through Ensembl BioMart."
+                "description": "Run cross-species gene, transcript, homolog, and identifier batch queries through Ensembl BioMart.",
+                "display": {
+                  "en": {
+                    "summary": "Batch-convert gene IDs, transcripts, and cross-species homologs.",
+                    "description": "Run structured batch queries in Ensembl BioMart to map gene and transcript identifiers, extract annotations, and fetch cross-species orthologs."
+                  },
+                  "zh": {
+                    "summary": "批量转换基因/转录本 ID 并查询跨物种同源基因",
+                    "description": "通过 Ensembl BioMart 批量映射基因与转录本编号、拉取基因组注释及跨物种直系同源基因对照表。"
+                  }
+                }
               },
               "bio-genomes": {
                 "title": "Genomes (Ensembl & UCSC)",
-                "description": "Fetch reference genome sequences, gene models, VEP consequences, and UCSC Genome Browser tracks."
+                "description": "Fetch reference genome sequences, gene models, VEP consequences, and UCSC Genome Browser tracks.",
+                "display": {
+                  "en": {
+                    "summary": "Fetch reference genome sequences, gene models, VEP effects, and tracks.",
+                    "description": "Retrieve reference sequences, exon structures, and variant effect predictions (VEP) from Ensembl alongside genomic tracks from UCSC Genome Browser."
+                  },
+                  "zh": {
+                    "summary": "获取参考基因组序列、VEP 变异效应预测与 UCSC 轨道",
+                    "description": "从 Ensembl 获取参考基因组序列、基因外显子结构及 VEP 变异功能预测，并读取 UCSC Genome Browser 注释轨道。"
+                  }
+                }
               },
               "bio-regulation": {
                 "title": "Gene Regulation",
-                "description": "Query ENCODE SCREEN cis-regulatory elements, JASPAR transcription factor motifs, and UniBind TFBS datasets."
+                "description": "Query ENCODE SCREEN cis-regulatory elements, JASPAR transcription factor motifs, and UniBind TFBS datasets.",
+                "display": {
+                  "en": {
+                    "summary": "Look up enhancers (ENCODE SCREEN), TF motifs (JASPAR), and binding sites.",
+                    "description": "Explore candidate cis-regulatory elements in ENCODE SCREEN, transcription factor binding motifs in JASPAR, and ChIP-seq binding sites in UniBind."
+                  },
+                  "zh": {
+                    "summary": "查调控元件（ENCODE SCREEN）、转录因子结合基序与位点",
+                    "description": "检索 ENCODE SCREEN 顺式调控元件（增强子/启动子）、JASPAR 转录因子结合基序（PWM）及 UniBind 结合位点。"
+                  }
+                }
               }
             },
             "reviewedBy": "guchen",
@@ -225,24 +435,74 @@
             "connectors": {
               "consensus": {
                 "title": "Consensus",
-                "description": "Find answers in peer-reviewed research papers."
+                "description": "Find answers in peer-reviewed research papers.",
+                "display": {
+                  "en": {
+                    "summary": "Ask research questions and get evidence synthesized from peer-reviewed papers.",
+                    "description": "Connect your Consensus account to search peer-reviewed literature, surface scientific consensus, and synthesize study findings."
+                  },
+                  "zh": {
+                    "summary": "基于同行评审论文快速检索科研结论与学术共识",
+                    "description": "连接你的 Consensus 账号，直接针对科学问题检索同行评审文献、提取研究结论并汇总正反证据。"
+                  }
+                }
               },
               "biorender": {
                 "title": "BioRender",
-                "description": "Find scientific illustrations and icons in your BioRender account."
+                "description": "Find scientific illustrations and icons in your BioRender account.",
+                "display": {
+                  "en": {
+                    "summary": "Search scientific icons and figure templates from your BioRender account.",
+                    "description": "Connect your BioRender account to browse scientific illustration icons, pathways, and reusable figure templates for papers and presentations."
+                  },
+                  "zh": {
+                    "summary": "检索 BioRender 账号中的科研插图图标与示意图模板",
+                    "description": "连接你的 BioRender 账号，查找标准生命科学图标、通路元素与科研示意图模板，用于论文和汇报配图。"
+                  }
+                }
               },
               "synapse": {
                 "title": "Synapse",
-                "description": "Access datasets and projects in Sage Bionetworks' Synapse."
+                "description": "Access datasets and projects in Sage Bionetworks' Synapse.",
+                "display": {
+                  "en": {
+                    "summary": "Browse and access collaborative biomedical datasets in Synapse.",
+                    "description": "Connect your Sage Bionetworks Synapse account to search biomedical projects, metadata tables, and controlled-access consortium datasets."
+                  },
+                  "zh": {
+                    "summary": "访问 Sage Synapse 平台的协作生物医学项目与数据集",
+                    "description": "连接你的 Sage Bionetworks Synapse 账号，检索协作研究项目、数据表及受控联盟生物医学数据集。"
+                  }
+                }
               },
               "wiley": {
                 "title": "Wiley Scholar Gateway",
-                "description": "Read journal content available to your Wiley account."
+                "description": "Read journal content available to your Wiley account.",
+                "display": {
+                  "en": {
+                    "summary": "Search and read full-text Wiley journals accessible to your account.",
+                    "description": "Connect your Wiley Scholar Gateway account to search and read peer-reviewed journal articles available under your personal or institutional access."
+                  },
+                  "zh": {
+                    "summary": "检索并阅读你账号有权访问的 Wiley 学术期刊全文",
+                    "description": "连接你的 Wiley Scholar Gateway 账号，检索并阅读个人或机构订阅权限覆盖的 Wiley 期刊文献全文。"
+                  }
+                }
               },
               "owkin": {
                 "title": "Owkin",
                 "description": "Query Owkin's AI models for biomedical research.",
-                "unavailable": "Owkin's sign-in does not support automatic client registration; it needs a client id issued to Tumbleweed."
+                "unavailable": "Owkin's sign-in does not support automatic client registration; it needs a client id issued to Tumbleweed.",
+                "display": {
+                  "en": {
+                    "summary": "Query Owkin's biomedical AI research models (currently unavailable).",
+                    "description": "Connect to Owkin's AI models for biomedical and oncology research. Currently unavailable pending third-party OAuth client registration."
+                  },
+                  "zh": {
+                    "summary": "调用 Owkin 生物医学 AI 研究模型（暂未开放接入）",
+                    "description": "接入 Owkin 生物医学与肿瘤研究 AI 模型。因第三方登录暂不支持自动客户端注册，当前暂不可用。"
+                  }
+                }
               }
             },
             "reviewedBy": "guchen",
@@ -1113,7 +1373,17 @@
               "nvidia-bionemo": {
                 "title": "NVIDIA BioNeMo NIM",
                 "description": "Hosted BioNeMo structure prediction, protein design, docking, MSA search, and molecule generation (BYOK + per-task approval).",
-                "logo": "logos/nvidia.png"
+                "logo": "logos/nvidia.png",
+                "display": {
+                  "en": {
+                    "summary": "Run cloud folding, docking, and protein design with your NVIDIA API key.",
+                    "description": "Use your personal NVIDIA NIM API key to run hosted Boltz-2, OpenFold, DiffDock, ProteinMPNN, RFdiffusion, GenMol, and Evo 2 jobs with per-task confirmation."
+                  },
+                  "zh": {
+                    "summary": "接入个人 NVIDIA Key，云端运行折叠、对接与蛋白设计模型",
+                    "description": "使用个人 NVIDIA NIM API Key 在云端调用 Boltz-2、OpenFold、DiffDock、ProteinMPNN、RFdiffusion、GenMol 与 Evo 2，每次提交前均需确认。"
+                  }
+                }
               }
             },
             "sandboxSkills": {
@@ -1229,43 +1499,143 @@
             "connectors": {
               "bio-expression-atlas": {
                 "title": "Expression Atlas",
-                "description": "Search EMBL-EBI bulk baseline and differential gene expression experiments."
+                "description": "Search EMBL-EBI bulk baseline and differential gene expression experiments.",
+                "display": {
+                  "en": {
+                    "summary": "Check baseline and differential bulk gene expression across conditions.",
+                    "description": "Search EMBL-EBI Expression Atlas for curated bulk RNA-seq and microarray studies comparing gene expression across tissues, diseases, and treatments."
+                  },
+                  "zh": {
+                    "summary": "查不同组织、疾病与处理条件下的批量基因差异表达",
+                    "description": "检索 EMBL-EBI Expression Atlas 中整理好的 bulk RNA-seq 与芯片实验，对比基因在不同组织与疾病中的基线及差异表达。"
+                  }
+                }
               },
               "bio-single-cell-atlas": {
                 "title": "Single Cell Expression Atlas",
-                "description": "Explore single-cell RNA-seq studies and marker genes at EMBL-EBI."
+                "description": "Explore single-cell RNA-seq studies and marker genes at EMBL-EBI.",
+                "display": {
+                  "en": {
+                    "summary": "Browse EMBL-EBI single-cell RNA-seq studies and cluster marker genes.",
+                    "description": "Explore curated single-cell RNA-seq experiments, cell-type expression profiles, and marker genes across species in EMBL-EBI Single Cell Expression Atlas."
+                  },
+                  "zh": {
+                    "summary": "查 EMBL-EBI 单细胞转录组研究与细胞群 Marker 基因",
+                    "description": "浏览 EMBL-EBI 单细胞表达图谱中的跨物种 scRNA-seq 实验数据、各细胞群基因表达分布及特异性标记基因。"
+                  }
+                }
               },
               "bio-wikipathways": {
                 "title": "WikiPathways",
-                "description": "Search curated biological pathway models and cross-referenced genes/metabolites."
+                "description": "Search curated biological pathway models and cross-referenced genes/metabolites.",
+                "display": {
+                  "en": {
+                    "summary": "Search open community biological pathway diagrams and gene/metabolite sets.",
+                    "description": "Query WikiPathways for community-curated biological pathway models, signaling diagrams, and cross-referenced gene, protein, and metabolite lists."
+                  },
+                  "zh": {
+                    "summary": "查开源社区整理的生物通路图及关联基因与代谢物",
+                    "description": "检索 WikiPathways 社区维护的生物信号与代谢通路模型，获取通路图结构及关联的基因、蛋白与代谢物列表。"
+                  }
+                }
               },
               "bio-biosimulators": {
                 "title": "BioSimulators & BioSimulations",
-                "description": "Discover standardized systems-biology simulation tools and COMBINE archives."
+                "description": "Discover standardized systems-biology simulation tools and COMBINE archives.",
+                "display": {
+                  "en": {
+                    "summary": "Find systems-biology simulation engines and reproducible COMBINE models.",
+                    "description": "Browse BioSimulators and BioSimulations for standardized systems-biology solvers, kinetic models, and reproducible COMBINE/OMEX simulation archives."
+                  },
+                  "zh": {
+                    "summary": "查系统生物学仿真引擎与可复现动力学模型（COMBINE）",
+                    "description": "检索 BioSimulators 与 BioSimulations 平台的标准化生物仿真工具、动力学模型及可复现 COMBINE/OMEX 档案。"
+                  }
+                }
               },
               "bio-biogrid": {
                 "title": "BioGRID",
-                "description": "Query protein, genetic, and chemical interaction records in BioGRID (BYOK)."
+                "description": "Query protein, genetic, and chemical interaction records in BioGRID (BYOK).",
+                "display": {
+                  "en": {
+                    "summary": "Search curated protein, genetic, and chemical interactions in BioGRID.",
+                    "description": "Look up literature-curated physical protein interactions, genetic interactions, and chemical-target pairs in BioGRID. Requires a free personal BioGRID Access Key."
+                  },
+                  "zh": {
+                    "summary": "查文献整理蛋白互作、遗传互作与化学互作（需免费 Key）",
+                    "description": "检索 BioGRID 中经人工审校的蛋白物理互作、基因遗传互作及小分子互作记录；使用前需配置免费的个人 BioGRID Access Key。"
+                  }
+                }
               },
               "bio-gtopdb": {
                 "title": "Guide to PHARMACOLOGY",
-                "description": "Query IUPHAR/BPS pharmacological targets, ligands, and affinity interactions (BYOK)."
+                "description": "Query IUPHAR/BPS pharmacological targets, ligands, and affinity interactions (BYOK).",
+                "display": {
+                  "en": {
+                    "summary": "Look up curated drug targets, ligands, and quantitative affinity data.",
+                    "description": "Query IUPHAR/BPS Guide to PHARMACOLOGY for expert-curated drug targets, endogenous and synthetic ligands, and quantitative potency data. Requires a free GtoPdb API key."
+                  },
+                  "zh": {
+                    "summary": "查药理靶点、配体与定量亲和力数据（需免费 Key）",
+                    "description": "查询 IUPHAR/BPS 药理学指南中专家整理的药物靶点、配体分类及定量效价/亲和力数据；使用前需配置免费的 GtoPdb API Key。"
+                  }
+                }
               },
               "bio-surechembl": {
                 "title": "SureChEMBL",
-                "description": "Search patent chemical structures, patent bibliographic records, and Leadmine entities."
+                "description": "Search patent chemical structures, patent bibliographic records, and Leadmine entities.",
+                "display": {
+                  "en": {
+                    "summary": "Search chemical structures and biomedical entities extracted from patents.",
+                    "description": "Query SureChEMBL to locate small-molecule structures, patent families, filing metadata, and annotated biomedical entities mined from global patent texts."
+                  },
+                  "zh": {
+                    "summary": "检索全球专利中的化学结构、专利文献与生物医学实体",
+                    "description": "在 SureChEMBL 中按结构或关键词检索全球药物专利里的化合物、专利家族信息及文本挖掘出的生物医学实体。"
+                  }
+                }
               },
               "bio-pdbe": {
                 "title": "PDBe",
-                "description": "Retrieve Protein Data Bank in Europe entry metadata, ligands, and quality validation scores."
+                "description": "Retrieve Protein Data Bank in Europe entry metadata, ligands, and quality validation scores.",
+                "display": {
+                  "en": {
+                    "summary": "Fetch PDBe 3D structure metadata, bound ligands, and quality validation.",
+                    "description": "Retrieve Protein Data Bank in Europe entry summaries, polymer entities, bound ligands, assemblies, and structure quality validation metrics."
+                  },
+                  "zh": {
+                    "summary": "查 PDBe 实验 3D 结构详情、结合配体与质量验证指标",
+                    "description": "从欧洲蛋白质数据库（PDBe）获取晶体/电镜结构元数据、大分子链组成、结合小分子配体及结构质量验证评分。"
+                  }
+                }
               },
               "bio-sifts": {
                 "title": "SIFTS",
-                "description": "Resolve residue-level PDB-to-UniProt, Pfam, InterPro, CATH, SCOP, and GO mappings."
+                "description": "Resolve residue-level PDB-to-UniProt, Pfam, InterPro, CATH, SCOP, and GO mappings.",
+                "display": {
+                  "en": {
+                    "summary": "Map exact PDB structure residues to UniProt sequences, domains, and GO.",
+                    "description": "Use SIFTS to align residue-level numbering between PDB 3D structures and UniProt sequences, Pfam/InterPro domains, CATH/SCOP folds, and GO terms."
+                  },
+                  "zh": {
+                    "summary": "实现 PDB 结构残基号与 UniProt 序列、结构域精准映射",
+                    "description": "通过 SIFTS 解决结构与序列编号不一致问题，实现 PDB 3D 残基到 UniProt 序列、Pfam/InterPro 结构域与 GO 的逐残基对应。"
+                  }
+                }
               },
               "bio-myvariant": {
                 "title": "MyVariant.info",
-                "description": "Query aggregated human variant annotations across ClinVar, gnomAD, CADD, and dbNSFP."
+                "description": "Query aggregated human variant annotations across ClinVar, gnomAD, CADD, and dbNSFP.",
+                "display": {
+                  "en": {
+                    "summary": "Aggregate variant annotations from ClinVar, gnomAD, CADD, and dbNSFP.",
+                    "description": "Query MyVariant.info to pull unified human genetic variant annotations combining ClinVar, gnomAD, CADD, dbNSFP, and dbSNP in a single lookup."
+                  },
+                  "zh": {
+                    "summary": "聚合查询 ClinVar、gnomAD、CADD 与 dbNSFP 变异注释",
+                    "description": "通过 MyVariant.info 一次性聚合获取人类遗传变异在 ClinVar、gnomAD、CADD、dbNSFP 与 dbSNP 中的多源注释。"
+                  }
+                }
               }
             },
             "reviewedBy": "guchen",
@@ -1333,31 +1703,101 @@
             "connectors": {
               "literature-openalex": {
                 "title": "OpenAlex (Literature)",
-                "description": "Broad cross-disciplinary scholarly works, citation counts, DOIs, and open-access links via built-in literature_search and literature_read. Optional OpenAlex API key raises daily quota."
+                "description": "Broad cross-disciplinary scholarly works, citation counts, DOIs, and open-access links via built-in literature_search and literature_read. Optional OpenAlex API key raises daily quota.",
+                "display": {
+                  "en": {
+                    "summary": "Search cross-disciplinary papers, citations, DOIs, and open-access links.",
+                    "description": "Search OpenAlex across all academic disciplines for papers, authors, venues, citation counts, and open-access links. Adding an optional API key raises daily rate limits."
+                  },
+                  "zh": {
+                    "summary": "跨学科检索学术论文、引文数、DOI 与开放获取全文",
+                    "description": "检索 OpenAlex 全学科论文库，获取文献元数据、作者机构、被引次数及开放获取全文链接；可选配置个人 API Key 提升日限额。"
+                  }
+                }
               },
               "literature-arxiv": {
                 "title": "arXiv (Literature)",
-                "description": "Physics, CS, quantitative biology, and bioinformatics preprints and open-access PDFs via built-in literature_search and literature_read."
+                "description": "Physics, CS, quantitative biology, and bioinformatics preprints and open-access PDFs via built-in literature_search and literature_read.",
+                "display": {
+                  "en": {
+                    "summary": "Search physics, CS, AI, and quantitative biology preprints with full PDFs.",
+                    "description": "Discover and read open-access preprints and full-text PDFs across physics, computer science, machine learning, quantitative biology, and bioinformatics on arXiv."
+                  },
+                  "zh": {
+                    "summary": "检索物理、AI、计算生物等学科 arXiv 预印本与 PDF",
+                    "description": "检索并直接读取 arXiv 上的物理、计算机、人工智能、定量生物学与生物信息学最新预印本及免费 PDF 全文。"
+                  }
+                }
               },
               "literature-pubmed": {
                 "title": "PubMed / NCBI (Literature)",
-                "description": "Biomedical citations, abstracts, and PMC open-access links via built-in literature_search. Optional NCBI API key raises rate limit to 10 req/s."
+                "description": "Biomedical citations, abstracts, and PMC open-access links via built-in literature_search. Optional NCBI API key raises rate limit to 10 req/s.",
+                "display": {
+                  "en": {
+                    "summary": "Search biomedical papers, abstracts, MeSH metadata, and PMC full text.",
+                    "description": "Query PubMed and PubMed Central for peer-reviewed biomedical citations, abstracts, and open-access full texts. Adding an optional NCBI API key raises request throughput."
+                  },
+                  "zh": {
+                    "summary": "检索 PubMed 生物医学论文摘要与 PMC 开放全文",
+                    "description": "检索 PubMed 生物医学文献、摘要与 PubMed Central（PMC）免费全文；可选配置个人 NCBI API Key 提升并发速率。"
+                  }
+                }
               },
               "literature-europepmc": {
                 "title": "Europe PMC (Literature)",
-                "description": "Life sciences abstracts, citation counts, and open-access full-text PDFs via built-in literature_search."
+                "description": "Life sciences abstracts, citation counts, and open-access full-text PDFs via built-in literature_search.",
+                "display": {
+                  "en": {
+                    "summary": "Search life-science abstracts, preprints, citations, and open full texts.",
+                    "description": "Search Europe PMC for peer-reviewed life-science articles, preprints, citation metrics, grant links, and open-access full-text XML/PDFs."
+                  },
+                  "zh": {
+                    "summary": "检索生命科学摘要、预印本、引文与开放获取全文",
+                    "description": "检索 Europe PMC 生命科学文献库，支持同时覆盖同行评审期刊、预印本、被引关系与开放获取全文 PDF。"
+                  }
+                }
               },
               "literature-biorxiv": {
                 "title": "bioRxiv & medRxiv (Literature)",
-                "description": "Biology and clinical health sciences preprints and PDFs via built-in literature_search."
+                "description": "Biology and clinical health sciences preprints and PDFs via built-in literature_search.",
+                "display": {
+                  "en": {
+                    "summary": "Search latest biology and clinical medicine preprints and full-text PDFs.",
+                    "description": "Discover and read recent life-science and clinical health-science preprints from bioRxiv and medRxiv before formal journal publication."
+                  },
+                  "zh": {
+                    "summary": "检索生命科学与临床医学最新 bioRxiv / medRxiv 预印本",
+                    "description": "检索并阅读 bioRxiv 与 medRxiv 最新发布的基础生物学及临床健康科学预印本和完整 PDF，抢先追踪前沿进展。"
+                  }
+                }
               },
               "literature-crossref": {
                 "title": "Crossref (Literature)",
-                "description": "Authoritative DOI metadata, journal records, and publisher PDF links via built-in literature_search and literature_read."
+                "description": "Authoritative DOI metadata, journal records, and publisher PDF links via built-in literature_search and literature_read.",
+                "display": {
+                  "en": {
+                    "summary": "Resolve DOIs to authoritative bibliographic records and publisher links.",
+                    "description": "Verify scholarly DOIs, journal publication metadata, reference lists, and official publisher links through Crossref's authoritative registry."
+                  },
+                  "zh": {
+                    "summary": "通过 DOI 核验权威期刊元数据、参考文献与出版商链接",
+                    "description": "依托 Crossref 官方注册库解析与核验论文 DOI、期刊卷期页码、参考文献列表及出版商原文链接。"
+                  }
+                }
               },
               "literature-semantic-scholar": {
                 "title": "Semantic Scholar (Literature)",
-                "description": "Citation graph, abstracts, and open-access PDFs via built-in literature_search. Configure an optional Semantic Scholar API key to avoid HTTP 429 rate limits."
+                "description": "Citation graph, abstracts, and open-access PDFs via built-in literature_search. Configure an optional Semantic Scholar API key to avoid HTTP 429 rate limits.",
+                "display": {
+                  "en": {
+                    "summary": "Explore papers, abstracts, and citation graphs on Semantic Scholar.",
+                    "description": "Search Semantic Scholar for papers, abstracts, citation networks, and open-access PDFs. Configure an optional personal API key for dedicated quota without rate limits."
+                  },
+                  "zh": {
+                    "summary": "检索 Semantic Scholar 论文摘要、引文网络与开源全文",
+                    "description": "在 Semantic Scholar 中检索论文摘要、高影响力引文图谱及开放获取 PDF；可选配置个人 API Key 避免共享限流。"
+                  }
+                }
               }
             },
             "reviewedBy": "guchen",
@@ -1445,7 +1885,17 @@
             "connectors": {
               "undermind": {
                 "title": "Undermind",
-                "description": "Exhaustive multi-pass AI scientific literature search, citation-trail discovery, and full-text PDF analysis via your Undermind account."
+                "description": "Exhaustive multi-pass AI scientific literature search, citation-trail discovery, and full-text PDF analysis via your Undermind account.",
+                "display": {
+                  "en": {
+                    "summary": "Run deep multi-pass AI literature reviews via your Undermind account.",
+                    "description": "Connect your Undermind account via OAuth for exhaustive multi-round scientific literature discovery, citation-trail exploration, and full-text PDF synthesis."
+                  },
+                  "zh": {
+                    "summary": "连接 Undermind 账号，执行深度多轮 AI 文献综述检索",
+                    "description": "通过 OAuth 连接你的 Undermind 账号，开展穷尽式多轮 AI 文献深度检索、引文链路追踪与全文 PDF 综合分析。"
+                  }
+                }
               }
             },
             "sandboxSkills": {
@@ -1494,7 +1944,17 @@
               "boltz-cloud": {
                 "title": "Boltz Cloud",
                 "description": "Hosted Boltz-2.1 folding & affinity, ADME scoring, molecule screening/design, and protein binder design (BYOK + cost estimation + per-task approval).",
-                "logo": "logos/boltz.png"
+                "logo": "logos/boltz.png",
+                "display": {
+                  "en": {
+                    "summary": "Run cloud Boltz-2.1 folding, ADME, and binder design with your Boltz key.",
+                    "description": "Use your personal Boltz Bio API key to run hosted Boltz-2.1 complex folding, affinity & ADME scoring, molecule screening, and binder design with cost estimates before submission."
+                  },
+                  "zh": {
+                    "summary": "接入个人 Boltz Key，云端运行结构预测、亲和力与分子设计",
+                    "description": "使用个人 Boltz API Key 在 Boltz Bio 云端运行 Boltz-2.1 复合物结构与亲和力预测、ADME 评分、小分子筛选及蛋白结合设计，提交前支持费用估算与确认。"
+                  }
+                }
               }
             },
             "sandboxSkills": {
@@ -1502,6 +1962,61 @@
             },
             "reviewedBy": "guchen",
             "reviewedAt": "2026-11-25"
+          }
+        }
+      }
+    },
+    {
+      "name": "everrouter",
+      "source": "./plugins/everrouter",
+      "description": "Connect your EverRouter API key to run 37 curated molecular design endpoints (protein folding & ensembles, binder design, GPU GNINA docking, OpenMM/orb-mol MD, retrosynthesis, OpenADMET, CSP, OCR, and free read-only wet-lab sourcing) via Tumbleweed Bifrost Gateway.",
+      "category": "AI4Science models",
+      "metadata": {
+        "tumbleweed": {
+          "origin": "official",
+          "status": "listed",
+          "featured": true,
+          "review": {
+            "network": [],
+            "credentials": [
+              {
+                "id": "everrouter",
+                "kind": "api_key",
+                "type": "everrouter",
+                "label": "EverRouter API key",
+                "help": "Create a prepaid API key (hub_...) at everrouter.quantabricks.xyz/api; requests run on QuantaBricks EverRouter under your account.",
+                "envVar": "EVERROUTER_API_KEY",
+                "variable": "EVERROUTER_API_KEY",
+                "required": true,
+                "inject": {
+                  "kind": "mcp",
+                  "server": "everrouter"
+                }
+              }
+            ],
+            "connectors": {
+              "everrouter": {
+                "title": "EverRouter",
+                "description": "Curated 37-endpoint molecular design gateway: BioEmu2/Chai-1/ESMFold2/Boltz-2/OpenFold3, RFdiffusion3/LigandMPNN/BoltzGen, GPU GNINA, OpenMM/orb-mol MD, retrosynthesis, OpenADMET, CSP, OCR, and read-only Onepot/supplier sourcing (BYOK + per-task approval).",
+                "display": {
+                  "en": {
+                    "summary": "Access 37 cloud folding, docking, MD, and med-chem models via your key.",
+                    "description": "Use your personal EverRouter prepaid API key to run 37 molecular design endpoints—folding, binder design, GPU GNINA docking, OpenMM MD, retrosynthesis, OpenADMET, and free supplier sourcing—with per-task approval."
+                  },
+                  "zh": {
+                    "summary": "接入个人 EverRouter Key，一键调用 37 个分子设计云端模型",
+                    "description": "使用个人 EverRouter 预付 API Key 调用 37 个分子与蛋白设计云端模型（折叠、结合蛋白设计、GPU 对接、分子动力学、逆合成、ADMET 及免费化合物查价），付费任务提交前需确认。"
+                  }
+                }
+              }
+            },
+            "sandboxSkills": {
+              "everrouter-protein-design": false,
+              "everrouter-docking-and-md": false,
+              "everrouter-medchem-and-sourcing": false
+            },
+            "reviewedBy": "guchen",
+            "reviewedAt": "2026-12-03"
           }
         }
       }

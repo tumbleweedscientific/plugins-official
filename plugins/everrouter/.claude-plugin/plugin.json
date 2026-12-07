@@ -1,0 +1,43 @@
+{
+  "name": "everrouter",
+  "displayName": "EverRouter",
+  "version": "1.0.0",
+  "description": "Curated EverRouter molecular design connector and workflows (37 endpoints: BioEmu2 ensembles, Chai-1/ESMFold2/Boltz-2/OpenFold3 folding, RFdiffusion3/LigandMPNN/BoltzGen/RFD4 design, GPU GNINA docking, OpenMM/orb-mol MD, POPC membranes, xTB/g-xTB, GenMol/RiemannMol, retrosynthesis, OpenADMET, CSP, OCR, and read-only wet-lab sourcing) via Bifrost AI Gateway with personal EverRouter API key pass-through and explicit per-task approval.",
+  "author": {
+    "name": "Tumbleweed Scientific"
+  },
+  "homepage": "https://everrouter.quantabricks.xyz/#home",
+  "license": "MIT",
+  "metadata": {
+    "tumbleweed": {
+      "domains": [
+        "structural-biology",
+        "protein-design",
+        "docking",
+        "molecular-dynamics",
+        "cheminformatics",
+        "medicinal-chemistry",
+        "admet"
+      ],
+      "maturity": "beta",
+      "connectors": {
+        "everrouter": {
+          "dataSources": ["everrouter"],
+          "domains": ["third-party-platforms"],
+          "requires": {
+            "skills": [
+              "everrouter-protein-design",
+              "everrouter-docking-and-md",
+              "everrouter-medchem-and-sourcing"
+            ]
+          },
+          "homepage": "https://everrouter.quantabricks.xyz/#home",
+          "toolLoading": "lazy",
+          "approvalTools": ["everrouter-everrouter_submit", "everrouter_submit"],
+          "terms": "https://everrouter.quantabricks.xyz/terms.html",
+          "cost": "Billed to your personal EverRouter credit balance ($0.01-$0.30/run typical; sourcing $0); confirm before submit."
+        }
+      }
+    }
+  }
+}

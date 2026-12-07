@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "everrouter": {
+      "type": "http",
+      "url": "https://ai-gateway.tumbleweedscientific.com/mcp/everrouter",
+      "headers": {
+        "X-EverRouter-Api-Key": "${EVERROUTER_API_KEY}"
+      }
+    }
+  }
+}
