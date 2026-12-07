@@ -3,6 +3,13 @@ name: alphafold-database-fetch-and-analyze
 description: Retrieve and analyze AlphaFold predicted structures for a protein. Use when the user provides a specific UniProt Accession ID and wants structural confidence metrics (pLDDT), domain boundary analysis, or disorder assessment. Do not use if the user only has a protein name, gene name, or amino acid sequence — ask for a UniProt ID first.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Download AlphaFold DB structures by UniProt ID and check pLDDT/domains."
+        description: "Fetch precomputed AlphaFold 3D structures and PAE matrices for a UniProt accession, then inspect pLDDT confidence, disordered regions, and domain boundaries."
+      zh:
+        summary: "获取 AlphaFold DB 结构并评估置信度与结构域"
+        description: "下载指定 UniProt 蛋白编号对应的 AlphaFold 预测结构与 PAE 矩阵，自动评估 pLDDT 置信度分布、无序区比例及刚性结构域边界。"
     domains:
     - structural-biology
     - proteomics

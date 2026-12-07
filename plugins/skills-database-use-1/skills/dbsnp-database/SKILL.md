@@ -3,6 +3,13 @@ name: dbsnp-database
 description: Use when you want to look up, map, and search for short genetic variants (SNPs, indels) in NCBI's dbSNP database. Resolves between rsIDs, genomic coordinates in VCF format, and HGVS strings. For an rsID, returns variant type, gene associations, clinical significance, allele frequencies, and genomic coordinates (GRCh38).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Map rsIDs, VCF coordinates, and HGVS notation for short variants in dbSNP."
+        description: "Look up SNPs and short indels in NCBI dbSNP, converting across rsID, GRCh38 VCF, and HGVS formats with allele frequencies, gene context, and clinical links."
+      zh:
+        summary: "在 dbSNP 中互转 rsID、VCF 坐标与 HGVS 变异命名"
+        description: "检索并互转短遗传变异（SNP/Indel）的 rsID、GRCh38 基因组坐标与 HGVS 命名，获取变异类型、关联基因与人群等位基因频率。"
     domains:
     - variant-interpretation
     - genomics

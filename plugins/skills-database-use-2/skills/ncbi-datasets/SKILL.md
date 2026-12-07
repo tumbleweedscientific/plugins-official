@@ -3,6 +3,13 @@ name: ncbi-datasets
 description: Submit compact NCBI Datasets v2 requests for assembly, genome, taxonomy, and related metadata endpoints. Use when a user wants concise NCBI Datasets summaries; save raw JSON or text only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Fetch genome assemblies, gene packages, and taxonomy from NCBI Datasets."
+        description: "Query NCBI Datasets v2 endpoints for reference genome assembly metrics, taxon hierarchies, and structured gene/genome metadata."
+      zh:
+        summary: "从 NCBI Datasets 获取参考基因组组装质量、基因与物种分类元数据"
+        description: "通过 NCBI Datasets v2 接口查询参考基因组组装指标、物种分类体系及结构化基因集数据摘要。"
     domains:
     - genomics
     tags:

@@ -3,6 +3,13 @@ name: bindingdb
 description: Submit compact BindingDB REST API requests for ligand-target binding lookups by PDB, UniProt, or similarity search. Use when a user wants concise BindingDB summaries; save raw payloads only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up experimental ligand-target binding affinities (Ki/IC50) in BindingDB."
+        description: "Search BindingDB by PDB structure, UniProt protein accession, or ligand SMILES similarity to retrieve measured small-molecule binding affinities."
+      zh:
+        summary: "在 BindingDB 中按蛋白、PDB 或化学结构查询实验结合亲和力"
+        description: "通过 PDB 编号、UniProt 蛋白或小分子结构相似性检索 BindingDB 数据库，获取实测的小分子-蛋白靶点结合亲和力记录。"
     domains:
     - cheminformatics
     - medicinal-chemistry

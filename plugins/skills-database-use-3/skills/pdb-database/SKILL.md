@@ -3,6 +3,13 @@ name: pdb-database
 description: Use when you want to search for or download experimentally-determined 3D structures for biomolecules (proteins, nucleic acids, bound ligands). Supports searching by sequence similarity, structure similarity, chemical and other attributes. Also use to get metadata about biomolecular structure experiments.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search and download experimental 3D biomolecular structures from RCSB PDB."
+        description: "Find experimentally solved protein, nucleic-acid, and ligand complex structures in RCSB PDB by sequence, 3D shape, ligand chemistry, or experimental metadata."
+      zh:
+        summary: "检索并下载 RCSB PDB 实验测定的生物大分子 3D 晶体与电镜结构"
+        description: "按蛋白序列相似性、3D 结构相似性、配体化学结构或分辨率等实验属性在 RCSB PDB 搜索并下载蛋白、核酸及复合物三维坐标文件。"
     domains:
     - structural-biology
     tags:

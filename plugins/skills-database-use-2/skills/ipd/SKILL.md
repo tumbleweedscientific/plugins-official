@@ -3,6 +3,13 @@ name: ipd
 description: Submit compact IPD REST requests for HLA allele and cell-level metadata using the public IPD query API. Use when a user wants concise IPD summaries; save raw JSON or text only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up IPD-IMGT/HLA immune alleles and reference cell-line metadata."
+        description: "Query the Immuno Polymorphism Database (IPD) for curated HLA alleles, nomenclature details, and reference cell typing records."
+      zh:
+        summary: "查询 IPD-IMGT/HLA 免疫等位基因与细胞系元数据"
+        description: "检索 EBI IPD 公开接口获取权威的人类白细胞抗原（HLA）等位基因命名、多态性条目及参考分型细胞株信息。"
     domains:
     - immunology
     - genomics

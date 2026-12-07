@@ -3,6 +3,13 @@ name: human-protein-atlas-database
 description: Use when you want to retrieve semi-quantitative protein expression and spatial localisation data from the Human Protein Atlas (HPA).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query Human Protein Atlas protein abundance and subcellular localization."
+        description: "Retrieve immunohistochemistry-backed protein expression across normal human tissues and cancers, blood levels, and organelle localization from Human Protein Atlas."
+      zh:
+        summary: "查询人类蛋白图谱（HPA）蛋白组织丰度与细胞亚细胞定位信息"
+        description: "基于免疫组化与抗体染色证据检索 Human Protein Atlas 中目标蛋白在正常组织、癌组织、血液及细胞核/质/膜中的分布水平。"
     domains:
     - proteomics
     - transcriptomics

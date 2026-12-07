@@ -3,6 +3,13 @@ name: ucsc-conservation-and-tfbs
 description: Fetch Evolutionary Conservation scores (phyloP, phastCons) and Transcription Factor Binding Sites (TFBS) from the UCSC Genome Browser. Use when analyzing whether genomic variants or regions are evolutionarily conserved, functionally important, or bounded by TF regulators across major projects (ENCODE, JASPAR, ReMap).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Fetch phyloP/phastCons conservation and TF binding tracks from UCSC."
+        description: "Retrieve base-wise phyloP and block phastCons evolutionary conservation scores plus ENCODE/JASPAR/ReMap TFBS annotations for variants or genomic intervals."
+      zh:
+        summary: "从 UCSC 获取进化保守性分值与转录因子结合位点"
+        description: "查询基因组位点或区域的 phyloP/phastCons 多物种进化保守性评分，以及 ENCODE、JASPAR 和 ReMap 汇总的转录因子结合位点轨道。"
     domains:
     - genomics
     - epigenomics

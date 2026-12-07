@@ -3,6 +3,13 @@ name: chembl-database
 description: Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures. Use when the user asks about compounds, targets, IC50/Ki values, drug mechanisms, or structure searches.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query ChEMBL for bioactive compounds, IC50/Ki data, and approved drugs."
+        description: "Search ChEMBL for drugs, protein targets, mechanisms of action, quantitative IC50/Ki bioactivities, and chemical structure similarity with rate-limited scripts."
+      zh:
+        summary: "查询 ChEMBL 活性化合物、IC50/Ki 实测活性、靶点及已上市药物"
+        description: "检索 ChEMBL 药物发现数据库中的小分子结构、作用靶点、作用机制、定量 IC50/Ki 生物活性及结构相似性筛选结果。"
     domains:
     - cheminformatics
     - pharmacology

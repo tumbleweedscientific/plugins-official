@@ -3,6 +3,13 @@ name: jaspar-database
 description: Query the JASPAR database for Transcription Factor (TF) binding profiles. Use when retrieving Position Frequency Matrices (PFMs) or Position Weight Matrices (PWMs) for specific TFs, resolving gene symbols to JASPAR Matrix IDs, or getting TF metadata. Supports multiple output formats (MEME, TRANSFAC, PFM, JASPAR, YAML).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Fetch transcription factor binding motifs (PFM/PWM/MEME) from JASPAR."
+        description: "Resolve TF gene symbols to JASPAR matrix IDs and download curated Position Frequency or Weight Matrices (PFM/PWM) in MEME, TRANSFAC, JASPAR, or YAML format."
+      zh:
+        summary: "从 JASPAR 获取转录因子结合基序矩阵（PFM/PWM）与多格式模版"
+        description: "将转录因子基因名解析为 JASPAR 矩阵编号，下载标准 Position Frequency / Weight 矩阵并支持导出 MEME、TRANSFAC、YAML 等格式。"
     domains:
     - epigenomics
     - genomics

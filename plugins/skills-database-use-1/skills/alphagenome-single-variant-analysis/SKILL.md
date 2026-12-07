@@ -3,6 +3,13 @@ name: alphagenome-single-variant-analysis
 description: Analyzes genetic variant effects on gene expression (RNA-seq), chromatin accessibility (DNASE), histone marks (ChIP), and transcription factors using the AlphaGenome API. Use when the user asks about non-coding variant effects, pathogenicity, clinical significance, disease associations, functional effects, gene expression changes, splicing disruption, or regulatory effects in promoters and enhancers. Also use for resolving biological terms to tissue/cell-type ontologies (UBERON/CL) or analyzing variants in chr:pos:ref>alt format.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Analyze how genetic variants alter expression, chromatin, and splicing."
+        description: "Predict single-variant effects on RNA-seq expression, DNASE accessibility, histone marks, and TF binding via AlphaGenome, mapping tissues to ontologies (requires API key)."
+      zh:
+        summary: "用 AlphaGenome 分析单个变异对表达、染色质与剪接的调控效应"
+        description: "解析指定位点变异在特定组织细胞类型下对基因表达、染色质开放性、组蛋白修饰、剪接与转录因子结合的影响（需个人 AlphaGenome Key）。"
     domains:
     - genomics
     - variant-interpretation

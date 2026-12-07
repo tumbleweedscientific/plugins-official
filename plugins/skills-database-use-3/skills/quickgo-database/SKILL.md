@@ -3,6 +3,13 @@ name: quickgo-database
 description: Query the QuickGO and Evidence & Conclusion Ontology (ECO) REST API. Use this when you need to map genes to biological processes, molecular functions, or cellular components, find genes associated with a specific pathway/GO term, or explore the Gene Ontology hierarchy. Do not use for querying drug targets (use OpenTargets) or mechanistic signaling pathway diagrams (use KEGG).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Map genes to Gene Ontology terms and evidence codes via QuickGO."
+        description: "Query EBI QuickGO and Evidence & Conclusion Ontology (ECO) to look up gene GO annotations across biological process, function, and component or browse GO hierarchies."
+      zh:
+        summary: "通过 QuickGO 映射基因的 GO 功能注释、证据编码与层次关系"
+        description: "检索 EMBL-EBI QuickGO 与证据本体（ECO），查询基因在生物过程、分子功能与细胞组分中的 GO 注释或浏览 GO 树状分类体系。"
     domains:
     - proteomics
     - genomics

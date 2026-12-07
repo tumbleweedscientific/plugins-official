@@ -3,6 +3,13 @@ name: cbioportal
 description: Submit compact cBioPortal API requests for studies, molecular profiles, mutations, clinical data, and samples. Use when a user wants concise cBioPortal summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query cBioPortal cancer studies, somatic mutations, and patient profiles."
+        description: "Fetch cancer cohort studies, molecular profiles, gene mutation calls, and clinical sample metadata from cBioPortal for oncology analysis."
+      zh:
+        summary: "查询 cBioPortal 肿瘤研究队列、体细胞突变谱与临床样本信息"
+        description: "检索 cBioPortal 收录的各癌种研究队列、分子测序谱、指定基因突变分布及患者临床病理与样本元数据。"
     domains:
     - genomics
     - clinical

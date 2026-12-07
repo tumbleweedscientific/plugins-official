@@ -3,6 +3,13 @@ name: ensembl-database
 description: Query the Ensembl database to resolve gene, transcript, and protein IDs, fetch genomic or protein sequences, retrieve gene structures (exons), and get variant consequence and effect predictions (VEP). Use this skill as a primary ID translator, genomic sequence database and variant effect prediction tool.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up Ensembl genes, exon structures, sequences, and VEP variant effects."
+        description: "Cross-reference Ensembl, HGNC, RefSeq, and UniProt IDs, fetch genomic/cDNA/protein sequences and transcript structures, and run Variant Effect Predictor (VEP) lookups."
+      zh:
+        summary: "在 Ensembl 互转基因/蛋白 ID、获取序列外显子并运行 VEP 变异预测"
+        description: "解析 Ensembl 基因、转录本与蛋白编号，跨库映射 RefSeq/HGNC/UniProt ID，下载编码及基因序列并查询 VEP 变异功能后果预测。"
     domains:
     - genomics
     - variant-interpretation

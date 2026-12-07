@@ -3,6 +3,13 @@ name: alphagenome-variant-impact-score
 description: Score, annotate, and analyze the functional impact of genetic variants using AlphaGenome Variant Impact (AVI) scores. Query variants in chr:pos:ref>alt format, annotate VCF/tabular callsets, perform saturation mutagenesis window scans (1-based closed chr:start-end), and extract GENCODE v46 GTF gene/exon/junction coordinates all via the AlphaGenome Atlas API.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Score VCF variants and run mutagenesis scans with AlphaGenome AVI scores."
+        description: "Compute AlphaGenome Variant Impact (AVI) functional scores across VCF callsets or saturation mutagenesis windows alongside GENCODE gene/junction tracks (requires API key)."
+      zh:
+        summary: "批量计算变异 AVI 功能影响评分并开展饱和突变窗口扫描"
+        description: "对 VCF/表格变异集批量计算 AlphaGenome 变异影响评分（AVI），支持全长饱和诱变窗口扫描及外显子剪接结构对照（需个人 Key，仅限科研）。"
     domains:
     - genomics
     - variant-interpretation

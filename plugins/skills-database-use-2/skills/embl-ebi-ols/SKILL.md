@@ -3,6 +3,13 @@ name: embl-ebi-ols
 description: Query and search the EMBL-EBI Ontology Lookup Service (OLS) for biomedical ontology terms, definitions, and hierarchies across 250+ ontologies (e.g., GO, DOID, HP). Use when the user asks to search for terms, retrieve details, navigate hierarchies (parents, children, ancestors), look up properties and individuals, get autocomplete suggestions, or access ontology metadata and statistics.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search 250+ biomedical ontologies (GO, DOID, HP, EFO) via EBI OLS."
+        description: "Look up term definitions, synonyms, and parent-child hierarchies across 250+ curated biomedical ontologies through the EMBL-EBI Ontology Lookup Service."
+      zh:
+        summary: "用 EBI OLS 检索 GO、DOID 与 EFO 等生物本体术语"
+        description: "在 EMBL-EBI 本体查询服务中搜索标准术语定义、同义词并浏览上下级继承树，支持 EFO、GO、人类表型（HP）及疾病本体（DOID）等。"
     domains:
     - genomics
     - clinical

@@ -3,6 +3,13 @@ name: clinical-trials-database
 description: Query ClinicalTrials.gov via APIv2. Use when you want to search for trials by condition, drug, location, status, or phase; retrieve trial details by NCT ID; check eligibility/inclusion criteria; count trials across conditions or time periods; identify a sponsor's trial portfolio; find recruiting trials for patient matching.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search ClinicalTrials.gov by condition, drug, phase, eligibility, or NCT."
+        description: "Filter ClinicalTrials.gov studies by disease, intervention, trial phase, recruitment status, sponsor, or eligibility criteria and inspect study details by NCT ID."
+      zh:
+        summary: "按疾病、药物或 NCT 号检索全球注册临床试验"
+        description: "支持按疾病适应症、药物干预、临床分期、招募状态、申办方与入排条件筛选全球临床研究，或按 NCT 编号提取完整试验方案与结果字段。"
     domains:
     - clinical
     tags:

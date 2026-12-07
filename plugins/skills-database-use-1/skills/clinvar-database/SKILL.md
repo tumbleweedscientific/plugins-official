@@ -3,6 +3,13 @@ name: clinvar-database
 description: Use when needing clinical significance, pathogenicity classifications (e.g., Pathogenic, Benign, VUS), clinical evidence rationales, or finding "hard positive" benchmark controls for human genomic variants.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Check ClinVar clinical pathogenicity and review rationales for variants."
+        description: "Retrieve ClinVar Pathogenic, Benign, or VUS classifications, review status stars, and clinical evidence rationales for human genetic variants; optional NCBI key raises limits."
+      zh:
+        summary: "查询人类遗传变异在 ClinVar 的临床致病性分级与审核依据"
+        description: "检索特定基因或变异的 ClinVar 致病/良性/意义未明（VUS）分类、复核星级与临床证据说明（可选配置 NCBI API Key 提升检索速率）。"
     domains:
     - variant-interpretation
     - clinical

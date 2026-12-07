@@ -3,6 +3,13 @@ name: hmdb
 description: Submit compact HMDB search requests for metabolites, proteins, diseases, and pathways. Use when a user wants concise HMDB summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search the Human Metabolome Database (HMDB) for metabolites and pathways."
+        description: "Look up human endogenous and exogenous metabolites, chemical structures, associated enzymes/proteins, diseases, and metabolic pathways in HMDB."
+      zh:
+        summary: "检索人类代谢组数据库（HMDB）代谢物、关联蛋白、疾病与代谢通路"
+        description: "按分类关键词检索 HMDB 中人类内源性及外源性小分子代谢物信息、相关酶蛋白、临床疾病关联及生化代谢通路摘要。"
     domains:
     - metabolomics
     tags:

@@ -3,6 +3,13 @@ name: encode-ccres-database
 description: Query the ENCODE Registry of cis-Regulatory Elements (cCREs) via the SCREEN GraphQL API, or make custom queries to the ENCODE Portal REST API for experiments and files (ChIP-seq peaks, etc.). Use when you want to query regulatory annotations or raw experimental data across human cell types.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query ENCODE cis-regulatory elements (cCREs) and ChIP-seq experiments."
+        description: "Search ENCODE SCREEN for candidate promoters, enhancers, and CTCF elements across human cell types, and inspect raw ENCODE Portal ChIP-seq and DNase experiments."
+      zh:
+        summary: "查询 ENCODE 顺式调控元件（cCREs）与细胞系表观组学实验数据"
+        description: "通过 ENCODE SCREEN 与 Portal 接口检索人类不同细胞系中的启动子、增强子、CTCF 绝缘子等调控元件注释及 ChIP-seq/DNase 原始实验信息。"
     domains:
     - epigenomics
     - genomics

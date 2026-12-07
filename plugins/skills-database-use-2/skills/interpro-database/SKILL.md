@@ -3,6 +3,13 @@ name: interpro-database
 description: Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain; annotate genomes with protein families and GO terms. InterPro combines 14 databases (e.g., Pfam, CDD) into one searchable resource. InterPro-N significantly expands annotation and sequence coverage with deep learning. Includes domain architecture (IDA) search.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Identify protein domains, families, and active sites across InterPro."
+        description: "Search 14 unified signature databases (including Pfam and CDD) via InterPro to inspect functional sites, protein family members, domain architectures, and species spread."
+      zh:
+        summary: "在 InterPro 整合库识别蛋白结构域、家族归属、功能位点与物种分布"
+        description: "整合查询 Pfam、CDD 等 14 个特征库的 InterPro 与 InterPro-N 注释，解析蛋白结构域排列、共有家族成员与跨物种分布。"
     domains:
     - proteomics
     - structural-biology

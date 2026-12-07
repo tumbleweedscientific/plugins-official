@@ -3,6 +3,13 @@ name: gwas-catalog
 description: Submit compact GWAS Catalog REST API v2 requests for studies, associations, SNPs, EFO traits, genes, publications, loci, and metadata. Use when a user wants concise GWAS Catalog summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search NHGRI-EBI GWAS Catalog studies, SNPs, genes, and EFO traits."
+        description: "Query GWAS Catalog API v2 for published genome-wide association studies, lead SNPs, mapped genes, EFO traits, and publication metadata."
+      zh:
+        summary: "检索 GWAS Catalog 已发表全基因组关联研究、先导 SNP 与表型条目"
+        description: "查询 NHGRI-EBI GWAS Catalog 数据库收录的关联研究、显著 SNP、映射基因、EFO 疾病表型标签与对应参考文献元数据。"
     domains:
     - genomics
     - variant-interpretation

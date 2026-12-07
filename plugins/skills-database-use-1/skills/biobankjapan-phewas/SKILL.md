@@ -3,6 +3,13 @@ name: biobankjapan-phewas
 description: Fetch compact BioBank Japan PheWAS summaries for single variants by accepting rsID, GRCh38, or GRCh37 input and resolving to the required GRCh37 query. Use when a user wants concise BBJ association results for one variant
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up BioBank Japan PheWAS disease associations for a variant."
+        description: "Accept an rsID or GRCh37/GRCh38 coordinate and query BioBank Japan (BBJ) phenome-wide association results across East Asian clinical traits."
+      zh:
+        summary: "查询单个基因变异在日本生物银行（BioBank Japan）的表型关联"
+        description: "支持输入 rsID、GRCh37 或 GRCh38 坐标（自动映射），检索单个遗传变异在日本生物银行东亚人群队列中的全表型关联研究（PheWAS）汇总。"
     domains:
     - genomics
     - variant-interpretation

@@ -3,6 +3,13 @@ name: epigraphdb
 description: Submit compact EpiGraphDB API requests for ontology, literature, MR, gene-drug, and support-path evidence. Use when a user wants concise EpiGraphDB summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query EpiGraphDB for Mendelian randomization, literature, and drug graphs."
+        description: "Explore causal trait relationships, GWAS-literature links, gene druggability networks, and multi-hop evidence paths in the EpiGraphDB biomedical knowledge graph."
+      zh:
+        summary: "检索 EpiGraphDB 知识图谱中的因果推断（MR）、基因-药物与文献关联"
+        description: "查询 EpiGraphDB 整合的孟德尔随机化因果证据、GWAS 文献支持路径、蛋白互作成药性及多跳生物医学知识关系。"
     domains:
     - genomics
     - pharmacology

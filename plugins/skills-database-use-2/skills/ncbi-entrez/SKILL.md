@@ -3,6 +3,13 @@ name: ncbi-entrez
 description: Submit compact NCBI Entrez E-Utilities requests for PubMed, Gene, Protein, Nucleotide, PMC metadata, and GEO metadata workflows. Use when a user wants concise Entrez search, fetch, summary, or link results; save raw JSON or XML only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search and cross-link PubMed, Gene, Protein, Nucleotide, and GEO records."
+        description: "Query NCBI Entrez E-Utilities across PubMed, Gene, Protein, Nucleotide, PMC, and GEO metadata databases with automatic cross-database record linking and formatted citations."
+      zh:
+        summary: "跨库检索并关联 NCBI 文献、基因、蛋白与 GEO 数据"
+        description: "通过 NCBI E-Utilities 统一执行 PubMed 文献、Gene、Protein、Nucleotide、PMC 与 GEO 数据集的检索、拉取及跨库关联映射。"
     domains:
     - genomics
     - literature

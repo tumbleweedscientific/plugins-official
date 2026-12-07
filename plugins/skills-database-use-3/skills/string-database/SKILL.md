@@ -3,6 +3,13 @@ name: string-database
 description: Query the STRING database for protein-protein interactions (PPIs), functional enrichment, and homology. Use when the user asks about interactions between specific proteins, interaction evidence, confidence scores, protein interaction partners, or pathway enrichments.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query STRING protein-protein interaction networks and pathway enrichment."
+        description: "Search species-specific protein interaction partners, confidence scores, interaction evidence channels, and network functional enrichment in STRING."
+      zh:
+        summary: "查询 STRING 蛋白-蛋白互作网络、置信分值与网络功能富集"
+        description: "按指定物种检索目标蛋白的物理及功能互作伙伴、分项证据渠道权重与综合置信分数，并计算互作网络的功能富集与同源信息。"
     domains:
     - proteomics
     tags:

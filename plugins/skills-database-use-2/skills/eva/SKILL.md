@@ -3,6 +3,13 @@ name: eva
 description: Submit compact EVA REST requests for species metadata and archived variant lookups. Use when a user wants concise European Variation Archive summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search archived genetic variants across species in EMBL-EBI EVA."
+        description: "Query the European Variation Archive (EVA) for species assembly metadata and archived short genetic variants by rsID or narrow genomic region."
+      zh:
+        summary: "在欧洲变异归档库（EVA）检索跨物种参考基因组与已归档基因变异"
+        description: "查询 EMBL-EBI EVA 支持的物种与基因组组装版本元数据，并按 rsID 或精细染色体坐标检索已归档的遗传变异记录。"
     domains:
     - variant-interpretation
     - genomics

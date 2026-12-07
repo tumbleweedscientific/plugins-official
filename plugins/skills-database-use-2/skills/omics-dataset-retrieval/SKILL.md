@@ -3,6 +3,13 @@ name: omics-dataset-retrieval
 description: Use to find, retrieve, catalog, and relevance-audit public omics datasets across GEO, SRA, ArrayExpress, CELLxGENE, and other repositories. Also use when curating a data atlas or assembling a comprehensive multi-study omics cohort, even when the user does not name a specific dataset or repository.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Discover and audit public omics datasets across GEO, SRA, and CELLxGENE."
+        description: "Systematically search, deduplicate, and relevance-audit public multi-omics and single-cell studies across GEO, SRA, ArrayExpress, and CELLxGENE for cohort assembly."
+      zh:
+        summary: "跨 GEO、SRA 与 CELLxGENE 系统筛选公开多组学队列"
+        description: "围绕指定疾病、基因或生物学过程跨多仓库穷尽搜寻转录组、单细胞、空间与多组学公开数据集，去重后评估相关性与组织覆盖度。"
     domains:
     - genomics
     - transcriptomics

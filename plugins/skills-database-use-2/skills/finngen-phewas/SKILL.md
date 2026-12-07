@@ -3,6 +3,13 @@ name: finngen-phewas
 description: Fetch compact FinnGen PheWAS summaries for single variants by accepting rsID, GRCh37, or GRCh38 input and resolving to the required GRCh38 query. Use when a user wants concise FinnGen association results for one variant
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up FinnGen PheWAS disease associations for a single variant."
+        description: "Accept an rsID or GRCh37/GRCh38 coordinate and query FinnGen phenome-wide association statistics across Finnish biobank clinical endpoints."
+      zh:
+        summary: "查询单个基因变异在芬兰基因队列（FinnGen）的全表型关联（PheWAS）"
+        description: "输入 rsID、GRCh37 或 GRCh38 坐标（自动映射），检索 FinnGen 大规模芬兰人群队列中该变异相关的疾病临床终点统计汇总。"
     domains:
     - genomics
     - variant-interpretation

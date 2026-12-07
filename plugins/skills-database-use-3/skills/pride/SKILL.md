@@ -3,6 +3,13 @@ name: pride
 description: Submit compact PRIDE Archive API requests for proteomics project discovery and project-level metadata. Use when a user wants concise PRIDE summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Discover mass-spectrometry proteomics projects and metadata in PRIDE."
+        description: "Search the EMBL-EBI PRIDE Archive by keywords or PXD accession to review mass-spectrometry proteomics experimental designs, organisms, and project metadata."
+      zh:
+        summary: "在 EMBL-EBI PRIDE 数据库检索质谱蛋白质组学项目与实验元数据"
+        description: "按关键词或 PXD 编号搜索 PRIDE Archive 公开蛋白质组库，查看质谱仪器、物种、样品处理描述及实验数据文件元数据。"
     domains:
     - proteomics
     tags:

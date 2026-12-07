@@ -3,6 +3,13 @@ name: openfda-database
 description: Query, search, and download data from the openFDA API for drugs, devices, foods, tobacco, cosmetics, animal and veterinary products, substances, and transparency data. Use for FDA adverse events, recalls, labeling, approvals, shortages, 510(k) clearances, NDC lookups, and any FDA safety or regulatory data query across all 28 API endpoints.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query openFDA drug approvals, adverse events, labels, and recalls."
+        description: "Search across 28 openFDA regulatory endpoints—including drug approvals, FAERS safety reports, labels, NDC codes, and device 510(k) clearances; optional key raises daily quota."
+      zh:
+        summary: "检索 openFDA 药品审批、不良反应报告、说明书及器械召回记录"
+        description: "覆盖 28 个 openFDA 监管数据接口，查询美国 FDA 药品批准、FAERS 不良事件、官方说明书、短缺与器械 510(k) 信息（可选配置 API Key 提额）。"
     domains:
     - pharmacology
     - clinical

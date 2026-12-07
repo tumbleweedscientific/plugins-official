@@ -3,6 +3,13 @@ name: gtex-database
 description: Use when you want to retrieve quantitative RNA expression data and variant eQTL information from the GTEx (Genotype-Tissue Expression) Project across 54 non-diseased tissue sites.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query baseline RNA expression and eQTLs across 54 human tissues in GTEx."
+        description: "Retrieve GTEx v2 median tissue TPM profiles across 54 non-diseased human tissues and inspect significant cis-eQTL variant effects for genes or regions."
+      zh:
+        summary: "在 GTEx 查询基因在 54 种正常人体组织的 RNA 表达与 eQTL 效应"
+        description: "获取基因在 GTEx 54 种正常人体组织中的基线表达中位数（TPM）排序，并检索单碱基变异或染色体区域内的显著单组织 eQTL 调控信息。"
     domains:
     - transcriptomics
     - genomics

@@ -3,6 +3,13 @@ name: mgnify
 description: Submit compact MGnify API requests for microbiome studies, samples, and biome metadata. Use when a user wants concise MGnify summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search MGnify microbiome metagenomic studies, samples, and biomes."
+        description: "Query EMBL-EBI MGnify to inspect public microbiome studies, environmental or host biome classifications, and metagenomic sample metadata."
+      zh:
+        summary: "检索 EMBL-EBI MGnify 宏基因组与微生物组研究、样本与生境分类"
+        description: "按研究号、样本号或环境生境（Biome）类别查询 MGnify 公开微生物组数据库，获取宏基因组测序研究与样本元数据摘要。"
     domains:
     - microbiome
     - genomics

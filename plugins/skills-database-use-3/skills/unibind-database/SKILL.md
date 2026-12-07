@@ -3,6 +3,13 @@ name: unibind-database
 description: Queries the UniBind database for experimentally validated transcription factor (TF) binding sites. Use when retrieving direct TF-DNA interaction datasets, downloading binding site coordinates (BED/FASTA) for local analysis, or listing available datasets by species, cell line, or TF name. Don't use to query specific intervals, locations, genes, motif models or expression data.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Download validated transcription factor binding site datasets from UniBind."
+        description: "Browse and download BED/FASTA datasets of ChIP-seq + JASPAR validated TF-DNA binding sites across 9 species by transcription factor, cell line, or tissue."
+      zh:
+        summary: "从 UniBind 检索并下载经实验验证的转录因子直接结合位点数据"
+        description: "按物种（9 大物种）、细胞系或转录因子名称检索并下载结合 ChIP-seq 与 JASPAR 基序校验的高置信 TF-DNA 直接结合位点 BED/FASTA 数据集。"
     domains:
     - epigenomics
     tags:

@@ -3,6 +3,13 @@ name: gnomad-database
 description: Query the Genome Aggregation Database (gnomAD). Use when determining the rarity or allele frequency of specific genetic variants, retrieving gene constraint metrics (pLI, LOEUF) to assess loss-of-function intolerance, finding variants in a genomic region or gene, or querying structural variants. Don't use for analyzing individual patient genomes, tracking somatic mutations in cancer (use COSMIC), or requesting raw sequencing reads (use ENA).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query gnomAD ancestry allele frequencies and pLI/LOEUF gene constraint."
+        description: "Look up global and ancestry-stratified variant frequencies, LoF constraint metrics (pLI, LOEUF), and structural variants in gnomAD to assess rarity and intolerance."
+      zh:
+        summary: "查询 gnomAD 各人群等位基因频率与基因功能缺失约束（pLI/LOEUF）"
+        description: "检索 gnomAD 数据库中指定遗传变异在全球及细分人群中的频率稀有度，并获取基因级 pLI、LOEUF 约束分值以评估致病性与基因敲除耐受性。"
     domains:
     - genomics
     - variant-interpretation

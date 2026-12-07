@@ -3,6 +3,13 @@ name: rhea
 description: Submit compact Rhea reaction search requests for biochemical reactions and reaction IDs. Use when a user wants concise Rhea summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search balanced biochemical reactions, EC numbers, and IDs in Rhea."
+        description: "Look up mass- and charge-balanced enzymatic reactions by Rhea ID, EC number, or metabolite names, with links to ChEBI chemical participants."
+      zh:
+        summary: "检索 Rhea 数据库中质量/电荷守恒的酶促生化反应与 EC 编号"
+        description: "按 Rhea 编号、EC 酶学分类号或底物/产物名称检索严谨平衡的生物化学反应方程式及 ChEBI 化学物质关联条目。"
     domains:
     - metabolomics
     - proteomics

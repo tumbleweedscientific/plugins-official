@@ -3,6 +3,13 @@ name: pharmgkb
 description: Submit compact PharmGKB API requests for genes, variants, clinical annotations, dosing guidelines, and search. Use when a user wants concise PharmGKB summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up PharmGKB pharmacogenomic variants and drug dosing guidelines."
+        description: "Query PharmGKB for gene-drug clinical annotations, pharmacogenomic variants, metabolism pathways, and CPIC/DPWG genotype-guided dosing guidelines."
+      zh:
+        summary: "查询 PharmGKB 药物基因组学变异注释与个体化给药指南"
+        description: "检索 PharmGKB 中基因-药物临床关联注释、影响药效或毒性的药物基因变异位点及基于基因型的剂量调整指南摘要。"
     domains:
     - pharmacology
     - variant-interpretation

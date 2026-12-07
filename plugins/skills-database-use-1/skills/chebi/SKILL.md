@@ -3,6 +3,13 @@ name: chebi
 description: Submit compact ChEBI 2.0 API requests for chemical search, compound lookup, ontology traversal, and structure metadata. Use when a user wants concise ChEBI summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search ChEBI chemical entities, ontologies, and molecular structures."
+        description: "Query EMBL-EBI ChEBI 2.0 by name or identifier to inspect small-molecule structures, chemical classifications, and parent/child ontology relationships."
+      zh:
+        summary: "检索 ChEBI 化学小分子实体、分子结构与化学分类本体关系"
+        description: "在 ChEBI 2.0 中按名称或编号查询小分子化合物结构信息、质子化角色及化学分类学上下级本体关系。"
     domains:
     - cheminformatics
     - metabolomics

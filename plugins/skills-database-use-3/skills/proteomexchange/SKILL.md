@@ -3,6 +3,13 @@ name: proteomexchange
 description: Submit compact ProteomeXchange PROXI requests for datasets, libraries, peptidoforms, proteins, PSMs, spectra, and USI examples. Use when a user wants concise PROXI summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query ProteomeXchange PROXI datasets, peptidoforms, and MS spectra."
+        description: "Inspect cross-repository ProteomeXchange PROXI records for proteomics datasets, spectral libraries, peptidoforms, PSMs, and Universal Spectrum Identifiers."
+      zh:
+        summary: "用 PROXI 接口检索跨库蛋白组数据集与质谱图"
+        description: "查询 ProteomeXchange PROXI 标准化接口中的跨库蛋白质组数据集、谱图库、修饰肽型、PSM 匹配及标准谱图标识符（USI）。"
     domains:
     - proteomics
     tags:

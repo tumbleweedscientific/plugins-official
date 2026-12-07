@@ -3,6 +3,13 @@ name: bgee
 description: Submit compact Bgee SPARQL requests for healthy wild-type expression metadata and ontology-aware lookup patterns. Use when a user wants concise Bgee summaries; save raw results only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query normal wild-type tissue expression across species in Bgee."
+        description: "Run targeted Bgee SPARQL lookups by anatomy ontology or species to retrieve curated healthy baseline gene expression metadata across organisms."
+      zh:
+        summary: "查询 Bgee 多物种健康野生型组织与细胞本体基线基因表达"
+        description: "通过解剖本体与物种条件检索 Bgee 数据库，获取经过人工整理的多物种正常野生型组织基因表达基线元数据。"
     domains:
     - transcriptomics
     - genomics

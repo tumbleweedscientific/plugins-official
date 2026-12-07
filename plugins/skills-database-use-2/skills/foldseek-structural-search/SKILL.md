@@ -3,6 +3,13 @@ name: foldseek-structural-search
 description: Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API. Use ONLY when the user provides a physical 3D coordinate file (.cif, .mmcif, or .pdb) and wants to find structurally similar proteins. Do NOT use if the user only provides a protein sequence, gene name, or UniProt ID.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Find structurally similar proteins for a 3D PDB or mmCIF file via Foldseek."
+        description: "Upload a 3D .pdb or .cif structure to the Foldseek server to search PDB, AlphaFold DB, and MGnify for remote structural homologs and alignment metrics."
+      zh:
+        summary: "上传 PDB/CIF 结构用 Foldseek 检索跨库相似蛋白"
+        description: "提交真实蛋白三维坐标文件到 Foldseek 服务，在 PDB、AlphaFold DB 与 MGnify 等结构库中高速检索结构同源蛋白并解读比对指标。"
     domains:
     - structural-biology
     tags:

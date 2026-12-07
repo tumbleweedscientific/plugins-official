@@ -3,6 +3,13 @@ name: metabolights
 description: Submit compact MetaboLights requests for study discovery and study-level metabolomics metadata. Use when a user wants concise MetaboLights summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Discover metabolomics studies and metadata by accession in MetaboLights."
+        description: "Browse EMBL-EBI MetaboLights for public metabolomics studies by keyword or MTBLS accession to review experimental platforms and sample designs."
+      zh:
+        summary: "在 MetaboLights 检索公开代谢组学研究与元数据"
+        description: "搜索或按 MTBLS 编号查询 MetaboLights 代谢组学库，快速查看研究设计、检测平台与实验样本注释摘要。"
     domains:
     - metabolomics
     tags:

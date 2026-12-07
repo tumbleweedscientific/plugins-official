@@ -3,6 +3,13 @@ name: rnacentral
 description: Submit compact RNAcentral API requests for RNA entry browsing, single-entry lookup, and cross-reference retrieval. Use when a user wants concise RNAcentral summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up non-coding RNA sequences and cross-references in RNAcentral."
+        description: "Retrieve curated non-coding RNA entries, URS identifiers, organism mappings, and cross-references across miRBase, Rfam, and Ensembl in RNAcentral."
+      zh:
+        summary: "检索 RNAcentral 非编码 RNA 序列条目与跨数据库交叉索引"
+        description: "按 URS 编号、物种或关键词查询 RNAcentral 非编码 RNA 参考库，获取序列注释及与 Rfam、miRBase 等数据库的交叉关联。"
     domains:
     - transcriptomics
     - genomics

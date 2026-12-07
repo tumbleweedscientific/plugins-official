@@ -3,6 +3,13 @@ name: tpmi-phewas
 description: Fetch compact TPMI PheWAS summaries for single variants by accepting rsID, GRCh37, or GRCh38 input and resolving to the required GRCh38 query. Use when a user wants concise TPMI association results for one variant
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up Taiwan Precision Medicine Initiative (TPMI) PheWAS for a variant."
+        description: "Accept an rsID or GRCh37/GRCh38 coordinate and query Taiwan Precision Medicine Initiative (TPMI) phenome-wide variant-trait associations."
+      zh:
+        summary: "查询单个基因变异在台湾精准医学队列（TPMI）的表型关联结果"
+        description: "输入 rsID、GRCh37 或 GRCh38 变异坐标，检索台湾精准医学计划（TPMI）人群队列中的全表型关联统计摘要。"
     domains:
     - genomics
     - variant-interpretation

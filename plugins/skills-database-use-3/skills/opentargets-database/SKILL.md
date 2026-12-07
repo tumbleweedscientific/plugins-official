@@ -3,6 +3,13 @@ name: opentargets-database
 description: Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query Open Targets for target-disease evidence, tractability, and drugs."
+        description: "Explore Open Targets Platform associations uniting GWAS/eQTL genetics, pathways, known drugs, and target safety/tractability assessments for therapeutic target discovery."
+      zh:
+        summary: "查询 Open Targets 靶点-疾病关联证据、成药性及在研药物信息"
+        description: "检索 Open Targets 平台整合的遗传学（GWAS/eQTL）、信号通路、在研药物与安全性/成药性评估数据，辅助治疗靶点筛选。"
     domains:
     - pharmacology
     - genomics

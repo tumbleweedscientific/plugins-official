@@ -3,6 +3,13 @@ name: uniprot-database
 description: Access protein metadata, function, taxonomy, and sequences across UniProtKB, UniParc, and UniRef. Use when searching for proteins, mapping identifiers, or retrieving functional annotations and publications. Don't use for sequence alignment, protein folding, or sequence similarity search (use specialized skills for those tasks).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search UniProtKB, UniParc, and UniRef for protein sequences and functions."
+        description: "Query UniProt for reviewed protein entries, functional domains, taxonomy, cross-references, sequence isoforms, and identifier mappings."
+      zh:
+        summary: "在 UniProt 查询蛋白序列、功能注释与跨库索引"
+        description: "检索 UniProt 蛋白质知识库及序列归档库，获取经过审校的蛋白功能注释、结构域、物种分类、异构体序列及跨库编号映射。"
     domains:
     - proteomics
     tags:

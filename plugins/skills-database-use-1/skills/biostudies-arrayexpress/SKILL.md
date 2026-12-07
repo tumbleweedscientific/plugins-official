@@ -3,6 +3,13 @@ name: biostudies-arrayexpress
 description: Submit compact BioStudies and ArrayExpress API requests for free-text search and accession-based study retrieval. Use when a user wants concise BioStudies summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search BioStudies and ArrayExpress for public functional genomics studies."
+        description: "Query EBI BioStudies and ArrayExpress by keywords or study accession to inspect experimental designs, sample annotations, and dataset metadata."
+      zh:
+        summary: "检索 BioStudies 与 ArrayExpress 公开实验研究"
+        description: "按关键词或研究编号检索欧洲生信所 BioStudies 与 ArrayExpress 资源库，获取公开功能基因组实验设计、样本注释及数据文件元数据。"
     domains:
     - transcriptomics
     - genomics

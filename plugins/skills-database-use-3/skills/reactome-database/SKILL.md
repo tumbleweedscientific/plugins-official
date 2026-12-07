@@ -3,6 +3,13 @@ name: reactome-database
 description: Query the Reactome database (Analysis and Content Services). Use when the user asks about pathway analysis, gene list enrichment, retrieving results by token, finding unmapped or not-found identifiers, mapping identifiers, reaction participants (inputs, outputs), pathway hierarchy (including top-level pathways), diagram export, cross-reference mapping, or searching the knowledgebase.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run gene pathway enrichment and inspect Reactome signaling networks."
+        description: "Submit gene or protein lists to Reactome Analysis Services for pathway enrichment, check unmapped IDs, inspect reaction participants, and export pathway diagrams."
+      zh:
+        summary: "查询 Reactome 信号通路层级结构并运行基因列表通路富集分析"
+        description: "调用 Reactome 分析与内容接口开展基因/蛋白列表通路富集分析、核查未映射标识、查看生化反应参与者并导出通路图。"
     domains:
     - genomics
     - proteomics

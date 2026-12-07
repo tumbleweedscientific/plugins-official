@@ -3,6 +3,13 @@ name: pubchem-database
 description: Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics. Use when a user asks about a specific chemical, drug, or molecule.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search PubChem compounds by name, CID, or SMILES and fetch properties."
+        description: "Resolve chemical names, CIDs, or SMILES in PubChem to retrieve physicochemical properties, bioassay summaries, and substructure or similarity search hits."
+      zh:
+        summary: "在 PubChem 按名称、CID 或 SMILES 查询化合物性质与相似结构"
+        description: "解析化合物名称、CID 或 SMILES 结构，检索 PubChem 理化属性、生物活性测定结果及子结构与结构相似性搜索命中化合物。"
     domains:
     - cheminformatics
     - medicinal-chemistry

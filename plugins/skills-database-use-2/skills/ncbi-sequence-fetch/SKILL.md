@@ -3,6 +3,13 @@ name: ncbi-sequence-fetch
 description: Retrieve protein and nucleotide sequences from NCBI databases using E-utilities. Supports direct accession lookup, CDS translation, gene+organism search, locus lookup, PubMed-linked sequences, patent protein extraction, and organism+length fallback search. Use when you need to fetch biological sequences by accession, gene name, locus tag, PubMed ID, or patent number.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Fetch FASTA/GenBank protein and DNA sequences or CDS from NCBI."
+        description: "Download nucleotide and protein sequences from NCBI by accession, gene and organism, genomic locus, PubMed link, or patent number; optional NCBI key increases speed."
+      zh:
+        summary: "按登录号、基因或位点从 NCBI 下载蛋白、核酸序列与编码区翻译"
+        description: "支持按序列号、基因加物种、基因组区间、PubMed 关联或专利号提取 NCBI FASTA/GenBank 序列及 CDS 翻译（可选配置 NCBI Key 提速）。"
     domains:
     - genomics
     - proteomics

@@ -3,6 +3,13 @@ name: alphagenome-atlas-website-links
 description: Constructs deep-links and URLs for the AlphaGenome Atlas website. Supports generating single-variant exploration links (1-based VCF-style coordinates), genomic locus views (1-based closed chr:start-end), candidate summary tables, and AlphaGenome reference vs. alternate predictions. Use when visualizing, exploring, charting, or linking genetic variants and genomic loci on the AlphaGenome Atlas, or when asked to inspect, view, or link predictions for a genomic variant. Don't use for computing raw AlphaGenome variant predictions directly without Atlas URLs (use alphagenome-single-variant-analysis or alphagenome-variant-impact-score).
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Generate deep-links to variant and genomic locus views in AlphaGenome Atlas."
+        description: "Build direct interactive URLs and summary tables linking genomic variants or coordinate windows to reference-vs-alternate predictions on the AlphaGenome Atlas."
+      zh:
+        summary: "生成直达 AlphaGenome Atlas 网页交互视图的变异与基因位点链接"
+        description: "为单碱基 VCF 变异位点或染色体区间生成可点击直达的 AlphaGenome Atlas 网页链接与候选变异汇总表，方便交互浏览参考与突变预测对比。"
     domains:
     - genomics
     - variant-interpretation

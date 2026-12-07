@@ -3,6 +3,13 @@ name: kegg-query
 description: 'Query KEGG database for drug information, pathway analysis, and disease-drug-target discovery. Use this skill when: (1) Looking up drug information including efficacy, targets, metabolism, and interactions, (2) Analyzing metabolic or signaling pathways to retrieve genes, compounds, and modules, (3) Discovering disease-associated drugs, genes, and pathways for drug repurposing.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query KEGG pathways, drug targets, metabolism, and disease links."
+        description: "Look up KEGG drugs, target genes, efficacy, drug interactions, metabolic/signaling pathways, functional modules, and disease-gene associations."
+      zh:
+        summary: "检索 KEGG 生物通路、药物靶点、相互作用与疾病-基因关联数据"
+        description: "查询 KEGG 数据库中的药物药效与靶点、代谢与信号传导通路成员基因及小分子化合物、功能模块和疾病关联药物发现线索。"
     domains:
     - genomics
     - pharmacology

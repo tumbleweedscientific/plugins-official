@@ -3,6 +3,13 @@ name: ukb-topmed-phewas
 description: Fetch compact UKB-TOPMed PheWAS summaries for single variants by accepting rsID, GRCh37, or GRCh38 input and resolving to the required GRCh38 query. Use when a user wants concise UKB-TOPMed association results for one variant
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up UK Biobank and TOPMed PheWAS associations for a single variant."
+        description: "Accept an rsID or GRCh37/GRCh38 coordinate and retrieve UK Biobank and TOPMed phenome-wide association statistics for clinical and biomarker traits."
+      zh:
+        summary: "查询单个变异在 UK Biobank 与 TOPMed 的表型关联"
+        description: "输入 rsID、GRCh37 或 GRCh38 坐标（自动映射），检索 UK Biobank 与 TOPMed 大样本队列中该变异关联的疾病与表型统计结果。"
     domains:
     - genomics
     - variant-interpretation

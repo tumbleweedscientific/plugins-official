@@ -3,6 +3,13 @@ name: eqtl-catalogue
 description: Submit compact eQTL Catalogue API requests for association retrieval and documented metadata endpoints. Use when a user wants concise public eQTL Catalogue summaries
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Look up uniformly processed eQTL Catalogue tissue/cell variant associations."
+        description: "Query the EBI eQTL Catalogue for summary statistics linking genetic variants to gene and transcript expression across harmonised tissue and cell-type cohorts."
+      zh:
+        summary: "在 EBI eQTL Catalogue 中按组织与细胞类型查询表达数量性状位点"
+        description: "检索经过统一重分析的 EBI eQTL Catalogue 公开研究与变异-基因表达关联统计，辅助非编码 GWAS 变异的调控靶基因定位。"
     domains:
     - transcriptomics
     - genomics

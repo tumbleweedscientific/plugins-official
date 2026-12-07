@@ -3,6 +3,13 @@ name: ncbi-clinicaltables
 description: Submit compact Clinical Tables NCBI Gene requests for human gene lookup, pagination, and field selection. Use when a user wants concise autocomplete-style human gene search results
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run fast human gene lookup and symbol matching via NCBI Clinical Tables."
+        description: "Search human genes quickly with prefix autocomplete, symbol/alias matching, and customizable field projections via the NLM Clinical Tables Gene API."
+      zh:
+        summary: "通过 NCBI Clinical Tables 快速模糊匹配与检索人类基因条目"
+        description: "利用美国国立医学图书馆 Clinical Tables 接口按前缀、别名或自定义字段快速定位人类基因记录并返回分页精简汇总。"
     domains:
     - genomics
     - clinical
