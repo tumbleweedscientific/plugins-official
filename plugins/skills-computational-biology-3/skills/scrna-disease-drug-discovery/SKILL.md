@@ -3,6 +3,13 @@ name: scrna-disease-drug-discovery
 description: Use for end-to-end disease-focused scRNA-seq analysis that integrates cell states, differential expression, and human genetic evidence to prioritize therapeutic targets.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Prioritize drug targets by fusing disease scRNA-seq with human genetics."
+        description: "Combine cell-type differential expression, pathways, and cell communication from disease scRNA-seq with Open Targets GWAS, burden, TWAS, and eQTL support to rank druggable targets."
+      zh:
+        summary: "融合疾病单细胞转录组与人类遗传证据发现核心成药靶点"
+        description: "将病例-对照 scRNA-seq 揭示的致病细胞群、差异基因及通讯网络，与 Open Targets、罕见变异负荷及 eQTL 遗传证据交叉验证，筛选高成药性靶点。"
     domains:
     - single-cell
     - pharmacology

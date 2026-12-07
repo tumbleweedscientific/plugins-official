@@ -3,6 +3,13 @@ name: target-tractability-druggability
 description: Use to assess whether a human target is druggable and which modality is most viable. Integrates Open Targets tractability, known drugs, DepMap essentiality, safety, structural pocket detection, and evidence for small molecules, antibodies, or degraders; triggers on druggable pocket or modality-selection questions.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Assess target druggability and best therapeutic modality across pockets and data."
+        description: "Combine Open Targets tractability, DepMap essentiality, safety liabilities, fpocket 3D pocket analysis, and literature to score viability for small molecules, antibodies, or degraders."
+      zh:
+        summary: "结合口袋检测与多源数据评估靶点成药性及最佳干预模态"
+        description: "整合 Open Targets 成药性分级、DepMap 必需性、安全隐患与 PDB/AlphaFold 结构 fpocket 口袋检测结果，对比打分小分子、抗体或降解剂的开发可行性。"
     domains:
     - pharmacology
     - structural-biology

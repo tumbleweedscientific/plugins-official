@@ -3,6 +3,13 @@ name: scrna-trajectory-inference
 description: Use to infer differentiation or disease trajectories from scRNA-seq, including pseudotime, branch structure, RNA velocity, terminal states, and cell-fate probabilities.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Infer scRNA-seq pseudotime, branches, RNA velocity, and cell fates."
+        description: "Reconstruct cellular differentiation or disease trajectories from preprocessed scRNA-seq data, estimating pseudotime, branching lineages, driver genes, and CellRank fate probabilities."
+      zh:
+        summary: "推断单细胞分化轨迹、拟时序、RNA 速率与细胞命运概率"
+        description: "从预处理好的 scRNA-seq 数据重建细胞发育或病变演化轨迹，分析拟时序排序、分支结构、RNA 速率方向及 CellRank 终末命运概率。"
     domains:
     - single-cell
     - transcriptomics

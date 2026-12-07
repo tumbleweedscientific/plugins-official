@@ -3,6 +3,13 @@ name: tissue-expression-specificity
 description: Use to determine where a human target is expressed and assess expression-based on-target safety. Integrates GTEx and Human Protein Atlas tissue profiles, ranks high-baseline organs, computes tissue-specificity/tau and cross-atlas concordance, and flags vital-organ liabilities; accepts gene symbols, Ensembl IDs, or UniProt accessions.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Profile target expression in GTEx and HPA to flag vital-organ safety risks."
+        description: "Compare normal tissue RNA and consensus profiles across GTEx and Human Protein Atlas, compute tau specificity scores, check concordance, and flag potential on-target organ toxicities."
+      zh:
+        summary: "结合 GTEx 与人类蛋白图谱评估靶点组织特异性及器官安全风险"
+        description: "交叉分析基因在 GTEx 与 HPA 人体正常组织中的表达谱，计算组织特异性指标 τ、排查高表达基线及重要脏器在靶毒性隐患并输出详尽报告。"
     domains:
     - transcriptomics
     - proteomics

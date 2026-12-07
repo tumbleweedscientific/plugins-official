@@ -3,6 +3,13 @@ name: drug-repurposing-indication-expansion
 description: Use to nominate approved or clinical drugs for a new disease indication by reversing a disease expression signature with LINCS L1000/Connectivity Map (CMap). Can start from a disease name, up/down genes, or DE table and emphasizes indication expansion, Repurposing Hub annotations, controls, and ranked clinically annotated candidates.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Nominate approved or clinical drugs for new uses via CMap signature reversal."
+        description: "Score disease expression signatures against LINCS L1000 drug profiles, cross-reference Repurposing Hub clinical annotations and positive controls, and rank repurposable drug candidates."
+      zh:
+        summary: "通过 LINCS L1000 基因特征反转发掘已上市药物的新适应症"
+        description: "输入疾病名称或差异表达基因集，在 CMap 药物扰动谱中匹配能够逆转疾病转录状态的已上市及临床期药物，结合药物重定位库注释输出高可信候选清单。"
     domains:
     - pharmacology
     - clinical

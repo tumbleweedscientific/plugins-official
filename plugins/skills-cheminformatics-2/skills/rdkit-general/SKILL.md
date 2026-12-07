@@ -3,6 +3,13 @@ name: rdkit-general
 description: Generates 2D chemical structure depictions (PNG/SVG), interactive HTML compound grids, standalone chemical applications/visualizers, and ChemDraw (.cdxml/.cdx) documents using ACS 1996 publication styling; validates IUPAC/stereochemical nomenclature and provides shared RDKit version compatibility helpers.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Draw publication 2D structures, HTML grids, and ChemDraw files."
+        description: "Render ACS-1996 styled PNG/SVG molecule depictions, build sortable interactive HTML compound grids, convert to ChemDraw .cdxml/.cdx files, and verify IUPAC nomenclature."
+      zh:
+        summary: "绘制发表级二维分子图、交互式结构网格与 ChemDraw 文档"
+        description: "生成符合 ACS 1996 期刊规范的高清分子二维结构图、可筛选排序的交互式 HTML 化合物矩阵与 .cdxml/.cdx 文档，并自动校验化学命名合规性。"
     domains:
     - cheminformatics
     - visualization

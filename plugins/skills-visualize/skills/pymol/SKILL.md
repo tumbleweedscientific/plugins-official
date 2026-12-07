@@ -3,6 +3,13 @@ name: pymol
 description: Visualize, analyze, and render protein and molecular structures using PyMOL. Use when the user wants to create images of protein structures, perform structural alignments or superposition, measure distances or contacts, highlight binding sites or active site residues, color by B-factor/pLDDT, or analyze protein-ligand interactions. Do not use for docking, molecular dynamics, or sequence-only analysis.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Render publication-ready 3D protein and ligand visuals with PyMOL."
+        description: "Load PDB or mmCIF structures into headless PyMOL to align conformations, measure binding contacts, color by B-factor or pLDDT confidence, and render high-resolution images."
+      zh:
+        summary: "用 PyMOL 对蛋白及配体三维结构进行叠合、测量与高清渲染"
+        description: "在无界面 PyMOL 中加载 PDB/mmCIF 蛋白与小分子结构，执行结构叠合、活性口袋高亮、原子距离测量及按 pLDDT/B 因子着色出图。"
     domains:
     - structural-biology
     - visualization

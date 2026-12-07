@@ -3,6 +3,13 @@ name: drug-bioactivity-chembl
 description: Use to profile a compound's potency, binding affinity, and target selectivity from ChEMBL, or rank compounds for one target. Accepts compound names, ChEMBL IDs, or SMILES; covers IC50/Ki/Kd assay curation, on-target vs off-target activity, selectivity windows, and target-family profiles.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Profile compound potency and off-target selectivity windows in ChEMBL."
+        description: "Look up any compound by name, ChEMBL ID, or SMILES to aggregate IC50/Ki/Kd potency across targets, calculate fold-selectivity windows, and review cell-line sensitivity profiles."
+      zh:
+        summary: "在 ChEMBL 中分析化合物靶点效价分布与脱靶选择性窗口"
+        description: "输入化合物名称、ChEMBL ID 或 SMILES，汇总结算其在各蛋白靶点上的 IC50/Ki/Kd 活性与实验背景，计算相对主靶点的选择性倍数并输出分析报告。"
     domains:
     - medicinal-chemistry
     - pharmacology

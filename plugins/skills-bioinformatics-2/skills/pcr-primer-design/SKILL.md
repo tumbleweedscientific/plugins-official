@@ -3,6 +3,13 @@ name: pcr-primer-design
 description: Use to design and validate primers or probes for PCR, qPCR, TaqMan assays, genotyping, cloning, or sequencing applications.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design and validate primers and probes for PCR, qPCR, or cloning."
+        description: "Generate and validate PCR primers, MIQE 2.0-compliant qPCR assays, and TaqMan probes with Tm matching, dimer and hairpin screening, and target specificity checks."
+      zh:
+        summary: "设计并验证标准 PCR、qPCR 与 TaqMan 探针引物"
+        description: "面向荧光定量 qPCR（遵循 MIQE 2.0 规范）、克隆或基因分型设计引物与探针，自动校核退火温度（Tm）、二聚体形成及靶标特异性。"
     domains:
     - genomics
     tags:

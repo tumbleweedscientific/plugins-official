@@ -3,6 +3,13 @@ name: cheminformatics-ml
 description: 'Trains, benchmarks, and evaluates predictive SAR and QSAR/ADMET models for chemical series: small-N regularized regressors, nested cross-validation, Tukey HSD model tiering, scaffold/temporal splitting, matched molecular pairs (MMPA), similarity attribution maps, model persistence, and candidate scoring.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Train and validate SAR/QSAR models with matched pairs and cliff analysis."
+        description: "Benchmark regularized QSAR/ADMET regressors under nested, scaffold, or temporal splits, identify matched molecular pairs (MMPA), map atom attributions, and score candidate series."
+      zh:
+        summary: "训练并验证小分子构效关系（QSAR）与成药性预测机器学习模型"
+        description: "面向有限样本化合物系列建立 QSAR/ADMET 模型，执行嵌套/骨架/时间划分交叉验证、匹配分子对变换（MMPA）与子结构贡献可视化并评估候选分子。"
     domains:
     - cheminformatics
     - admet

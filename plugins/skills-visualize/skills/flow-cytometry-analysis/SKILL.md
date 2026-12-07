@@ -3,6 +3,13 @@ name: flow-cytometry-analysis
 description: Use for automated analysis of flow, mass, CyTOF, or spectral cytometry FCS files. Covers acquisition and spillover QC, compensation, arcsinh/logicle transforms, permissive control-aware gating, FlowSOM/CATALYST clustering, immunophenotype annotation, cross-sample quantification, manual-gate reconciliation, and diffcyt differential abundance.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Cluster, annotate, and compare cell populations from flow or CyTOF FCS files."
+        description: "Run spillover QC, compensation, arcsinh/logicle transformation, FlowSOM/CATALYST clustering, immunophenotyping, and diffcyt differential abundance tests on cytometry data."
+      zh:
+        summary: "对流式与质谱流式（CyTOF）FCS 数据聚类分群与细胞丰度分析"
+        description: "基于 R/Bioconductor 对流式或 CyTOF 原始 FCS 文件进行补偿与变换、FlowSOM 自动聚类分群、免疫表型注释及组间差异丰度检验。"
     domains:
     - immunology
     - lab-data

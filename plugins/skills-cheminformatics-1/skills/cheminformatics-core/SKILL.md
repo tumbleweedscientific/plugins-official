@@ -3,6 +3,13 @@ name: cheminformatics-core
 description: Computes RDKit physicochemical descriptors (MW, cLogP, TPSA, CNS MPO, SA score), PAINS/Brenk structural alerts, pH 7.4 ionization, congeneric series curation, activity cliffs, combinatorial library enumeration, vendor pricing, and organometallic %V_bur sterics.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compute drug descriptors, alerts, activity cliffs, and analog libraries."
+        description: "Calculate RDKit physicochemical metrics and CNS MPO scores, flag PAINS/Brenk alerts, find activity cliffs, enumerate R-group libraries, check vendor pricing, and gauge %V_bur sterics."
+      zh:
+        summary: "计算分子理化描述符、结构警示、活性悬崖与组合衍生库"
+        description: "计算分子量、cLogP、TPSA、SA 与 CNS MPO 等成药指标，筛查 PAINS/Brenk 警示、识别活性悬崖、枚举同系物衍生库并评估配体空间位阻与试剂价格。"
     domains:
     - cheminformatics
     - medicinal-chemistry

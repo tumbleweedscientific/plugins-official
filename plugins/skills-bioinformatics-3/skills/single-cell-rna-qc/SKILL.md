@@ -3,6 +3,13 @@ name: single-cell-rna-qc
 description: Performs quality control on single-cell RNA-seq data (.h5ad or .h5 files) using scverse best practices with MAD-based filtering and comprehensive visualizations. Use when users request QC analysis, filtering low-quality cells, assessing data quality, or following scverse/scanpy best practices for single-cell analysis.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Filter low-quality cells in .h5ad or .h5 scRNA-seq data with scverse QC."
+        description: "Compute mitochondrial, gene-count, and UMI metrics on AnnData or 10x Cell Ranger inputs, apply adaptive MAD thresholds, and generate pre/post-filtering QC visualizations."
+      zh:
+        summary: "按 scverse 规范对单细胞测序数据进行 MAD 质控过滤与出图"
+        description: "读取 .h5ad 或 10x .h5 表达矩阵计算线粒体比例、基因数与测序深度分布，按自适应 MAD 阈值剔除低质量细胞并输出质控对比图。"
     domains:
     - single-cell
     - transcriptomics

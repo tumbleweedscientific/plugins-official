@@ -3,6 +3,13 @@ name: single-cell-multi-omics-data-harmonization
 description: Single Cell Multi Omics Data Harmonization scientific workflow and analysis skill.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Normalize, batch-correct, and align multi-omics assays into MuData."
+        description: "Prepare RNA-seq, proteomics, methylation, and single-cell layers for joint integration by applying assay-appropriate normalization, feature ID mapping, and batch correction."
+      zh:
+        summary: "归一化、去批次并对齐多组学数据至 MuData 统一容器"
+        description: "在联合整合前对转录组、蛋白组与表观多组学各层分别执行适配的标准化、跨批次校正与基因/特征 ID 对齐，构建规范的 MuData 或 R 多组学对象。"
     domains:
     - single-cell
     - transcriptomics

@@ -3,6 +3,13 @@ name: protein-sequence-msa
 description: Performs multiple sequence alignment of proteins with EBI Clustal Omega. Use when you need to align multiple sequences to assess similarity, domain conservation, or key residue conservation. Supports up to 4000 sequences and a maximum file size of 4 MB. Do not use to search for homologous proteins in a database (use MMseqs2, BLAST), align non-protein sequences (DNA, RNA), perform structural alignment (use Foldseek, PyMOL), or if you only have a single sequence.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run Clustal Omega multiple sequence alignments for up to 4,000 proteins."
+        description: "Align multiple protein sequences via EBI Clustal Omega to inspect sequence conservation, functional motifs, and aligned positions across families."
+      zh:
+        summary: "调用 Clustal Omega 执行蛋白多序列比对与保守位点分析"
+        description: "借助 EBI Clustal Omega 对最多 4000 条蛋白序列进行多序列比对，识别家族进化保守区、关键功能残基及同源序列差异。"
     domains:
     - proteomics
     - structural-biology

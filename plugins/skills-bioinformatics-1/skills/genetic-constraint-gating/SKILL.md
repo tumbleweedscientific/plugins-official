@@ -3,6 +3,13 @@ name: genetic-constraint-gating
 description: Use to triage gene lists by gnomAD loss-of-function constraint and interpret target safety or knockout tolerance. Retrieves LOEUF, pLI, observed/expected, LoF Z, and missense constraint; resolves aliases; flags LoF-intolerant, haploinsufficient, or dosage-sensitive genes and suggests modality implications.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Screen candidate genes by gnomAD constraint to gauge target knockout safety."
+        description: "Retrieve gnomAD LOEUF, pLI, and missense constraint metrics, map gene aliases, classify knockout tolerance tiers, and assess systemic on-target safety risk and modality fit."
+      zh:
+        summary: "结合 gnomAD 基因约束指标筛选候选靶点并评估敲除安全性"
+        description: "批量获取基因的 gnomAD LOEUF、pLI 与失义突变约束分值，解析别名并分级评估功能缺失耐受度、全身靶点安全风险及适用药物模态。"
     domains:
     - genomics
     - variant-interpretation

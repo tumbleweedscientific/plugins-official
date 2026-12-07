@@ -3,6 +3,13 @@ name: binding-affinity-prediction-prodigy
 description: 'Protein complex binding affinity prediction. Use this skill when: (1) Predict the binding affinity score, (2) Using protein complex structure.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Estimate protein complex binding affinity (ΔG / Kd) with PRODIGY."
+        description: "Compute contact-based interfacial descriptors on a protein-protein or protein-ligand PDB structure using PRODIGY to predict binding free energy (ΔG) and dissociation constant (Kd)."
+      zh:
+        summary: "基于蛋白复合物 3D 结构用 PRODIGY 估算结合自由能 ΔG 与 Kd"
+        description: "输入蛋白-蛋白复合物 PDB 结构，通过 PRODIGY 统计结合界面残基接触网络与非界面表面特征，快速估算结合自由能（ΔG）与解离常数（Kd）。"
     domains:
     - structural-biology
     tags:

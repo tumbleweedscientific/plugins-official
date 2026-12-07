@@ -3,6 +3,13 @@ name: protein-ligand-binding-analysis-plip
 description: 'Analyze protein-ligand interactions in PDB structures using PLIP (Protein-Ligand Interaction Profiler). Use this skill when: (1) Analyzing binding interactions from a PDB structure file, (2) Identifying hydrogen bonds, hydrophobic contacts, π-stacking, salt bridges, and water bridges, (3) Generating 3D visualizations of protein-ligand complexes, (4) Creating interaction summary reports for drug discovery.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Detect and visualize 3D protein-ligand interactions with PLIP."
+        description: "Run Protein-Ligand Interaction Profiler (PLIP) on PDB structures or docking poses to pinpoint hydrogen bonds, salt bridges, pi-stacking, water bridges, and 3D binding visuals."
+      zh:
+        summary: "用 PLIP 识别蛋白-配体三维结合作用力并生成结构可视化"
+        description: "调用 PLIP 对晶体复合物或对接构象 PDB 进行逐原子解析，提取氢键、疏水作用、π 堆积、盐桥与水桥几何参数并输出相互作用报告及 3D 展示。"
     domains:
     - structural-biology
     - docking

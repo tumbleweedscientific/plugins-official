@@ -3,6 +3,13 @@ name: drug-seq-analysis
 description: 'Compound- and dose-resolved differential expression versus matched vehicle with FDR control and a mandatory vehicle-versus-vehicle null contrast. Use for DRUG-seq or plate-based bulk RNA-seq compound screens (counts+platemap or barcoded FASTQ): per-well QC, compound/dose differential expression, perturbational signatures with MoA clustering, dose-response/tPOD, and pathway/TF activity. Not for single-cell or Perturb-seq data; wells are samples, not cells.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Analyze compound- and dose-resolved differential expression from DRUG-seq."
+        description: "Run well-level QC, vehicle-normalized differential expression with FDR control, MoA clustering, and dose-response modeling on plate-based DRUG-seq or compound transcriptomics."
+      zh:
+        summary: "分析孔板 DRUG-seq 多化合物及多剂量转录组差异表达与机制"
+        description: "对 DRUG-seq 孔板转录组数据执行孔间质控、与溶剂对照的差异表达及假阳性对照检验，聚合成药作用机制（MoA）并拟合剂量响应与通路活性。"
     domains:
     - transcriptomics
     - pharmacology

@@ -3,6 +3,13 @@ name: protein-sequence-similarity-search
 description: Searches for homologous protein sequences using MMseqs2 (fast, default) or BLAST (comprehensive, fallback). Trigger this whenever the user provides a protein sequence or FASTA file and asks to find homologues, sequence matches, or wants to infer protein function based on sequence similarity, but not when the user wants to infer protein function based on structural similarity.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Find homologous proteins quickly using MMseqs2 or NCBI/EBI BLAST."
+        description: "Search sequence databases with fast MMseqs2 or comprehensive BLAST for a protein sequence or FASTA file, returning ranked homolog tables and inferred functional context."
+      zh:
+        summary: "用 MMseqs2 或 BLAST 快速检索同源蛋白并推断序列功能"
+        description: "输入蛋白序列或 FASTA 文件，优先通过高速 MMseqs2 或完备 BLAST 搜索同源蛋白库，整理排名前列的比对指标并概括推测的生物学功能。"
     domains:
     - proteomics
     - structural-biology

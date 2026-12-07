@@ -3,6 +3,13 @@ name: spatial-transcriptomics
 description: Detects Visium vs Xenium from an explicit manifest and file signature and stops on ambiguous input. Runs the preserved Visium spot-QC, clustering, and spatially-variable-gene workflow. Adds Xenium transcript and negative-control QC with segmentation assessment. Shares niches, SVGs, replicate-aware DE, and hypothesis-level CCI across platforms. Use to analyze 10x Visium or Xenium spatial transcriptomics end to end.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Analyze 10x Visium and Xenium spatial transcriptomics from QC to niches."
+        description: "Validate Visium or Xenium inputs, perform spot or transcript QC, identify spatial domains, niches, spatially variable genes, and replicate-aware differential expression."
+      zh:
+        summary: "端到端分析 10x Visium 与 Xenium 空间转录组生态位与基因"
+        description: "校验 Visium 或 Xenium 空间转录组数据，完成质控与细胞分割评估，识别空间生态位、空间高变基因、跨样本差异表达与空间通讯。"
     domains:
     - spatial
     - transcriptomics

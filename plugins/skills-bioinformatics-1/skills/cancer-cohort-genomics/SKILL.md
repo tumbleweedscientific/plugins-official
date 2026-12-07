@@ -3,6 +3,13 @@ name: cancer-cohort-genomics
 description: Use to quantify mutation, amplification, deletion, or combined somatic alteration frequencies for genes across cancer types or cohorts. Covers cBioPortal, TCGA, MSK-IMPACT, pan-cancer comparisons, mutation hotspots, allele distributions, and matched cross-cohort analyses.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Quantify gene mutations and copy-number alterations across cancer cohorts."
+        description: "Analyze somatic mutation, amplification, and deletion frequencies across TCGA, MSK-IMPACT, and cBioPortal cohorts, inspect mutation hotspots, and generate a summary report."
+      zh:
+        summary: "统计基因在癌症队列（TCGA/cBioPortal）中的突变与拷贝数频率"
+        description: "跨瘤种量化基因在 cBioPortal、TCGA 与 MSK-IMPACT 队列中的体细胞突变、扩增及缺失频率，识别突变热点并生成队列对比报告。"
     domains:
     - genomics
     - clinical

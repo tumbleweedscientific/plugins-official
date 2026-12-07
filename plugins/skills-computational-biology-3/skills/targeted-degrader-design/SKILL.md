@@ -3,6 +3,13 @@ name: targeted-degrader-design
 description: Use to design and computationally triage heterobifunctional PROTACs or targeted degraders for a protein. Covers CRBN/VHL E3 selection, warheads and exit vectors, linker enumeration, RDKit assembly, bRo5/ADMET scoring, docking, candidate ranking, and optional ternary-complex modeling.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design and score heterobifunctional PROTAC degraders for target proteins."
+        description: "Select CRBN/VHL E3 ligands and warhead exit vectors via docking, enumerate linkers in RDKit, compute bRo5/ADMET properties, and rank candidate PROTAC molecules transparently."
+      zh:
+        summary: "设计并多维度筛选靶向蛋白降解剂（PROTAC）候选分子库"
+        description: "开展靶点弹头对接以定位连接出口矢量，选取 CRBN/VHL E3 配体并通过 RDKit 枚举连接臂生成 PROTAC 分子库，结合超五规则理化指标、ADMET 与透明权重排序。"
     domains:
     - medicinal-chemistry
     - protein-design

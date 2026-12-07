@@ -3,6 +3,13 @@ name: locus-to-gene-mapper
 description: Map GWAS loci to ranked candidate genes using a deterministic multi-skill chain (EFO -> GWAS -> coordinates -> Open Targets L2G/coloc -> eQTL -> burden/coding context), with reproducible tables and optional figures. Use when a user provides a trait/EFO term and/or lead variants and needs locus-to-gene prioritization for downstream biology decisions.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Map GWAS loci or traits to ranked candidate causal genes."
+        description: "Link a disease trait, EFO ID, or lead rsIDs through Open Targets L2G, colocalization, eQTLs, and coding evidence into reproducible, evidence-attributed gene prioritization tables."
+      zh:
+        summary: "将 GWAS 关联位点或表型映射并排序至最可能因果候选基因"
+        description: "从表型关键词、EFO 编号或先导变异 rsID 出发，串联 GWAS 坐标、Open Targets L2G、共定位与 eQTL 证据，生成可追溯的候选基因排序表。"
     domains:
     - genomics
     - variant-interpretation

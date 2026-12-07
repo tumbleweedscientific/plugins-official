@@ -3,6 +3,13 @@ name: fine-mapping-susie
 description: Use to fine-map one GWAS locus with SuSiE, identify likely causal variants, and compute PIPs and 95% credible sets. Requires ancestry-matched LD, runs LD-mismatch diagnostics, accepts GWAS summary statistics or accessions, and annotates variants with GTEx/eQTL Catalogue eQTLs and ENCODE cCREs.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Fine-map GWAS loci with SuSiE and annotate credible causal variants."
+        description: "Compute variant posterior inclusion probabilities and 95% credible sets using ancestry-matched LD, run LD-mismatch diagnostics, and annotate hits with GTEx eQTLs and ENCODE."
+      zh:
+        summary: "用 SuSiE 对 GWAS 位点精细定位并注释潜在因果变异"
+        description: "结合人群匹配的连锁不平衡（LD）矩阵运行 SuSiE 统计精细定位，计算 PIP 与 95% 可信集，排查 LD 失配并联合 GTEx eQTL 与 ENCODE 调控元件注释。"
     domains:
     - genomics
     - variant-interpretation

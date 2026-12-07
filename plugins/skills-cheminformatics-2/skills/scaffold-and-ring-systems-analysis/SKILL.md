@@ -3,6 +3,13 @@ name: scaffold-and-ring-systems-analysis
 description: 'Use to find the scaffolds or ring systems in a small-molecule dataset (CSV/TSV/SMI of SMILES) and count how often each occurs. Scaffold analysis covers the whole core framework: Bemis-Murcko, generic Bemis-Murcko, or common-core fragments. Ring-system analysis covers fused or spiro ring sets, generic ring systems, or individual rings. Returns a ranked frequency table, per-molecule assignments, and a structure grid. Not for matched molecular pairs, R-group SAR, clustering, or property prediction.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Extract and rank Bemis-Murcko scaffolds or ring systems in SMILES data."
+        description: "Decompose small-molecule tables into Bemis-Murcko, generic, or common-core scaffolds and fused/spiro ring systems, returning ranked frequency tables and structure grids."
+      zh:
+        summary: "统计并排序化合物集中的 Bemis-Murcko 核心骨架与环系分布"
+        description: "对 SMILES 化合物表按指定骨架或环系拆分策略（含通用骨架及并环/螺环）提取核心结构，输出出现频次排行、逐分子归属表与结构可视化网格。"
     domains:
     - cheminformatics
     - medicinal-chemistry

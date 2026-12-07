@@ -3,6 +3,13 @@ name: cheminformatics-reactions
 description: 'Proposes and models organic reactions, retrosynthesis, multi-step synthesis routes, intramolecular cyclizations, and reaction SMARTS: checks experimental precedents first, validates atom conservation, prochirality (pro-R/pro-S, Re/Si), topicity, 1H/13C NMR equivalence, and stereogenesis, and renders 2D curved-arrow mechanisms.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design retrosynthesis routes, check stereochemistry, and draw mechanisms."
+        description: "Look up experimental reaction precedents in ORD and patents, propose multi-step synthesis routes, verify atom balance and prochirality/stereochemistry, and render curved-arrow diagrams."
+      zh:
+        summary: "规划逆合成与反应路线、核验手性立体化学并绘制反应机理图"
+        description: "先检索 ORD 与专利实验先例，再设计有机合成与逆合成路线，严格校验原子守恒及前手性与立体化学专一性，并绘制二维弯箭头反应机理。"
     domains:
     - cheminformatics
     - medicinal-chemistry

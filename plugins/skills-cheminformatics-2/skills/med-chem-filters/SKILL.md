@@ -3,6 +3,13 @@ name: med-chem-filters
 description: 'Use to screen a set of small molecules (SMILES, CSV/TSV, Excel .xlsx, SDF or InChI) with medicinal-chemistry filters: assay-interference alerts (PAINS), reactive and toxic structural alerts (Brenk, NIH, ChEMBL alert sets), NIBR severity, Lilly MedChem demerits, drug-likeness rules (Ro5, Veber, lead-like, CNS, ...) and chemical sanity checks, via RDKit FilterCatalog and datamol-io/medchem. Interprets the dataset and asks which filters to apply and whether to reject (strict pass/fail), score (demerits, severities) or apply the consensus of expert rule sets (a configurable agreement heuristic), before filtering anything; when the user delegates, applies only the consensus. Returns passing and failing datasets with all scores attached plus md and html reports. Not for dataset cleaning (use molecular-dataset-qc) or ADMET property prediction (use molecular-property-admet).'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Screen molecules for PAINS, structural alerts, and drug-likeness rules."
+        description: "Evaluate compound sets across PAINS, Brenk, NIH, ChEMBL, Lilly demerits, and Lipinski/Veber rules, splitting or scoring compounds with transparent reasons for every alert."
+      zh:
+        summary: "对小分子库运行 PAINS、毒性警示与类药性（Ro5）综合过滤"
+        description: "依据 PAINS、Brenk、NIH、ChEMBL 警示子结构及 Lipinski/Veber 等成药性规则对化合物表进行严格筛选或共识打分，保留每条触发警示的原因明细。"
     domains:
     - medicinal-chemistry
     - cheminformatics

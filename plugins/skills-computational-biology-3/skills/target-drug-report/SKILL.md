@@ -3,6 +3,13 @@ name: target-drug-report
 description: Generate comprehensive drug development progress reports for disease therapeutic targets. Use when user asks about target drug pipeline, clinical trials, or research progress. Triggers on phrases like "target report", "drug development progress", "clinical trial summary", "靶点报告", "药物研发进展", "竞品分析", "专利分析".
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compile target drug-pipeline, trial, and competitive landscape reports."
+        description: "Synthesize drug development progress, clinical trial phases, competitive programs, mechanisms, and patent highlights for any therapeutic target into structured HTML or Markdown reports."
+      zh:
+        summary: "生成疾病靶点在研药物管线、临床进展与竞品全景分析报告"
+        description: "围绕指定治疗靶点系统整合药物研发管线、临床试验分期、竞争格局、专利动态与图表可视化，一键生成结构化 HTML 与 Markdown 靶点报告。"
     domains:
     - pharmacology
     - clinical

@@ -3,6 +3,13 @@ name: cheminformatics-physics
 description: 'Simulates 3D molecular physics, conformer ensembles, and CADD workflows: pH-dependent ligand and receptor protonation, ETKDGv3 3D conformer generation, dihedral/relaxed PES torsion scans, AutoDock Vina/smina docking, conformational ligand strain energy, PROTAC/macrocycle 3D geometry, and OpenMM molecular dynamics.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run 3D protonation, torsion scans, Vina docking, and OpenMM dynamics."
+        description: "Prepare pH-appropriate ligand and protein protonation states, sample ETKDGv3 conformers, run dihedral strain scans, dock ligands via Vina/smina, and launch OpenMM MD simulations."
+      zh:
+        summary: "执行 3D 质子化、构象与二面角扫描、分子对接及分子动力学"
+        description: "完成不同 pH 下的配体受体加氢与质子化、ETKDGv3 构象生成、扭转角能量扫描、AutoDock Vina 对接、构象应变能计算及 OpenMM 分子动力学模拟。"
     domains:
     - computational-chemistry
     - molecular-dynamics

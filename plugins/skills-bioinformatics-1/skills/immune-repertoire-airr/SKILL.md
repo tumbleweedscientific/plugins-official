@@ -3,6 +3,13 @@ name: immune-repertoire-airr
 description: Use to analyze TCR-seq or BCR-seq immune repertoires from 10x V(D)J, immunoSEQ, MiXCR, or AIRR-C data. Covers clonotypes, clonal expansion, diversity, CDR3 sharing/public clones, V/J usage, rarefaction, and repertoire overlap for single-cell or bulk AIRR data.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Profile TCR/BCR clonal expansion, diversity, and V/J usage with immunarch."
+        description: "Analyze single-cell or bulk 10x V(D)J, MiXCR, or AIRR-C repertoire data for clonotype frequencies, CDR3 sharing, rarefaction diversity, V/J gene usage, and repertoire overlap."
+      zh:
+        summary: "分析单细胞或批量 TCR/BCR 免疫组库克隆扩增与多样性"
+        description: "读取 10x V(D)J、MiXCR 或 AIRR-C 免疫组库数据，利用 immunarch 量化克隆型扩增、多样性、CDR3 共享、V/J 基因使用偏好及样本重叠度。"
     domains:
     - immunology
     - single-cell

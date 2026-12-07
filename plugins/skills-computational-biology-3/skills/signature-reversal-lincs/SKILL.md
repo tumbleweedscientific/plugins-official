@@ -3,6 +3,13 @@ name: signature-reversal-lincs
 description: Use when an up/down gene signature, DE result, or GEO/CREEDS signature should be queried against LINCS L1000/Connectivity Map (CMap) to find small molecules that reverse or mimic it. Covers connectivity scoring, reproducibility, positive controls, and MOA/target/clinical-phase annotation; accepts user-defined signatures and includes non-approved compounds.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query up/down gene signatures against LINCS L1000 to find active compounds."
+        description: "Score custom DE signatures or GEO gene sets against LINCS L1000 chemical perturbations to identify small molecules that reverse or mimic a transcriptional state, with MOA metadata."
+      zh:
+        summary: "将自定义差异基因特征与 LINCS L1000 扰动谱比对寻找活性化合物"
+        description: "上传上下调基因列表或 GEO 表达特征，检索 LINCS L1000 化学扰动数据库以发现能够逆转或模拟目标状态的临床及探针小分子，附作用机制注释与对照检验。"
     domains:
     - transcriptomics
     - pharmacology

@@ -3,6 +3,13 @@ name: multi-omics-integration
 description: Use to integrate two or more omics layers with MOFA+, identify shared and view-specific latent factors, decompose variance, and interpret cross-omics drivers.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Integrate multi-omics layers with MOFA+ to uncover shared latent factors."
+        description: "Combine two or more omics assays across overlapping samples using MOFA+, natively handle missing views, decompose variance explained, and interpret cross-omic driver features."
+      zh:
+        summary: "利用 MOFA+ 整合多组学数据并解析跨组学共有潜因子"
+        description: "联合同一样本的转录组、蛋白组、甲基化等多组学层面（兼容部分缺失），通过 MOFA+ 因子分解量化各层方差贡献并挖掘跨组学驱动特征。"
     domains:
     - single-cell
     - transcriptomics

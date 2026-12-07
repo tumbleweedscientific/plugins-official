@@ -3,6 +3,13 @@ name: functional-enrichment-from-degs
 description: Use to run clusterProfiler functional enrichment on differential-expression results, including over-representation analysis and GSEA with exportable results and plots.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run GSEA and GO/KEGG pathway enrichment on differential gene lists."
+        description: "Identify enriched biological processes and pathways from differential expression results using clusterProfiler GSEA and over-representation analysis, exporting tables and plots."
+      zh:
+        summary: "对差异表达基因运行 GSEA 与 GO/KEGG 通路功能富集分析"
+        description: "利用 clusterProfiler 对差异表达结果（含折叠变化与显著性或基因列表）开展 GSEA 与过表达（ORA）富集分析，输出富集结果表及图表。"
     domains:
     - transcriptomics
     tags:

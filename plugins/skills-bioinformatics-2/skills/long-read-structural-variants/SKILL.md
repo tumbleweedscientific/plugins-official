@@ -3,6 +3,13 @@ name: long-read-structural-variants
 description: Call and normalize structural variants from a user-selected aligned ONT or PacBio long-read BAM with Sniffles2 plus cuteSV (or compare an explicitly selected second callset), validate BAM/reference identity, and report descriptive counts, sizes, and caller concordance. Not for truth-set benchmarking, clinical interpretation, read QC/basecalling, assembly, isoform quantification, methylation, or SNV/indel calling.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Call and compare structural variants from long-read BAM alignments."
+        description: "Detect and normalize structural variants from aligned ONT or PacBio BAM files using Sniffles2 and cuteSV, validate reference consistency, and summarize SV size and concordance."
+      zh:
+        summary: "从长读长比对 BAM 检测、标准化并对比结构变异（SV）"
+        description: "利用 Sniffles2 与 cuteSV 从 ONT/PacBio 长读长比对 BAM 文件中检出并归一化结构变异，校验参考基因组一致性并统计变异分布与检出一致性。"
     domains:
     - genomics
     - variant-interpretation

@@ -3,6 +3,13 @@ name: cheminformatics-doc2mol
 description: 'Extracts and curates validated chemical structures from patents, literature, synthesis procedures, and Markush core/R-group tables: resolves IUPAC names via OPSIN and PubChem, retrieves Google Patents full text and assay tables, and exports curated SDF/CSV.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Extract validated chemical structures and assays from patents and papers."
+        description: "Mine Google Patents and literature procedures, expand Markush core/R-group tables, convert IUPAC names to SMILES via OPSIN and PubChem, and export verified SDF or CSV datasets."
+      zh:
+        summary: "从药物专利与文献提取、校验并整理马库什化学结构与活性表"
+        description: "解析专利全文、合成步骤与马库什核心/R 基团表格，通过 OPSIN 与 PubChem 还原 IUPAC 名称对应结构，核验后导出干净的 SDF 或 CSV 结构活性数据。"
     domains:
     - cheminformatics
     - literature

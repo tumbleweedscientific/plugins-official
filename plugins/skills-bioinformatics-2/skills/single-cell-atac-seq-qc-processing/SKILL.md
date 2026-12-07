@@ -3,6 +3,13 @@ name: single-cell-atac-seq-qc-processing
 description: Single Cell ATAC seq QC Processing scientific workflow and analysis skill.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run ATAC-seq read trimming, alignment, deduplication, and TSS enrichment QC."
+        description: "Process paired-end ATAC-seq reads with fastp trimming, Bowtie2 alignment, mitochondrial and duplicate removal, Tn5 cut-site shifting, and TSS enrichment scoring."
+      zh:
+        summary: "执行 ATAC-seq 染色质开放测序质控、比对与 Tn5 偏移预处理"
+        description: "完成 ATAC-seq 接头修剪、Bowtie2 比对、去除线粒体与 PCR 重复读段、Tn5 酶切位点偏移校正及 TSS 富集质控评分，输出洁净 BAM 文件。"
     domains:
     - epigenomics
     - single-cell

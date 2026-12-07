@@ -3,6 +3,13 @@ name: ligand-binding-mode-analysis
 description: Use to analyze how a ligand binds in a protein-ligand co-crystal from a PDB ID, uploaded PDB/CIF, or target-ligand pair resolved through RCSB. Identifies pocket residues, heavy-atom contacts, hydrogen bonds, ionic/hydrophobic/pi/halogen interactions, and confidence tiers with PLIP or geometry fallback.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Map pocket residues and ligand contacts across co-crystal structures."
+        description: "Analyze PDB or mmCIF protein-ligand complexes from RCSB or uploads to enumerate pocket residues, H-bonds, hydrophobic/pi/halogen interactions, fragment contacts, and pose reproducibility."
+      zh:
+        summary: "解析共晶复合物口袋关键残基、相互作用类型与跨结构保守性"
+        description: "基于 RCSB 编号或上传的 PDB/CIF 复合物结构，逐一拆解氢键、盐桥、疏水与 π 堆积等分子间作用力、配体片段贡献及多晶型复现度并生成报告。"
     domains:
     - structural-biology
     - docking

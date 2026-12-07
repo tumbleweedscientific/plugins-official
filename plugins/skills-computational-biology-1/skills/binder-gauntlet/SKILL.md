@@ -3,6 +3,13 @@ name: binder-gauntlet
 description: Validation and developability gauntlet for de novo designed protein binders and miniproteins against any protein target. Use this skill when designed binders are scored only by structure-predictor confidence (ipSAE, ipTM, pAE) and you must validate binding with independent re-prediction, pose agreement (DockQ) and controls, profile developability and sequence liabilities, check specificity and cross-reactivity, and write a validation dossier before you rank, filter or finalise binder designs, and at every selection round of a design campaign to steer it. Use when a user says "validate these binder designs", "run the gauntlet on these", "check developability" or "sequence liabilities", asks which designs should go to the lab, or asks for controls, a specificity panel or a validation dossier for designed binders.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Validate designed protein binders with re-folding, controls, and profiling."
+        description: "Stress-test de novo protein binders beyond initial confidence scores via independent structure re-prediction, DockQ agreement, scrambled controls, specificity checks, and liability profiling."
+      zh:
+        summary: "对从头设计的蛋白结合剂开展跨模型复核与成药性压力筛选"
+        description: "超越单一折叠打分，结合独立结构模型交叉复现、阴性对照对比、交叉反应评估及序列理性表征（pI、疏水性、降解基序），输出严谨的湿实验前验证档案。"
     domains:
     - protein-design
     - structural-biology

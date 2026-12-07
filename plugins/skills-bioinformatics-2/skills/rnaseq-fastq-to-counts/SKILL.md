@@ -3,6 +3,13 @@ name: rnaseq-fastq-to-counts
 description: Use to turn raw bulk RNA-seq FASTQ or SRA/ENA/GEO accessions into a DE-ready gene-count matrix with STAR or Salmon/tximport. Covers read QC, reference indexing, strandedness, per-sample and merged counts, and local or HPC execution.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Turn bulk RNA-seq FASTQ files or SRA accessions into a gene-count matrix."
+        description: "Run read QC, strandedness detection, and STAR or Salmon/tximport quantification on raw bulk RNA-seq reads to deliver a DESeq2-ready integer gene-count matrix and report."
+      zh:
+        summary: "将批量 RNA-seq FASTQ 原始测序数据定量为基因计数矩阵"
+        description: "对上传 FASTQ 或 SRA/ENA 公共测序数据完成读段质控、链特异性识别及 STAR/Salmon 定量，输出可直接用于 DESeq2 差异分析的整数型计数矩阵。"
     domains:
     - transcriptomics
     - genomics

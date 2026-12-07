@@ -3,6 +3,13 @@ name: cell-cell-communication
 description: Use to infer and visualize ligand-receptor signaling and cell-cell communication networks from scRNA-seq data with CellChat v2.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Infer ligand-receptor cell communication networks from scRNA-seq."
+        description: "Analyze annotated single-cell RNA-seq datasets with CellChat v2 to identify ligand-receptor signaling pairs, dominant sender/receiver cell types, and communication plots."
+      zh:
+        summary: "用 CellChat v2 推断单细胞测序配体-受体细胞通讯网络"
+        description: "基于已注释细胞类型的 scRNA-seq 数据，利用 CellChat v2 识别细胞群间的配体-受体信号互作及主导发送/接收细胞，并绘制和弦图与气泡图。"
     domains:
     - single-cell
     - transcriptomics

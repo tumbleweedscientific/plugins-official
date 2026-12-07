@@ -3,6 +3,13 @@ name: bulk-rnaseq-counts-to-de-deseq2
 description: Use to run DESeq2 differential expression on bulk RNA-seq raw gene-count matrices, including normalization, contrasts, and DE result export.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run DESeq2 differential gene expression on bulk RNA-seq count matrices."
+        description: "Perform normalization, fold-change shrinkage, and contrast testing on raw integer bulk RNA-seq count tables using DESeq2, and export differential gene tables and plots."
+      zh:
+        summary: "基于 DESeq2 分析批量 RNA-seq 基因计数矩阵差异表达"
+        description: "输入原始整数型 bulk RNA-seq Count 矩阵，完成标准化、对比检验与 logFC 收缩分析，导出差异基因结果表及可视化图表。"
     domains:
     - transcriptomics
     tags:

@@ -3,6 +3,13 @@ name: cell-therapy-qc-scorecard
 description: Use to QC, release-test, or compare scRNA-seq lots of cell-therapy products such as CAR-T, CAR-NK, iPSC-derived, or primary-cell products. Scores identity/purity, residual pluripotency, off-target lineages, maturity, and technical quality as GREEN/AMBER/RED.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run GREEN/AMBER/RED single-cell QC scorecards for CAR-T or iPSC lots."
+        description: "Evaluate identity purity, residual pluripotency, off-target lineages, maturation state, and technical QC from cell-therapy scRNA-seq batches into standardized lot-release scorecards."
+      zh:
+        summary: "面向 CAR-T / iPSC 细胞治疗批次输出单细胞放行质控评分卡"
+        description: "读取细胞治疗产品的单细胞转录组批次数据，量化细胞身份纯度、残留多能性、脱靶谱系与成熟度，生成红/黄/绿（GREEN/AMBER/RED）放行质控报告。"
     domains:
     - immunology
     - single-cell

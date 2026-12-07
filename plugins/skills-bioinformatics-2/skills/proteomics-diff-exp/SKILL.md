@@ -3,6 +3,13 @@ name: proteomics-diff-exp
 description: Use to test differential protein abundance in mass-spectrometry proteomics data with limma and DEqMS, including PSM-aware variance estimation.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Test differential protein abundance in MS proteomics using limma and DEqMS."
+        description: "Analyze TMT or LFQ mass-spectrometry proteomics intensities with limma linear models and DEqMS peptide-spectrum-match (PSM) variance moderation."
+      zh:
+        summary: "使用 limma 与 DEqMS 分析质谱蛋白质组差异表达"
+        description: "面向 TMT 或 LFQ 定量蛋白质组数据建立 limma 线性模型，并结合每个蛋白的 PSM 肽段数进行 DEqMS 方差校正，输出高置信差异蛋白列表。"
     domains:
     - proteomics
     tags:

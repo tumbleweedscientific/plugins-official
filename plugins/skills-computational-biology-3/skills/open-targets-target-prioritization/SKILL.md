@@ -3,6 +3,13 @@ name: open-targets-target-prioritization
 description: Rank disease-associated targets by overall association score from the Open Targets Platform API Retrieve bounded evidence rows with discriminated datasource and datatype semantics Paginate API results within configurable budgets with completeness labels Generate a provider-styled canonical PDF report with deterministic figures and a matplotlib infographic Use when prioritizing therapeutic targets for a disease using the Open Targets Platform GraphQL API.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Rank disease drug targets from Open Targets evidence and GWAS genetics."
+        description: "Query the Open Targets Platform by EFO disease ID to rank targets by integrated association scores, paginate bounded genetic and functional evidence rows, and export a visual report."
+      zh:
+        summary: "基于 Open Targets 多源证据与遗传学为疾病候选靶点排序"
+        description: "按 EFO 疾病编号检索 Open Targets 平台，汇总遗传学、表达调控、动物模型及已知药物等多维度证据权重，量化排序潜在治疗靶点并生成可视化报告。"
     domains:
     - pharmacology
     - genomics

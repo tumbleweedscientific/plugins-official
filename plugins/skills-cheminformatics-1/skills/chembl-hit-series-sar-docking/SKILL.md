@@ -3,6 +3,13 @@ name: chembl-hit-series-sar-docking
 description: 'Triage the known ChEMBL hits for any protein target: score by potency and efficiency, cluster into chemical series, run within-series SAR (MCS, R-groups), dock representative ligands with Vina, emit a PDF report plus an interactive HTML data appendix. Starts from experimental ChEMBL bioactivity, not a compound library and not an assay-interference screen. Triggers: hit triage, hit expansion, screening hits, chemical series, SAR, target-based triage.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Triage ChEMBL target hits into chemical series, SAR, and docked poses."
+        description: "Retrieve known ChEMBL bioactivities for a protein target, score potency and ligand efficiency, cluster hits into series, analyze within-series R-group SAR, and dock leads with Vina."
+      zh:
+        summary: "对靶点已知 ChEMBL 活性苗头进行系列聚类、SAR 与分子对接"
+        description: "检索特定蛋白靶点的 ChEMBL 活性化合物，按效价与配体效率聚类划分化学系列，分析同系物构效关系并用 Vina 对接代表性配体后输出报告。"
     domains:
     - medicinal-chemistry
     - docking

@@ -3,6 +3,13 @@ name: large-scale-virtual-screening
 description: Use for structure-based docking or virtual screening of compound libraries against a protein structure with AutoDock Vina. Covers receptor/library preparation, native-ligand redocking, hit ranking, scaffold clustering, prospective screens, and actives-vs-decoys benchmarks such as ROC-AUC, EF, and BEDROC.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Screen compound libraries against a target pocket with AutoDock Vina."
+        description: "Prepare 3D receptor grids and compound libraries, validate native-ligand redocking, run parallel Vina docking, compute enrichment metrics (ROC-AUC, BEDROC), and rank scaffold hits."
+      zh:
+        summary: "用 AutoDock Vina 对化合物库进行基于结构的批量虚拟筛选"
+        description: "完成蛋白受体口袋与小分子库三维预处理、原配体重对接验证及并行 Vina 批量打分，当含已知活性对照时计算富集系数并按骨架聚类筛选苗头分子。"
     domains:
     - docking
     - medicinal-chemistry

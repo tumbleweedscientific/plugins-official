@@ -3,6 +3,13 @@ name: long-read-assembly
 description: De novo assemble explicitly selected long reads with a production assembler or assess a supplied draft; unavailable production assemblers or polishers produce an honest planned-command external-tool stop without substitution.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Assemble ONT or PacBio long reads de novo or evaluate draft assemblies."
+        description: "Run production long-read de novo assembly or assess assembly contiguity and completeness on supplied drafts, reporting exact planned commands cleanly if external tools are absent."
+      zh:
+        summary: "开展长读长测序从头组装或评估已有基因组草图质量"
+        description: "基于指定的 ONT 或 PacBio 长读长数据执行从头组装，或评估现有组装草图连续性与完整度；当缺少外部组装软件时诚实给出标准命令行方案。"
     domains:
     - genomics
     tags:

@@ -3,6 +3,13 @@ name: microbiome-analysis
 description: Use for two-group 16S rRNA amplicon analysis from processed ASV/OTU feature tables. Covers alpha/beta diversity, consensus differential abundance with ANCOM-BC2/ALDEx2/MaAsLin2, PICRUSt2 function prediction, and inferred SCFA, bile-acid, or tryptophan-metabolite capacity.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compare 16S microbiome diversity, differential taxa, and predicted functions."
+        description: "Analyze two-group 16S ASV/OTU tables for alpha/beta diversity, consensus differential taxa (ANCOM-BC2, ALDEx2, MaAsLin2), PICRUSt2 pathways, and SCFA/bile-acid potential."
+      zh:
+        summary: "分析两组 16S 菌群多样性、差异菌属与预测代谢功能"
+        description: "输入处理后的 ASV/OTU 特征表开展两组对比，计算 Alpha/Beta 多样性，结合三种方法共识筛选差异菌属，并借助 PICRUSt2 推断微生物代谢功能。"
     domains:
     - microbiome
     tags:

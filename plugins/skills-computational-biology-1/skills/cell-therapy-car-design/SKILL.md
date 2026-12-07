@@ -3,6 +3,13 @@ name: cell-therapy-car-design
 description: Use for end-to-end scFv-based CAR design coupled to reanalysis of pooled loss-of-function CRISPR-KO proliferation or fitness screens in T cells. Covers MAGeCK hit nomination, DepMap checks, second-generation CAR architecture, codon-optimized ORFs, and lentiviral GenBank cassettes from a validated scFv.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Mine T-cell CRISPR screens and assemble annotated lentiviral CAR constructs."
+        description: "Reanalyze pooled T-cell CRISPR knockout screens with MAGeCK and DepMap essentiality filtering, and build codon-optimized scFv CAR ORFs in annotated GenBank lentiviral cassettes."
+      zh:
+        summary: "结合 CRISPR 筛选与 scFv 设计 CAR 慢病毒载体"
+        description: "使用 MAGeCK 与 DepMap 必需性过滤重分析 T 细胞基因敲除筛选数据以提名敲除增效靶点，并基于验证的 scFv 组装密码子优化及完整注释的二代 CAR-T 载体。"
     domains:
     - immunology
     - protein-design

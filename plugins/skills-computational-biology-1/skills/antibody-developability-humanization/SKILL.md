@@ -3,6 +3,13 @@ name: antibody-developability-humanization
 description: Use to assess or humanize existing mAb, IgG, Fv, scFv, VHH, or nanobody sequences. Covers sequence liabilities and developability, MHC-II/HLA-DR immunogenicity, CDR grafting onto human germlines, framework back-mutations, and humanness scoring.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Audit antibody sequence liabilities, aggregation, and humanization."
+        description: "Evaluate mAb, VHH, or scFv sequences for chemical degradation liabilities, AGGRESCAN aggregation hotspots, MHC-II immunogenicity risk, and CDR-grafting humanization."
+      zh:
+        summary: "评估抗体成药性风险、聚集倾向、免疫原性并设计人源化改造"
+        description: "输入单抗、纳米抗体或 scFv 序列，系统扫描序列化学修饰隐患、AGGRESCAN 聚集热点、MHC-II 免疫原性，并完成基于人类胚系的 CDR 移植与回复突变设计。"
     domains:
     - protein-design
     - immunology

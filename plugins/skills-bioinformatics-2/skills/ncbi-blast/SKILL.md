@@ -3,6 +3,13 @@ name: ncbi-blast
 description: Submit, poll, and summarize NCBI BLAST Common URL API jobs (Blast.cgi) for nucleotide or protein sequences. Use when a user wants RID status, BLAST results, or compact top-hit summaries; fetch raw Text/JSON2 only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Submit, monitor, and summarize NCBI BLAST nucleotide or protein searches."
+        description: "Run rate-limited NCBI BLAST API searches for DNA or protein sequences, track RID job status, and return compact alignment scores and top homologous hits."
+      zh:
+        summary: "提交并追踪 NCBI BLAST 核酸或蛋白序列同源比对检索"
+        description: "按 NCBI 请求频率规范提交核酸或蛋白 BLAST 在线比对任务，追踪 RID 任务进度并返回高相似度同源命中摘要与关键比对指标。"
     domains:
     - genomics
     - proteomics
