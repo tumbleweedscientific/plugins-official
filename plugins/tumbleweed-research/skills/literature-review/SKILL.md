@@ -4,6 +4,13 @@ description: Find, verify, and synthesize scientific literature — from "what's
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run multi-source literature reviews with verified DOIs and evidence grading."
+        description: "Search academic databases to trace seminal papers, verify every citation and retraction status against real records, and synthesize findings calibrated to evidence strength."
+      zh:
+        summary: "开展多库协同科研文献综述并核验真引文与撤稿状态"
+        description: "检索多个学术数据库追踪领域奠基文献，逐条核验真实 DOI、被引信息与撤稿风险，按证据强度分级输出可信文献综述。"
     domains: [literature]
     tags: [citations, reviews]
     maturity: stable

@@ -3,6 +3,13 @@ name: ncbi-pmc
 description: Submit compact NCBI PMC Open Access requests for article/file availability metadata. Use when a user wants concise PMC Open Access summaries; save raw XML only on request.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Check NCBI PMC Open Access availability and XML/PDF package links."
+        description: "Query the NCBI PMC Open Access service by PMCID or DOI to verify open-access reuse status and locate XML or PDF archive links for downstream extraction."
+      zh:
+        summary: "核查 NCBI PMC 开放获取权限与 XML/PDF 压缩包下载链接"
+        description: "通过 PMCID 或 DOI 查询 NCBI PMC Open Access 索引接口，确认文献开源协议状态并获取对应全文 XML 与 PDF 归档地址。"
     domains:
     - literature
     tags:

@@ -5,6 +5,13 @@ description: Parse, clean, normalize, filter, and score tandem mass spectrometry
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Clean MS/MS spectra and match compounds against reference libraries."
+        description: "Load MGF, MSP, or mzML tandem mass spectra, normalize intensities and filter fragments with matchms, and score library matches using CosineGreedy or ModifiedCosine similarity."
+      zh:
+        summary: "清洗二级质谱（MS/MS）谱图并开展标准谱库相似性比对"
+        description: "读取 MGF/MSP/mzML 质谱数据并执行母离子校正与峰强度归一化，利用 matchms 计算余弦与修饰余弦得分，输出高精度谱图匹配结果。"
     domains:
       - metabolomics
       - proteomics

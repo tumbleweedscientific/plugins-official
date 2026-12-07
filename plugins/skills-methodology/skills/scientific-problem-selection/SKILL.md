@@ -3,6 +3,13 @@ name: scientific-problem-selection
 description: This skill should be used when scientists need help with research problem selection, project ideation, troubleshooting stuck projects, or strategic scientific decisions. Use this skill when users ask to pitch a new research idea, work through a project problem, evaluate project risks, plan research strategy, navigate decision trees, or get help choosing what scientific problem to work on. Typical requests include "I have an idea for a project", "I'm stuck on my research", "help me evaluate this project", "what should I work on", or "I need strategic advice about my research".
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Structure research ideas, troubleshoot projects, and navigate decisions."
+        description: "Use decision-tree thinking to pitch and stress-test new scientific questions, diagnose bottlenecks in stalled research, and evaluate strategic trade-offs in project direction."
+      zh:
+        summary: "用科学决策树梳理选题立意、排查卡点并评估科研策略"
+        description: "依据系统化的科研选题决策树框架，帮你打磨新课题假设、诊断停滞项目的核心风险瓶颈，并在关键研究方向分叉处做策略权衡。"
     domains:
     - clinical
     - writing

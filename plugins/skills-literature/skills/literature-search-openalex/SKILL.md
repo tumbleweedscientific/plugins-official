@@ -3,6 +3,13 @@ name: literature-search-openalex
 description: Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and keywords. Use when searching academic papers, resolving DOIs, downloading open-access PDFs, finding an author's publications, aggregating bibliometric data (citation counts, h-index, impact factor), exploring the research taxonomies, or performing DOI lookups.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Query OpenAlex for cross-disciplinary papers, authors, and citations."
+        description: "Search OpenAlex scholarly works, authors, institutions, and topics to calculate bibliometric metrics and download open-access PDFs; an optional OpenAlex API key raises limits."
+      zh:
+        summary: "检索 OpenAlex 全学科论文、学者成果与文献计量指标"
+        description: "检索 OpenAlex 学者库中的跨学科文献、作者机构、发表趋势与高被引统计，并下载开放获取全文（可选配置个人 API Key 提升额度）。"
     domains:
     - literature
     tags:

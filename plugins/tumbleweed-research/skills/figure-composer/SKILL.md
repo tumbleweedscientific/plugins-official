@@ -4,6 +4,13 @@ description: "Compose one publication-grade multi-panel figure. Entry from a one
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compose multi-panel publication figures from claims and data."
+        description: "Design a 12-column multi-panel figure layout from a core claim and data tables, render each panel, assemble lettered panels, and run multi-round layout quality checks."
+      zh:
+        summary: "根据核心结论与数据排版并合成多栏期刊级组合图"
+        description: "围绕论文核心结论设计 12 栏多子图布局，依次绘制子图、拼版标注字母并执行多轮图文碰撞与可读性复核，输出高清 PNG/PDF。"
     domains: [visualization]
     tags: [figures]
     maturity: beta

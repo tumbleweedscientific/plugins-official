@@ -3,6 +3,13 @@ name: literature-search-biorxiv
 description: Browse, filter, and download life sciences, biology, and medical preprints from bioRxiv and medRxiv. Supports fetching paper metadata by DOI, and browsing by date range with category and keyword filters. Keyword filtering is local, so date ranges MUST be narrow (1-4 weeks) with a category to prevent timeouts.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Browse recent bioRxiv and medRxiv preprints by date range or DOI."
+        description: "Retrieve biology and clinical medicine preprint metadata and PDFs from bioRxiv and medRxiv by DOI or narrow date-window and subject-category scans."
+      zh:
+        summary: "按 DOI 或日期区间浏览并下载 bioRxiv / medRxiv 预印本"
+        description: "通过已知 DOI 精准抓取，或按学科分类与近期时间窗口批量筛选生命科学与医学最新 bioRxiv / medRxiv 预印本元数据。"
     domains:
     - literature
     tags:

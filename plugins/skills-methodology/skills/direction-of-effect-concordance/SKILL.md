@@ -3,6 +3,13 @@ name: direction-of-effect-concordance
 description: Use to decide whether a therapeutic target should be inhibited or activated. Integrates human genetics, CRISPR/functional screens, drug mechanisms, and mouse phenotypes into an activate-vs-inhibit consensus with confidence and discordance flags; triggers on agonist/antagonist, LoF protective/harmful, or target directionality questions.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Assess whether to activate or inhibit a drug target across genetics and screens."
+        description: "Synthesize human genetic directionality, CRISPR screens, mouse knockout phenotypes, and known drug mechanisms into an activate-vs-inhibit consensus with conflict flags."
+      zh:
+        summary: "综合遗传学与功能筛选证据判断靶点应激活还是抑制"
+        description: "整合人类功能缺失/增益遗传变异、CRISPR 筛选、动物模型表型与已有药物机制，评估靶点干预方向共识、置信度及证据冲突点。"
     domains:
     - genomics
     - pharmacology

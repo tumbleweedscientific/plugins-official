@@ -5,6 +5,13 @@ description: Drafts and audits competitive research grant proposals for NSF, NIH
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Draft and review NSF, NIH, DOE, or DARPA grant proposals and aims."
+        description: "Write and audit competitive grant sections—including NIH Specific Aims, NSF Intellectual Merit and Broader Impacts, DARPA milestones, and budget justifications—calibrated to agency rules."
+      zh:
+        summary: "撰写并审校 NSF、NIH、DOE 与 DARPA 科研基金标书与摘要"
+        description: "紧扣机构评审标准起草和打磨 Specific Aims、立项依据、技术风险节点及经费预算说明，并联动检索核验前沿背景文献与资助方向。"
     domains:
       - writing
       - literature

@@ -5,6 +5,13 @@ description: Turns a research direction into falsifiable, mechanistic hypotheses
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design falsifiable mechanistic hypotheses and minimal experiments."
+        description: "Turn a broad research direction into testable hypotheses paired with competing explanations, null controls, statistical power estimates, and the cheapest discriminating experiment."
+      zh:
+        summary: "构建可证伪机理假说与最小判别实验及检验效能方案"
+        description: "将研究方向拆解为可证伪的机理假说、竞争性替代解释与零假设对照，估算样本量与检验效能，并设计成本最低的关键判别实验。"
     domains:
       - writing
       - literature

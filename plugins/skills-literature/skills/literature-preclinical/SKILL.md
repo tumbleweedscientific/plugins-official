@@ -3,6 +3,13 @@ name: literature-preclinical
 description: Use for literature synthesis focused on preclinical evidence for a target-disease pair. Extracts in vitro assays and cell lines, in vivo model types, dose/route, efficacy, PK/PD and toxicity endpoints, assesses cross-model concordance and IND-enabling gaps, and returns cited narrative plus an evidence table.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Synthesize preclinical in vitro, in vivo, and PK/PD evidence for targets."
+        description: "Search peer-reviewed studies and open-access PDFs for a target-disease pair, extract cell-line and animal model data, assess cross-model concordance, and deliver a cited dossier."
+      zh:
+        summary: "整理目标靶点与疾病的临床前体外/动物及 PK/PD 文献证据"
+        description: "围绕目标靶点与适应症检索临床前文献，系统提取细胞实验、动物模型、给药剂量、药效及安全性指标，评估跨模型一致性与成药转化缺口。"
     domains:
     - literature
     - pharmacology

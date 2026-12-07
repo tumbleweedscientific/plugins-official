@@ -3,6 +3,13 @@ name: literature-search-arxiv
 description: Search for scientific papers, preprints, and publications on arXiv. Extract metadata, abstracts, and download full-text PDFs or HTML versions of papers. Use when the user asks to find research papers, literature, or specific arXiv IDs.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search arXiv preprints and download paper metadata or full-text PDFs."
+        description: "Query arXiv across physics, AI, quantitative biology, and mathematics using rate-limited scripts to extract abstracts, author metadata, and full PDF or HTML manuscripts."
+      zh:
+        summary: "检索 arXiv 预印本并下载文献元数据及 PDF/HTML 全文"
+        description: "按主题词、作者或 arXiv 编号检索物理、AI 与定量生物学预印本，提取摘要与元数据并安全下载完整 PDF 或 HTML 源码。"
     domains:
     - literature
     tags:

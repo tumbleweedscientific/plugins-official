@@ -5,6 +5,13 @@ description: Reviews a manuscript, proposal, analysis or result like a careful r
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Audit manuscripts or analyses like a referee for flaws and rigor."
+        description: "Inspect full papers, methods, code, tables, and figures line by line to separate blocking methodological errors from minor observations and write a calibrated referee report."
+      zh:
+        summary: "像审稿人一样逐项审查论文、统计方法与图表数据自洽性"
+        description: "通读全文手稿、方法细节、附表与代码，核验统计检验、对照设置及正文图表数据一致性，区分阻塞性缺陷与改进建议输出校准审稿意见。"
     domains:
       - writing
       - literature

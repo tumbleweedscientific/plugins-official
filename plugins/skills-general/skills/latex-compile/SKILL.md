@@ -3,6 +3,13 @@ name: latex-compile
 description: Compile a TeX project in the workspace, trying bundled Tectonic for simple projects and falling back to detected TeX Live or MacTeX when needed.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compile LaTeX projects into PDF with Tectonic or TeX Live."
+        description: "Build .tex manuscripts, slides, or reports in the workspace using bundled Tectonic for lightweight files and falling back to TeX Live or MacTeX for bibliographies and complex packages."
+      zh:
+        summary: "在工作区编译 LaTeX 项目输出 PDF（自动匹配引擎）"
+        description: "自动识别项目复杂度并调用内置 Tectonic 或系统 TeX Live / XeLaTeX 编译论文与幻灯片源码，处理参考文献与宏包依赖输出 PDF。"
     domains:
     - writing
     tags:

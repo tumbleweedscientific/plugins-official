@@ -3,6 +3,13 @@ name: methods-landscape-review
 description: Use to compare computational methods, tools, algorithms, or analytical approaches and recommend which to use from published benchmarks. Produces a comparison matrix, performance scorecard, benchmark catalog, and regime-specific guidance; also supports citation-verified narrative scientific evidence synthesis with an evidence table.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compare computational methods and benchmarks to pick the right tool."
+        description: "Review published benchmarks for competing algorithms, pipelines, or statistical tools and deliver a decision scorecard, performance matrix, and cited recommendation report."
+      zh:
+        summary: "基于已发表评测对比计算方法与工具并给出选型建议"
+        description: "围绕特定生信或计算问题检索基准评测文献，建立对比矩阵与适用场景评分卡，输出有真引文支撑的工具选型调研 PDF 报告。"
     domains:
     - literature
     - writing

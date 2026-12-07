@@ -5,6 +5,13 @@ description: Resolves, verifies and formats references so every citation is conf
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Verify every citation against live records and generate clean BibTeX."
+        description: "Resolve DOIs and bibliographic details against Crossref, OpenAlex, arXiv, and PubMed, verify claims against abstracts, build accurate .bib files, and catch fabricated references."
+      zh:
+        summary: "逐条核验参考文献真伪并生成规范准确的 BibTeX 文件"
+        description: "联网核查 Crossref、OpenAlex、arXiv 与 PubMed 原始书目记录，核对引文与正文结论一致，构建规范 .bib 文件并排查虚假或错配文献。"
     domains:
       - writing
       - literature

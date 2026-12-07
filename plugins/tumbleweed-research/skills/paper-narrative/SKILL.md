@@ -4,6 +4,13 @@ description: "Judge and reshape the STORY a paper's figures tell. Input is the w
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Audit and restructure the visual narrative arc of a paper's figures."
+        description: "Evaluate your manuscript draft and figure deck from a handling editor's perspective to sharpen the Figure 1 hook, reorder panels, spot missing controls, and align figure claims."
+      zh:
+        summary: "从编辑视角梳理并重构全篇论文配图的叙事逻辑链"
+        description: "基于手稿摘要与现有全套配图，评估主图吸引力、各图逻辑推进节奏、子图归位与缺失对照实验，输出可落地的组图修改方案。"
     domains: [writing, visualization]
     tags: [manuscript]
     maturity: beta

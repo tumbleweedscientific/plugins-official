@@ -5,6 +5,13 @@ description: High-level Pythonic wrapper over RDKit (`datamol`, `dm.standardize_
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Standardize molecules, strip salts, compute fingerprints, and build 3D conformers."
+        description: "Process compound libraries with Datamol and RDKit to clean charges and salts, deduplicate by InChIKey, calculate physicochemical descriptors, cluster scaffolds, and sample 3D conformers."
+      zh:
+        summary: "批量标准化分子结构、去盐去重、算描述符与生成 3D 构象"
+        description: "基于 Datamol/RDKit 批量处理 SMILES 与 SDF 化合物表，执行去盐中和、互变异构归一化、InChIKey 去重、分子指纹聚类与构象采样。"
     domains:
       - cheminformatics
       - medicinal-chemistry

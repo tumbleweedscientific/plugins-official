@@ -4,6 +4,13 @@ description: "Publication-grade figure correctness and legibility rules for fina
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Apply publication-grade typography, color, and QC rules to final plots."
+        description: "Format deliverable paper or report charts with consistent font hierarchies, 300-dpi resolution, colorblind-safe focal palettes, outward ticks, and label collision checks."
+      zh:
+        summary: "按发表级排版与配色规范精修终稿科研图表"
+        description: "面向论文和正式汇报终稿图表，统一字号层级、300 dpi 输出、突出重点的配色方案与无遮挡标签布局，并核查统计口吻与数据一致性。"
     domains: [visualization]
     tags: [figures, matplotlib]
     maturity: stable

@@ -3,6 +3,13 @@ name: evidence-synthesis-meta-analysis
 description: Use to systematically synthesize and pool effect estimates across studies or trials. Supports continuous, binary, and time-to-event outcomes with random-effects meta-analysis, forest plots, heterogeneity/I-squared, PRISMA-style evidence review, and uploaded effect-size tables.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Pool trial outcomes via random-effects meta-analysis and forest plots."
+        description: "Run systematic PRISMA screening and random-effects meta-analysis on OR, RR, HR, MD, or SMD outcomes with heterogeneity (I-squared), subgroup regression, bias checks, and forest plots."
+      zh:
+        summary: "执行随机效应 Meta 分析并生成森林图、异质性与偏倚评估"
+        description: "对连续型、二分类或生存结局（OR/RR/HR/SMD）开展研究筛选与随机效应合并分析，计算 I² 异质性、亚组回归、留一敏感性并绘制森林图与报告。"
     domains:
     - clinical
     - literature

@@ -4,6 +4,13 @@ description: "Use this skill when the user has attached a PDF, paper, report, or
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search, outline, and inspect sections or figures inside large PDFs."
+        description: "Index attached papers or reports once to search terms across pages, extract tables of contents and accession lists, and render high-resolution figure crops for close inspection."
+      zh:
+        summary: "快速检索、定位并高精度截取大型 PDF 论文文本与图表"
+        description: "对长篇论文、补充材料或报告进行一次性索引，实现跨页关键词搜索、正则提取编号、分段阅读文本以及高分辨率图表裁剪查看。"
     domains: [literature]
     tags: [pdf]
     maturity: stable

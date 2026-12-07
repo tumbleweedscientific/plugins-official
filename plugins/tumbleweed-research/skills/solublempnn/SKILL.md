@@ -11,6 +11,13 @@ license: Apache-2.0
 category: biomodels
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Redesign protein sequences for higher solubility and expression."
+        description: "Run SolubleMPNN (ProteinMPNN trained on soluble structures) to replace surface hydrophobic patches, reduce aggregation, and improve cytosolic expression in E. coli."
+      zh:
+        summary: "优化蛋白表面残基，设计高可溶性且易表达的氨基酸序列"
+        description: "使用可溶性偏置训练的 SolubleMPNN 逆向设计蛋白序列，减少表面疏水聚集风险，提升大肠杆菌等表达体系的蛋白溶解度。"
     domains: [protein-design]
     maturity: stable
     requires:

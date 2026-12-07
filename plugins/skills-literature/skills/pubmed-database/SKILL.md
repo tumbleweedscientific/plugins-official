@@ -3,6 +3,13 @@ name: pubmed-database
 description: Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text. Link published research to biological databases (gene, protein, nucleotide, PubChem) to discover associations between papers and specific compounds or genes. Verify medical spelling, match raw citations, and cache result sets for bulk processing. Interfaces NCBI E-utilities and PMC BioC APIs.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search PubMed abstracts, PMC text, and linked NCBI biomedical records."
+        description: "Run structured queries against PubMed and BioC full text, resolve citations, and link publications to Gene, Protein, and PubChem entries; an optional NCBI API key raises rate limits."
+      zh:
+        summary: "检索 PubMed 生物医学文献摘要、临床试验及关联基因化合物"
+        description: "借助 NCBI E-utilities 与 BioC 接口检索 PubMed 文献摘要及 PMC 全文，联动查询关联基因、蛋白与化合物信息（可选配置 NCBI API Key 提速）。"
     domains:
     - literature
     tags:

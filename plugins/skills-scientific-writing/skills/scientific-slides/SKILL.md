@@ -5,6 +5,13 @@ description: Designs, compiles, validates, and visually inspects scientific talk
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Build and visually inspect conference or seminar PDF slide decks."
+        description: "Structure and compile 16:9 Beamer or figure-driven PDF talk decks tailored to talk timing and audience, grounded in verified citations and visually checked slide by slide."
+      zh:
+        summary: "制作并逐页质检学术会议、组会与答辩用科研幻灯片 PDF"
+        description: "按报告时长与听众背景规划叙事节奏，使用 Beamer 或绘图脚本编译 16:9 学术幻灯片，关联真实文献引用并逐页预览排查排版溢出版面。"
     domains:
       - writing
       - visualization

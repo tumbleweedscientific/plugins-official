@@ -5,6 +5,13 @@ description: Frame, validate, and cross-check statistical data models (inference
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Frame and validate statistical inference and ML models cleanly."
+        description: "Audit whether your problem calls for explanatory statistical inference or predictive ML, prevent data leakage and pseudo-replication, and enforce domain-specific validation checks."
+      zh:
+        summary: "统筹规范生信与化信中的统计推断及机器学习建模验证"
+        description: "在建模前明确“机理解释”或“预测打分”目标，防范数据泄漏、伪重复与外推风险，执行贴合生物统计与 QSAR/药物发现规范的交叉验证。"
     title: Two-Culture Modeling
     domains:
       - cheminformatics

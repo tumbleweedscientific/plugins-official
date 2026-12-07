@@ -5,6 +5,13 @@ description: Parse, transform, slice, translate, and summarize FASTA, FASTQ, Gen
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Parse, slice, align, and inspect FASTA, GenBank, and PDB files."
+        description: "Run local Python scripts with Biopython to stream FASTA/FASTQ, translate ORFs with explicit genetic codes, parse GFF annotations, compute alignments, and extract PDB/mmCIF chains."
+      zh:
+        summary: "本地高效解析、转换并比对 FASTA/GenBank/PDB 等生物文件"
+        description: "使用 Biopython 在沙箱内流式读取测序序列与三维结构文件，完成密码子翻译、开放阅读框扫描、双序列比对与多链坐标提取。"
     domains:
       - genomics
       - proteomics

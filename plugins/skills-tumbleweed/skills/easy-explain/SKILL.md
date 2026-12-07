@@ -5,6 +5,13 @@ description: Rewrite complex scientific, biomedical, chemical, or engineering co
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Rewrite technical papers or code into clear summaries without losing precision."
+        description: "Translate dense scientific results, algorithms, or protocols into accessible language for non-specialists, group meetings, or grant lay summaries while preserving exact numbers and causal steps."
+      zh:
+        summary: "将硬核科研与技术内容改写为外行秒懂且严谨精确的表述"
+        description: "针对组会汇报、基金立项或科普场景，将论文、模型与代码逻辑拆解为通俗因果表达，在不失核心机制与数据精度前提下提升可读性。"
     title: Easy Explain
     domains:
       - writing

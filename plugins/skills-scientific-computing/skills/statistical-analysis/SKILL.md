@@ -5,6 +5,13 @@ description: Rigorous statistical test selection, parametric/non-parametric assu
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Select validated hypothesis tests with effect sizes, CIs, and FDR control."
+        description: "Check independence and distributional assumptions, choose parametric or non-parametric tests, fit ANOVA or regression models, and report effect sizes, 95% CIs, and BH/Holm adjusted q-values."
+      zh:
+        summary: "规范选用假设检验并输出效应量、置信区间与 FDR 校正结果"
+        description: "先核查样本独立性与正态方差前提，选用适配的参数/非参数检验或回归模型，完整汇报效应量、95% 置信区间及 Benjamini-Hochberg 多重校正 q 值。"
     domains:
       - lab-data
       - clinical

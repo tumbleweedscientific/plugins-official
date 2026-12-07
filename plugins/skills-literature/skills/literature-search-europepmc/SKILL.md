@@ -3,6 +3,13 @@ name: literature-search-europepmc
 description: Search Europe PMC for scientific literature and download open-access full texts and PDFs. Retrieve full-text XML/plain text by PMCID, get citation lists and bibliography.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Search Europe PMC open-access articles and fetch full-text XML or PDFs."
+        description: "Query Europe PMC open-access life-science articles and preprints, retrieve full-text XML or plain text by PMCID, and inspect citation lists and bibliographies."
+      zh:
+        summary: "检索 Europe PMC 开放获取全文 XML/PDF 及文献引用列表"
+        description: "检索 Europe PMC 开放获取生命科学文献，支持按 PMCID 获取全文 XML 或纯文本，并提取参考文献与施引文献关系。"
     domains:
     - literature
     tags:

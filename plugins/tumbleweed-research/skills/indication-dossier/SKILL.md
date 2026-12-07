@@ -7,6 +7,13 @@ description: >
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Build a comprehensive clinical and biological therapeutic indication dossier."
+        description: "Compile a structured report on a target disease population covering epidemiology, disease biology, standard of care, regulatory precedent, and landmark clinical trials."
+      zh:
+        summary: "撰写覆盖流行病学、标准疗法与临床试验的适应症全景报告"
+        description: "围绕目标治疗适应症系统梳理患者人群、流行病学、疾病机制、现有标准疗法、监管先例与关键临床试验，生成结构化调研档案。"
     domains: [clinical, pharmacology]
     tags: [dossier]
     maturity: beta

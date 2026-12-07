@@ -4,6 +4,13 @@ description: Create new skills, modify and improve existing skills, and measure 
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Build, refine, and benchmark custom reusable assistant skills."
+        description: "Design new skills from scratch or improve existing workflows with clear instructions, bundled helper scripts, trigger optimization, and evaluation test cases."
+      zh:
+        summary: "从零编写、调试并评测自定义可复用助手技能"
+        description: "规范化编写、改写或优化助手技能包，梳理触发边界与工作流脚本，并通过评测用例验证执行稳定性与触发准确度。"
     requires:
       network: []
     domains: [writing]

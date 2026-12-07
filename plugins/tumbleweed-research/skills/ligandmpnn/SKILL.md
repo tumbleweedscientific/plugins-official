@@ -11,6 +11,13 @@ license: Apache-2.0
 category: biomodels
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design protein sequences around small molecules, RNA/DNA, or metal ions."
+        description: "Run LigandMPNN inverse folding in the sandbox to redesign binding-pocket amino acid sequences and side chains while accounting for bound ligands, nucleic acids, or metal cofactors."
+      zh:
+        summary: "围绕小分子、核酸或金属离子环境设计蛋白结合口袋序列"
+        description: "输入含小分子配体、DNA/RNA 或金属离子的复合物 PDB 结构，在考虑非蛋白原子约束的前提下设计高亲和力结合口袋序列与构象。"
     domains: [protein-design]
     maturity: stable
     requires:

@@ -10,6 +10,13 @@ license: Apache-2.0
 category: biomodels
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design amino acid sequences that stably fold onto a protein backbone."
+        description: "Run ProteinMPNN inverse folding on PDB or mmCIF backbones, supporting fixed interface residues, multi-chain symmetry, and temperature-swept sequence generation for refolding."
+      zh:
+        summary: "根据蛋白 3D 骨架逆向设计稳定折叠的氨基酸序列"
+        description: "输入蛋白三维骨架结构，生成适配目标构象的氨基酸序列，支持锁定界面关键残基、对称多聚体设计及多温度梯度采样。"
     domains: [protein-design]
     maturity: stable
     requires:
