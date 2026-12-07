@@ -3,6 +3,13 @@ name: diffdock
 description: Predict small-molecule binding poses with DiffDock-L (Corso et al. 2023/2024, github.com/gcorso/DiffDock) — blind diffusion docking that places a ligand into a protein pocket without a predefined search box and ranks the samples with a learned confidence model. Reach for this skill to dock a SMILES or SDF against a PDB, to generate ranked 3D poses for a small fragment library, or to get a starting pose for downstream rescoring. DiffDock predicts geometry, not affinity.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run blind diffusion small-molecule docking against proteins via DiffDock."
+        description: "Predict 3D ligand binding poses across an entire protein receptor using DiffDock-L without a predefined pocket box, ranking candidate geometries by learned confidence."
+      zh:
+        summary: "用 DiffDock-L 对小分子与蛋白开展无需预设口袋的盲扩散对接"
+        description: "利用 DiffDock-L 在整个蛋白受体表面自动搜索并生成小分子三维结合姿态，输出按构象置信度排序的对接结果作为下游精算打分起点。"
     domains:
     - docking
     - structural-biology

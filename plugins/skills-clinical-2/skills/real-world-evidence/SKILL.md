@@ -3,6 +3,13 @@ name: real-world-evidence
 description: Use to run a configurable real-world evidence cohort study on structured EHR or claims data. Covers diagnosis-code cohort construction, Table 1, treatment patterns, Kaplan-Meier/landmark survival, EPV-gated Cox models, and adaptation from MIMIC-IV to other diseases or datasets.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run EHR or claims cohort studies with Table 1 and Cox survival models."
+        description: "Construct diagnosis-code cohorts from structured EHR or claims data, summarize baseline characteristics (Table 1) and treatment pathways, and fit Kaplan-Meier and Cox survival models."
+      zh:
+        summary: "基于电子病历（EHR）或医保数据开展真实世界队列与生存分析"
+        description: "按 ICD 诊断编码构建研究组与对照组临床队列，自动生成基线特征表（Table 1）、用药路径统计与 Kaplan-Meier/Cox 生存模型分析报告。"
     domains:
     - clinical
     tags:

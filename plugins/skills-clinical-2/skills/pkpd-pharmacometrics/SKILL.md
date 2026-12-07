@@ -3,6 +3,13 @@ name: pkpd-pharmacometrics
 description: Use to fit population PK or PK/PD models from NONMEM-style concentration-time data with nlmixr2/rxode2. Covers compartmental absorption/clearance models, Emax/effect-compartment/indirect response, covariates, VPCs, multi-dose simulation, exposure-response, and methodologic dose selection gated by a sourced target window.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Fit population PK/PD models and simulate dosing regimens with nlmixr2."
+        description: "Model concentration-time and response data using nlmixr2/rxode2 with compartmental kinetics, Emax/indirect PD, covariate checks, visual predictive checks, and multi-dose simulations."
+      zh:
+        summary: "使用 nlmixr2 拟合群体药代/药效（PK/PD）模型并模拟多剂量暴露"
+        description: "输入血药浓度-时间与药效观测表，构建群体 PK/PD 隔室及 Emax 模型，完成协变量评估、可视化预测检验（VPC）与不同给药方案的暴露模拟。"
     domains:
     - pharmacology
     - clinical

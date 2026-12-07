@@ -3,6 +3,13 @@ name: borzoi
 description: 'Predict genome-wide functional tracks (RNA-seq, CAGE, DNase, ChIP) from DNA sequence with Borzoi. Use this skill when: (1) Scoring the regulatory effect of a variant on expression/accessibility, (2) Generating predicted coverage tracks for a locus, (3) Prioritizing non-coding variants by predicted track delta.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict RNA-seq, chromatin, and variant regulatory tracks from DNA."
+        description: "Score non-coding and regulatory DNA sequences with Borzoi on a GPU to generate predicted RNA-seq, CAGE, DNase, and ChIP tracks and quantify variant expression shifts."
+      zh:
+        summary: "用 Borzoi 从长程 DNA 序列预测转录表达与染色质调控轨迹"
+        description: "基于 Borzoi 基因组模型预测 DNA 序列对应的 RNA-seq、CAGE、DNase 与 ChIP 信号轨迹，量化评估非编码变异对基因表达和染色质开放性的调控影响。"
     domains:
     - genomics
     - epigenomics

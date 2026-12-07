@@ -3,6 +3,13 @@ name: functional-protein-design
 description: 'Generate functional protein sequences. Use this skill when: (1) Generating de novo protein sequences guided by specific Gene Ontology (GO) tags. (2) Exploring sequence space with prior functional constraints.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Generate de novo protein sequences conditioned on GO function tags."
+        description: "Design novel protein sequences guided by specified Gene Ontology (GO) biological functions using CodeFP on a GPU, exploring sequence space within target functional constraints."
+      zh:
+        summary: "根据指定基因本体（GO）功能标签用 CodeFP 从头设计蛋白序列"
+        description: "输入期望的 Gene Ontology（GO）分子或生物过程功能标签，利用 CodeFP 条件生成模型探索满足预设功能约束的全新蛋白氨基酸序列（需 GPU）。"
     domains:
     - protein-design
     tags:

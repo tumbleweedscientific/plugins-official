@@ -3,6 +3,13 @@ name: chai1
 description: Structure prediction for protein, nucleic-acid, and small-molecule complexes with the Chai-1 foundation model (Chai Discovery 2024, github.com/chaidiscovery/chai-lab). Reach for this skill to predict an antibody-antigen or protein-ligand complex from a single FASTA, to re-fold designed binders as an AlphaFold-multimer alternative, or to drive co-folding from Python for batched campaigns on a GPU.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Co-fold protein, ligand, and nucleic-acid complexes with Chai-1."
+        description: "Predict all-atom 3D complex structures across proteins, SMILES ligands, DNA, and RNA using the Apache-2.0 Chai-1 diffusion model, ideal for binder cross-validation."
+      zh:
+        summary: "用 Chai-1 预测蛋白、小分子配体与核酸复合物的全原子 3D 结构"
+        description: "利用可商用的开源 Chai-1 多模态扩散模型预测抗体-抗原或蛋白-小分子复合物构象，支持批量 Python 调用及与其它折叠模型交叉验证。"
     domains:
     - structural-biology
     - docking

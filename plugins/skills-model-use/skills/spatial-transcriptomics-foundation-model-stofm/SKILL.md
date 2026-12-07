@@ -3,6 +3,13 @@ name: spatial-transcriptomics-foundation-model-stofm
 description: Use this skill when a task involves the local SToFM project in /workspace/SToFM, especially preprocessing spatial transcriptomics data for SToFM, generating cell embeddings with the cell encoder plus SE(2) Transformer pipeline, handling spatial coordinates, or preparing SToFM embeddings for downstream region segmentation or cell type annotation.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Generate tissue-aware spatial cell embeddings with SToFM."
+        description: "Preprocess spatial transcriptomics coordinates and expression matrices for SToFM, compute SE(2)-Transformer spatial embeddings, and support tissue niche segmentation."
+      zh:
+        summary: "用空间转录组基座模型 SToFM 提取融合坐标关系的细胞空间嵌入"
+        description: "对空间转录组数据进行基因映射与空间超节点预处理，运行 SToFM 细胞编码器与 SE(2) Transformer 管线提取组织微环境表征用于空间区域划分。"
     domains:
     - spatial
     - single-cell

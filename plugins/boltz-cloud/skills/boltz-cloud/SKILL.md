@@ -5,6 +5,13 @@ description: Run hosted Boltz Bio cloud workflows (Boltz-2.1 structure & binding
 license: MIT
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run cloud Boltz-2.1 folding, ADME, and design via your Boltz API key."
+        description: "Execute hosted Boltz-2.1 complex folding and affinity prediction, ADME scoring, small-molecule library screens, and protein binder design using your Boltz key with upfront cost estimates."
+      zh:
+        summary: "使用个人 Boltz Key 云端运行结构与亲和力预测、ADME 及分子设计"
+        description: "接入个人 Boltz Bio 账户，在云端运行 Boltz-2.1 复合物折叠及亲和力预测、ADME 打分、化合物高通量虚拟筛选与蛋白结合设计，支持先估价再提交。"
     domains:
       - structural-biology
       - protein-design

@@ -3,6 +3,13 @@ name: admet-prediction
 description: 'Predict comprehensive ADMET (Absorption, Distribution, Metabolism, Excretion, Toxicity) properties for drug candidate molecules using GraphMVP ensemble models. Use this skill when: (1) Predicting blood-brain barrier penetration, (2) Assessing side effect profiles, (3) Estimating Caco-2 permeability, half-life, or LD50 toxicity, (4) Evaluating drug-likeness and safety of molecules.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict drug ADMET absorption, permeability, and toxicity with GraphMVP."
+        description: "Score small-molecule candidates across ADMET endpoints—blood-brain barrier penetration, Caco-2 permeability, half-life, LD50 toxicity, and side-effect profiles—via GraphMVP."
+      zh:
+        summary: "用 GraphMVP 预测小分子药物的体内吸收、代谢与毒性（ADMET）"
+        description: "输入候选小分子 SMILES，通过 GraphMVP 集成模型预测血脑屏障穿透性、Caco-2 渗透率、半衰期、LD50 急性毒性及潜在副作用谱。"
     domains:
     - admet
     - cheminformatics

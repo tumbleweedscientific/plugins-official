@@ -3,6 +3,13 @@ name: protein-subcellular-localization-prediction-biot5
 description: 'Predict protein subcellular localization from amino acid sequence using BioT5. Use this skill when: (1) You have a protein sequence and want to know where it localizes in the cell, (2) You need to identify cellular compartment (nucleus, cytoplasm, membrane, etc.), (3) You want quick localization prediction without experimental data.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict where a protein localizes inside cells directly from sequence."
+        description: "Classify protein subcellular compartments—such as nucleus, cytoplasm, membrane, mitochondria, or secreted—from amino acid sequences using BioT5 without lab assays."
+      zh:
+        summary: "仅凭氨基酸序列用 BioT5 预测蛋白在细胞内的亚细胞定位分区"
+        description: "输入蛋白 FASTA 序列，通过 BioT5 模型快速预测该蛋白在细胞核、细胞质、细胞膜或分泌通路等亚细胞区室中的定位倾向。"
     domains:
     - proteomics
     tags:

@@ -3,6 +3,13 @@ name: iupac-name-identification-biot5
 description: 'Identify the IUPAC name of a molecule using BioT5 question answering model. Use this skill when: (1) User wants to find the IUPAC name of a molecule, (2) User asks "What is the IUPAC name?" or "What''s the systematic name?", (3) User provides a SMILES string and wants the IUPAC nomenclature.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Identify systematic IUPAC chemical names from SMILES via BioT5."
+        description: "Predict or retrieve the formal systematic IUPAC nomenclature for any small molecule given its SMILES or structure representation using the BioT5 multimodal model."
+      zh:
+        summary: "借助 BioT5 跨模态模型根据分子结构识别标准 IUPAC 化学命名"
+        description: "输入小分子 SMILES 或结构信息，通过 BioT5 多模态问答模型推断并返回对应化合物的系统 IUPAC 化学名称。"
     domains:
     - cheminformatics
     tags:

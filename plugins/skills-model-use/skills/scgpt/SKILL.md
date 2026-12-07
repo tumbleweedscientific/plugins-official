@@ -3,6 +3,13 @@ name: scgpt
 description: 'Embed and annotate single-cell expression data with scGPT, a foundation model for single-cell biology. Use this skill when: (1) Producing cell embeddings from an AnnData for clustering/integration, (2) Zero-shot or fine-tuned cell-type annotation, (3) Gene-level representation for perturbation/GRN tasks. For probabilistic single-cell models (scVI etc.), use the scvi-tools library.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Embed cells and annotate scRNA-seq cell types with scGPT."
+        description: "Generate batch-integrated cell embeddings from AnnData expression matrices, perform zero-shot or fine-tuned cell annotation, and extract gene representations using scGPT."
+      zh:
+        summary: "用单细胞大模型 scGPT 生成细胞特征嵌入并自动注释细胞类型"
+        description: "读取 AnnData 单细胞表达矩阵，借助 scGPT 预训练检查点提取整合降维向量、完成零样本或微调细胞类型注释并支撑扰动与调控网络分析。"
     domains:
     - single-cell
     - transcriptomics

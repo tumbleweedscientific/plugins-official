@@ -5,6 +5,13 @@ description: Run hosted NVIDIA BioNeMo NIM endpoints (Boltz-2, OpenFold2/3, MSA 
 license: CC-BY-4.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run cloud folding, docking, and molecule design via your NVIDIA NIM key."
+        description: "Invoke NVIDIA BioNeMo cloud models—Boltz-2, OpenFold2/3, MSA Search, DiffDock, ProteinMPNN, RFdiffusion, GenMol, MolMIM, and Evo 2—using your NVIDIA key with per-task approval."
+      zh:
+        summary: "调用个人 NVIDIA NIM 云端算力运行结构预测、对接与分子生成"
+        description: "接入个人 NVIDIA API Key，在云端免本地 GPU 运行 Boltz-2、OpenFold2/3、DiffDock、ProteinMPNN、RFdiffusion、GenMol 与 Evo 2，每次提交前需确认。"
     domains:
       - structural-biology
       - protein-design

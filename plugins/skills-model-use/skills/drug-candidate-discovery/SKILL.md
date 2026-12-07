@@ -3,6 +3,13 @@ name: drug-candidate-discovery
 description: 'Generate diverse druggable molecules for a given target or disease using OpenBioMed''s AI-powered drug discovery tools. Use this skill when: (1) Generating drug candidates, molecules, or compounds for a target/disease, (2) Performing structure-based drug design or de novo drug design, (3) Finding or creating molecules that bind to a specific protein target, (4) Discovering potential drugs for a disease name, (5) Designing molecules with specific properties (LogP, QED, docking scores). The skill handles target identification, structure retrieval, molecule generation, and in silico evaluation.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Discover and score novel druggable molecules for a target or disease."
+        description: "Generate diverse drug-like candidate molecules from a target gene or disease query via OpenBioMed, optimizing QED, LogP, and docking scores into 3D SDF and visual reports."
+      zh:
+        summary: "面向疾病或靶点从头发现多样化候选药物分子并开展多维评价"
+        description: "输入蛋白靶点或疾病名称，结合 OpenBioMed 流程完成靶点识别、候选分子从头生成、理化性质与对接打分评价，导出三维 SDF 结构与分析报告。"
     domains:
     - medicinal-chemistry
     - cheminformatics

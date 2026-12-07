@@ -3,6 +3,13 @@ name: antibody-structure-prediction-tfold
 description: 'Antibody-related structure prediction using tfold model. Use this skill when: (1) Predict antibody and nanobody structure of a given sequence, (2) Predict antigen-antibody complex structure of given sequences, (3) Using local GPU resources. For binding affinity evaluation, use prodigy.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict 3D structures of antibodies, nanobodies, and antigen complexes."
+        description: "Run tFold on a GPU to fold antibody and nanobody variable chains or full antigen-antibody complexes from amino acid sequences."
+      zh:
+        summary: "使用 tFold 预测抗体、纳米抗体及抗原-抗体复合物 3D 结构"
+        description: "输入抗体或纳米抗体序列以及目标抗原序列，利用 tFold 预测高准确度的 CDR 环区构象与抗原-抗体复合物三维结合结构（需 GPU 环境）。"
     domains:
     - structural-biology
     - immunology

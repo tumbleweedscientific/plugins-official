@@ -5,6 +5,13 @@ description: Exhaustive multi-pass scientific literature review, citation-trail 
 license: Apache-2.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Conduct exhaustive AI literature searches via your Undermind account."
+        description: "Connect your Undermind account to run deep multi-pass literature searches, follow citation trails, search saved collections, and extract answers from full-text scientific PDFs."
+      zh:
+        summary: "通过个人 Undermind 账号执行深度多轮 AI 科研文献检索与引文追踪"
+        description: "授权连接个人 Undermind 账号，开展覆盖全网与个人文献库的多轮深度检索、双向引文追踪与 PDF 全文精读，并渲染为结构化文献卡片。"
     title: Undermind Deep Literature Search
     domains:
       - literature

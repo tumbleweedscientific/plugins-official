@@ -5,6 +5,13 @@ description: Design and filter de novo protein binders end-to-end using hosted N
 license: CC-BY-4.0
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design and filter protein binders end-to-end on cloud BioNeMo NIMs."
+        description: "Clean target PDB pockets locally, generate RFdiffusion backbones and ProteinMPNN sequences on NVIDIA BioNeMo, refold complexes with Boltz-2/OpenFold3, and rank interface contacts."
+      zh:
+        summary: "基于 NVIDIA BioNeMo 串联生成、逆折叠与复核从头设计蛋白结合剂"
+        description: "本地预处理靶点结构并定义热点残基，联动调用云端 RFdiffusion、ProteinMPNN 与 Boltz-2/OpenFold3 生成并交叉复现候选结合蛋白，评估界面接触。"
     domains:
       - protein-design
       - structural-biology

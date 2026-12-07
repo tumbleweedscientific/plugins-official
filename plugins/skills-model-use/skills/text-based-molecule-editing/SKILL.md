@@ -3,6 +3,13 @@ name: text-based-molecule-editing
 description: 'Modify molecules based on natural language descriptions using MolT5/BioT5 models. Use this skill when: (1) User wants to modify a molecule to improve specific properties (solubility, potency, etc.), (2) User provides a molecule and asks to "make it more X" or "improve Y", (3) User wants to generate molecule variants guided by text descriptions. Triggers on phrases like "modify this molecule", "edit the molecule", "make it more soluble", "improve drug-likeness", "change the molecule to", "optimize this compound".'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Modify molecular structures from text instructions via MolT5 and BioT5."
+        description: "Optimize an input compound toward higher solubility, potency, or drug-likeness using natural-language editing prompts powered by MolT5/BioT5 generative models."
+      zh:
+        summary: "根据自然语言修饰要求用 MolT5 / BioT5 对小分子进行定向优化改写"
+        description: "输入原始分子并给出文本指令（如提升水溶性、增强结合或改善类药性），由 BioT5/MolT5 生成满足目标性质约束的全新分子变体。"
     domains:
     - cheminformatics
     - medicinal-chemistry

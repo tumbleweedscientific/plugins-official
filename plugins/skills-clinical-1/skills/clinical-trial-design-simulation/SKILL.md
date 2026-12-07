@@ -3,6 +3,13 @@ name: clinical-trial-design-simulation
 description: Use to size, power, simulate, or compare two-arm confirmatory clinical trials with survival, binary, or continuous endpoints. Supports fixed and adaptive designs, interim monitoring, futility, enrichment, sample-size re-estimation, and validation of power, type-I error/FWER, duration, and expected sample size.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Simulate two-arm clinical trial power, sample size, and interim designs."
+        description: "Power and simulate fixed or adaptive two-arm confirmatory clinical trials across survival, binary, and continuous endpoints while checking type-I error and expected sample size."
+      zh:
+        summary: "模拟确证性临床试验的样本量、检验效能与期中适应性设计"
+        description: "面向双臂确证性临床试验的生存、二分类或连续结局指标，模拟固定与适应性期中监测方案，核算 I 类错误控制、把握度及预期样本量并输出报告。"
     domains:
     - clinical
     tags:

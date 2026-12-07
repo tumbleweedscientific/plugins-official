@@ -3,6 +3,13 @@ name: protein-structure-design-boltzgen
 description: 'All-atom protein design using BoltzGen diffusion model. Use this skill when: (1) Need side-chain aware design from the start, (2) Designing around small molecules or ligands, (3) Want all-atom diffusion (not just backbone), (4) Require precise binding geometries, (5) Using YAML-based configuration. For structure validation, use boltz-2.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design all-atom protein backbones and side chains with BoltzGen."
+        description: "Generate side-chain-aware de novo protein binders and structures directly around small-molecule ligands or target pockets via BoltzGen all-atom diffusion on a GPU."
+      zh:
+        summary: "用 BoltzGen 全原子扩散模型围绕配体协同设计蛋白骨架与侧链"
+        description: "运行 BoltzGen 全原子生成模型在设计初期即同步构建骨架与侧链构象，适合围绕小分子配体或精密结合口袋开展高难度蛋白从头设计（需 GPU）。"
     domains:
     - protein-design
     - structural-biology

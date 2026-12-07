@@ -3,6 +3,13 @@ name: polygenic-risk-score-prs-catalog
 description: Use to calculate polygenic risk scores from PGS Catalog weights for one or more traits, including allele harmonization and population-level score comparisons.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Calculate multi-trait polygenic risk scores using PGS Catalog weights."
+        description: "Harmonize alleles and score individual or cohort genotypes against peer-reviewed PGS Catalog weights for single or multi-trait cardiometabolic and disease risk comparisons."
+      zh:
+        summary: "调用 PGS Catalog 权重计算多性状多基因风险评分（PRS）"
+        description: "从 PGS Catalog 拉取经同行评审的遗传权重并执行等位基因对齐，计算单表型或心脑血管等复合疾病的多基因风险评分并开展跨人群对比。"
     domains:
     - genomics
     - clinical

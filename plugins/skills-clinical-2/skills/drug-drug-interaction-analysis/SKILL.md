@@ -3,6 +3,13 @@ name: drug-drug-interaction-analysis
 description: 'Analyze potential drug-drug interactions (DDI) for up to 5 drugs using KEGG DDI database. Use this skill when: (1) Checking interactions between multiple medications, (2) Assessing DDI risk for drug combinations, (3) Understanding interaction mechanisms and severity, (4) Analyzing CYP enzyme involvement in DDIs.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Screen up to five co-administered drugs for KEGG interaction risks."
+        description: "Check pairwise drug-drug interactions across up to five medications via KEGG, summarizing severity levels, shared targets, and CYP enzyme metabolic mechanisms."
+      zh:
+        summary: "基于 KEGG 排查最多五种联用药物的相互作用与 CYP 代谢风险"
+        description: "支持同时核查最多 5 种临床用药之间的配伍风险，解析 KEGG 药物相互作用等级、共靶点冲突及肝药酶（CYP）代谢干扰机制。"
     domains:
     - pharmacology
     - clinical

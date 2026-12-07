@@ -3,6 +3,13 @@ name: clinical-trial-forecast
 description: 'Forecasts one registered clinical trial''s probability of success from registry records and documents the user supplies: checked research, a critiqued Monte Carlo model, a cited report and a claim ledger. Runs in Claude Science with Delegation on. Use when the user asks for a trial''s probability of success, asks whether a named trial (an NCT id) will meet its primary endpoint, or asks to run the clinical-trial-forecast skill.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Forecast a clinical trial's probability of success via Monte Carlo modeling."
+        description: "Evaluate a registered NCT trial by auditing historical benchmarks and study documents, building a Monte Carlo probability-of-success model, and delivering a verified claim ledger."
+      zh:
+        summary: "结合蒙特卡洛模拟与同类研究预测临床试验主终点成功率"
+        description: "围绕目标注册临床试验梳理历史对标试验与申办方披露资料，构建并复核蒙特卡洛参数概率模型，输出附带核验台账的临床成功概率预测报告。"
     domains:
     - clinical
     tags:

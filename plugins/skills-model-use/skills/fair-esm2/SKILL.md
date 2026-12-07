@@ -3,6 +3,13 @@ name: fair-esm2
 description: 'Embed proteins with Meta AI''s ESM-2 (`fair-esm` package). Use this skill when: (1) Extracting per-residue or per-sequence embeddings for downstream ML, (2) Masked-LM likelihood / mutation effect scoring, (3) Contact prediction from a sequence.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Extract ESM-2 protein embeddings, contact maps, and variant scores."
+        description: "Compute per-residue and sequence-level embeddings, masked-language-model mutation effect likelihoods, and residue contact predictions using Meta AI's ESM-2 package."
+      zh:
+        summary: "用 Meta ESM-2 提取蛋白残基特征向量、接触图与零样本突变打分"
+        description: "使用 Meta fair-esm 模型获取氨基酸级与全序列向量表征（可用于下游机器学习），计算掩码语言模型突变似然得分并预测残基空间接触。"
     domains:
     - proteomics
     - protein-design

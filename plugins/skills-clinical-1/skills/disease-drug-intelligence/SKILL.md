@@ -3,6 +3,13 @@ name: disease-drug-intelligence
 description: 面向生物医药问答场景的“疾病到创新药综合分析”技能。用于回答“某疾病有哪些创新药/前沿药/在研药/新机制药”等问题，输出疾病-靶点-药物-临床进展-机制趋势的一体化证据报告。适用于联合本地数据库适配代码与公开数据库 API（ChEMBL、ClinicalTrials、Search）进行多数据库查询、去重归一、创新性筛选与结构化报告生成的任务。
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Compile disease-to-drug reports across targets, pipelines, and trials."
+        description: "Synthesize approved therapies, novel clinical-stage candidates, mechanisms of action, and pipeline trends for any disease by integrating ChEMBL, ClinicalTrials.gov, and literature."
+      zh:
+        summary: "梳理疾病在研新药、作用靶点与临床管线趋势的综合情报报告"
+        description: "围绕目标疾病整合 ChEMBL、ClinicalTrials.gov 与文献检索结果，完成药物与靶点去重归一及创新性分级，生成疾病-靶点-临床进展一体化中文报告。"
     domains:
     - clinical
     - pharmacology

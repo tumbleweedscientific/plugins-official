@@ -3,6 +3,13 @@ name: antibody-design-iggm
 description: 'Antibody design using IgGM model. Use this skill when: (1) Epitope-conditioned de novo antibody design, (2) Antibody affinity maturation, (3) Using antigen PDB structure and epitope information. For binding affinity evaluation, use prodigy.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Design de novo antibodies and improve affinity against target epitopes."
+        description: "Run the IgGM generative model on a GPU to create epitope-conditioned antibody sequences and structures or perform affinity maturation from an antigen PDB structure."
+      zh:
+        summary: "使用 IgGM 针对指定抗原表位从头设计抗体或优化亲和力"
+        description: "输入抗原 PDB 三维结构与表位残基约束，通过 IgGM 模型开展表位靶向从头抗体设计及亲和力成熟优化（需 GPU 算力环境）。"
     domains:
     - protein-design
     - immunology

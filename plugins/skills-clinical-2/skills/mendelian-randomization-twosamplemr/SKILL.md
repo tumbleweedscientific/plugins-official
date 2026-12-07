@@ -3,6 +3,13 @@ name: mendelian-randomization-twosamplemr
 description: Use to test causal relationships between exposures and outcomes from GWAS summary statistics and genetic instruments with two-sample Mendelian randomization.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Test trait causality from GWAS summary stats via Mendelian randomization."
+        description: "Run two-sample Mendelian randomization with genetic instruments from OpenGWAS or user GWAS summary statistics, including IVW, sensitivity analyses, and pleiotropy tests."
+      zh:
+        summary: "基于 GWAS 汇总统计执行两样本孟德尔随机化因果推断"
+        description: "利用工具变量和 GWAS 汇总数据（支持 OpenGWAS 或自定义上传）开展两样本 MR 因果检验，并输出 IVW 估计、敏感性与水平多效性检验图表。"
     domains:
     - genomics
     - clinical

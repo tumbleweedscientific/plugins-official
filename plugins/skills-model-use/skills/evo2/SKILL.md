@@ -3,6 +3,13 @@ name: evo2
 description: 'Score, embed, and generate DNA sequences with Evo 2, a long-context genomic foundation model. Use this skill when: (1) Computing per-nucleotide or per-sequence likelihoods for variant effect scoring, (2) Embedding genomic windows for downstream classification, (3) Generating DNA conditioned on a prefix, (4) Scoring regulatory or coding regions across species.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Score DNA variant likelihoods and generate genomic sequences with Evo 2."
+        description: "Run the long-context Evo 2 DNA foundation model on a GPU to compute nucleotide likelihoods for variant effect scoring, extract window embeddings, or generate DNA sequences."
+      zh:
+        summary: "用长上下文基因大模型 Evo 2 评估 DNA 变异并生成基因组序列"
+        description: "调用 Evo 2 计算跨物种 DNA 序列的碱基似然度以评估致病或调控变异效应、提取基因组序列嵌入向量，或基于前缀条件生成全新 DNA 序列。"
     domains:
     - genomics
     - protein-design

@@ -3,6 +3,13 @@ name: pharmacovigilance-ae-signal-detection
 description: Use to detect post-market adverse-event signals for a drug, class, or target from FDA FAERS/OpenFDA. Computes ROR, PRR, chi-square, and FDR disproportionality, maps MedDRA classes, filters reporting artifacts, and compares signals with FDA label warnings; triggers on pharmacovigilance, side effects, or labeled-vs-unlabeled events.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Detect post-market drug adverse-event signals in FDA FAERS reports."
+        description: "Compute disproportionality metrics (ROR, PRR, FDR) across FDA FAERS records for a drug, class, or target, map MedDRA terms, and distinguish novel signals from FDA label warnings."
+      zh:
+        summary: "基于 FDA FAERS 数据挖掘药物上市后不良事件安全信号"
+        description: "针对单个药物、同类药物或靶点检索 OpenFDA FAERS 报告，计算 ROR/PRR 与 FDR 失衡指标，映射 MedDRA 术语并区分说明书已知与新发不良反应信号。"
     domains:
     - pharmacology
     - clinical

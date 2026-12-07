@@ -3,6 +3,13 @@ name: virtual-cell-perturbation
 description: Use to predict or benchmark single-cell transcriptional responses to CRISPR, CRISPRi, or CRISPRa perturbations. Evaluates virtual-cell models such as scGPT, GEARS, scFoundation, or CellFlow on Perturb-seq/GEARS-format data, including unseen-perturbation generalization and held-out differential-expression metrics.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict and benchmark single-cell CRISPR responses with GEARS and scGPT."
+        description: "Evaluate or forecast Perturb-seq transcriptional changes under CRISPR, CRISPRi, or CRISPRa perturbations using GEARS, scGPT, or scFoundation on held-out genes and unseen pairs."
+      zh:
+        summary: "用虚拟细胞模型预测并评测 CRISPR 基因扰动响应"
+        description: "在 Perturb-seq 基因敲除、抑制或激活数据集上对比评测 GEARS、scGPT 与基准模型对未见过基因组合差异表达的预测精度并生成报告。"
     domains:
     - single-cell
     - transcriptomics

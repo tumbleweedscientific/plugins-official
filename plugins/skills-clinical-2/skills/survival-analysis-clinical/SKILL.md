@@ -3,6 +3,13 @@ name: survival-analysis-clinical
 description: Use for clinical time-to-event analysis with Kaplan-Meier curves, log-rank tests, Cox proportional-hazards regression, covariates, and risk stratification.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Analyze clinical time-to-event outcomes with Kaplan-Meier and Cox models."
+        description: "Generate Kaplan-Meier survival curves, log-rank tests, multivariable Cox proportional-hazards regressions, Schoenfeld assumption diagnostics, and patient risk stratification."
+      zh:
+        summary: "执行临床生存时间分析：Kaplan-Meier 曲线与 Cox 比例风险回归"
+        description: "面向临床随访事件数据绘制分组 Kaplan-Meier 生存曲线并做 log-rank 检验，拟合多因素 Cox 风险模型、验证比例风险假设并分层评估患者预后。"
     domains:
     - clinical
     tags:

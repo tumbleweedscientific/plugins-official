@@ -3,6 +3,13 @@ name: alphafold2
 description: Predict protein structure for monomers and multimers with AlphaFold2 via the ColabFold runner (Mirdita et al. 2022, github.com/sokrypton/ColabFold; AlphaFold2 Jumper et al. 2021). Reach for this skill to fold a sequence or complex with the AF2/AF2-Multimer evoformer, to validate designed sequences by self-consistency pLDDT, ipTM, and RMSD, or to run a quick MSA-backed prediction using the public MMseqs2 server.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict protein monomer and multimer 3D structures via AlphaFold2."
+        description: "Run AlphaFold2 and AlphaFold2-Multimer via ColabFold with public MMseqs2 alignments to fold complexes and validate designed proteins using pLDDT, ipTM, and RMSD."
+      zh:
+        summary: "用 AlphaFold2 预测蛋白单体与多聚体 3D 结构"
+        description: "调用 ColabFold 在线多序列比对并运行 AlphaFold2 模型预测蛋白及复合物三维构象，输出 pLDDT 与 ipTM 置信度指标并校验设计序列折叠一致性。"
     domains:
     - structural-biology
     - protein-design

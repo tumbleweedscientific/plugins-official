@@ -3,6 +3,13 @@ name: clinical-variant-allelic-series
 description: Use to build a gene-level clinical allelic series or per-variant/per-residue actionability map. Integrates ClinVar and CIViC to answer which mutations are pathogenic, actionable, or targetable and produces mutation landscapes, lollipop plots, evidence tiers, and therapy matrices.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Map gene-level clinical variants and therapy actionability from ClinVar/CIViC."
+        description: "Combine germline ClinVar classifications and somatic CIViC evidence for any human gene to build mutation lollipop plots, actionability tiers, and therapy matrices."
+      zh:
+        summary: "整合 ClinVar 与 CIViC 绘制基因级临床变异谱与靶向用药图谱"
+        description: "针对单个目标基因汇总 ClinVar 胚系致病性与 CIViC 体细胞证据，按可干预等级映射突变分布棒棒糖图与精准治疗矩阵并生成报告。"
     domains:
     - clinical
     - variant-interpretation

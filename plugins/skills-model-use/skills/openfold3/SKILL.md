@@ -3,6 +3,13 @@ name: openfold3
 description: Structure prediction using OpenFold3, an open-weights PyTorch reproduction of AlphaFold3 from the AlQuraishi Lab. Use this skill when predicting protein/nucleic-acid/ligand complex structures with an Apache-2.0-licensed AF3 reimplementation.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict AlphaFold3-style biomolecular complexes via cloud OpenFold3."
+        description: "Fold proteins, nucleic acids, and small-molecule complexes on serverless A100 GPUs using Apache-2.0 OpenFold3 weights with automatic MSA caching and no local setup."
+      zh:
+        summary: "调用云端开源 OpenFold3 模型预测蛋白、核酸与配体复合物 3D 结构"
+        description: "基于 Apache-2.0 开源 OpenFold3 权重在云端 Serverless A100 上运行多链复合物折叠并自动缓存多序列比对，无需本地部署权重或 GPU 环境。"
     title: OpenFold3
     domains:
     - structural-biology

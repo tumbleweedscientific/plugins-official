@@ -3,6 +3,13 @@ name: knowledge-graph-target-reasoning
 description: Use to discover and rank therapeutic targets for a disease through multi-hop biomedical knowledge-graph reasoning. Applies PrimeKG network propagation/RWR with optional TxGNN drug-target evidence and returns ranked genes/proteins with interpretable evidence paths; triggers on disease target nomination or network-based prioritization.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Rank disease drug targets via PrimeKG and TxGNN graph reasoning."
+        description: "Propagate disease seed genes across the PrimeKG biomedical knowledge graph with optional TxGNN evidence to nominate ranked therapeutic targets and multi-hop evidence paths."
+      zh:
+        summary: "基于 PrimeKG 生物医学知识图谱与 TxGNN 推理排序疾病靶点"
+        description: "在 PrimeKG 知识图谱上围绕疾病种子基因执行随机游走传播与 TxGNN 药物-靶点推理，输出带有清晰多跳证据路径与已知药物校验的候选靶点报告。"
     domains:
     - pharmacology
     - clinical

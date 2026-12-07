@@ -3,6 +3,13 @@ name: cheminformatics-cofolding
 description: 'Co-folds protein-ligand, protein-DNA/RNA, and covalent inhibitor complexes: prepares AlphaFold 3 JSON, Boltz-2 YAML, and Boltz API (boltz-2.1) inputs, extracts bound ligand poses from mmCIF/PDB, and computes 3D protein-ligand interaction fingerprints (PLIF) and pharmacophore overlaps.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Prepare AlphaFold 3 or Boltz co-folding runs and extract 3D PLIF contacts."
+        description: "Build AlphaFold 3 JSON, Boltz-2 YAML, or Boltz Cloud inputs for protein-ligand, covalent, and nucleic complexes, extract docked poses, and compute 3D interaction fingerprints."
+      zh:
+        summary: "准备 AF3/Boltz 共折叠并提取配体互作指纹"
+        description: "一站制备蛋白-配体、核酸及共价抑制剂的 AlphaFold3/Boltz 输入文件，从预测结构提取结合构象并计算三维蛋白-配体相互作用指纹与药效团重叠度。"
     domains:
     - structural-biology
     - docking

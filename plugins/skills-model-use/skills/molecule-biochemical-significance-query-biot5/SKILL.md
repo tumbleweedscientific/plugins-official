@@ -3,6 +3,13 @@ name: molecule-biochemical-significance-query-biot5
 description: 'Query a molecule''s biochemical significance and roles in biology and chemistry using BioT5 multi-modal model. Use this skill when: (1) Understanding a molecule''s biological roles and functions, (2) Describing a molecule''s chemical significance and applications, (3) Getting natural language explanations of molecular properties, (4) Summarizing what a molecule is used for or its metabolic relevance.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Explain a molecule's biological roles and pathways via BioT5."
+        description: "Generate natural-language summaries of a compound's biochemical significance, metabolic pathways, pharmacological uses, and chemical roles directly from SMILES via BioT5."
+      zh:
+        summary: "用 BioT5 文本解析给定小分子的生化意义、代谢相关性与生理功能"
+        description: "输入化合物 SMILES，通过 BioT5 多模态理解模型用自然语言归纳阐述该分子的生物学角色、代谢通路参与情况及药学化学意义。"
     domains:
     - cheminformatics
     - pharmacology

@@ -3,6 +3,13 @@ name: single-cell-foundation-model-scrna-seq-langcell
 description: Use this skill when a task involves the LangCell project for single-cell language-cell modeling, especially zero-shot cell type annotation, few-shot annotation, LangCell-CE finetuning, Geneformer-style tokenization, or preparing text descriptions for candidate cell identities and multimodal cell-text matching workflows.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Annotate scRNA-seq cell types zero-shot via LangCell text matching."
+        description: "Tokenize single-cell RNA-seq counts for LangCell, align cell embeddings with natural-language cell descriptions, and run zero-shot, few-shot, or fine-tuned cell annotation."
+      zh:
+        summary: "用 LangCell 对齐单细胞转录组与文本描述实现零样本细胞注释"
+        description: "准备单细胞分词数据并撰写候选细胞类型文本语义描述，运行 LangCell 跨模态模型实现单细胞身份零样本识别、少样本迁移或编码器微调。"
     domains:
     - single-cell
     - transcriptomics

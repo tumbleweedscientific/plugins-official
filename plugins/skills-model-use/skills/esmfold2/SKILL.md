@@ -3,6 +3,13 @@ name: esmfold2
 description: 'Biohub ESMFold2 / ESMFold2-Fast all-atom co-folding (Candido et al. 2026, github.com/Biohub/esm). Single-sequence and MSA modes; protein, DNA, RNA, ligand (CCD/SMILES), modified residues. FoldBench Ab-Ag 50-55%, PPI 70-77% DockQ-pass. Also covers the ESMC-{300M,600M,6B} protein language models from the same release: masked-LM logits, hidden states, mutation scoring, contact prediction, and the SAE interpretability head. MIT-licensed weights on HuggingFace org `biohub`. Use this skill when: (1) Predicting complex structures with single-sequence input, (2) Validating designed binders with ESMFold2-Fast, (3) Running ESMFold2 with MSA input, (4) Getting ESMC embeddings or per-residue mutation scores, (5) Choosing kernel backend and sampling-step settings for paper-faithful throughput.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Run fast Biohub ESMFold2 co-folding and ESMC mutation scoring."
+        description: "Fold protein, DNA, RNA, and ligand complexes in single-sequence or MSA mode with ESMFold2 on a GPU, and compute ESMC protein embeddings, contact maps, and mutation scores."
+      zh:
+        summary: "用 ESMFold2 全原子共折叠复合物或用 ESMC 评估蛋白突变效应"
+        description: "运行 Biohub ESMFold2 单序列高速或 MSA 模式预测含核酸、配体与修饰残基的复合物结构，或调用 ESMC 提取特征嵌入、接触图与氨基酸突变得分。"
     domains:
     - structural-biology
     tags:

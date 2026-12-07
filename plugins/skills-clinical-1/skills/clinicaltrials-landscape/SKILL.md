@@ -3,6 +3,13 @@ name: clinicaltrials-landscape
 description: Use to map a bounded, disease-centric set of registered ClinicalTrials.gov records by condition, study purpose, intervention type, phase, status, or sponsor through the ClinicalTrials.gov API v2, with auditable coverage provenance. Not for exhaustive target-development, asset, or company-pipeline inventories.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Map registered ClinicalTrials.gov studies by disease, phase, and sponsor."
+        description: "Query ClinicalTrials.gov for a bounded disease landscape and summarize trial phases, intervention types, endpoints, status, and sponsors with auditable coverage provenance."
+      zh:
+        summary: "按疾病、分期与申办方梳理 ClinicalTrials.gov 注册试验全景"
+        description: "面向特定疾病检索 ClinicalTrials.gov 注册试验，按干预类型、研究分期、招募状态与申办方统计分布格局，并附可追溯的数据检索口径。"
     domains:
     - clinical
     tags:

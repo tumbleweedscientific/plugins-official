@@ -3,6 +3,13 @@ name: clinical-trial-protocol
 description: Generate clinical trial protocols for medical devices or drugs. This skill should be used when users say "Create a clinical trial protocol", "Generate protocol for [device/drug]", "Help me design a clinical study", "Research similar trials for [intervention]", or when developing FDA submission documentation for investigational products.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Draft FDA-aligned clinical trial protocols for drugs or medical devices."
+        description: "Assemble structured clinical study protocols covering objectives, eligibility criteria, endpoints, sample size, statistical plans, and similar historical trial benchmarks."
+      zh:
+        summary: "起草符合药物与医疗器械规范的临床试验研究方案书"
+        description: "对照类似临床研究先例与监管规范，分步撰写涵盖研究假设、入排标准、终点设置、样本量估算及统计分析计划的完整临床试验方案文档。"
     domains:
     - clinical
     tags:

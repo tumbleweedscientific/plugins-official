@@ -3,6 +3,13 @@ name: rare-disease-case-prioritization
 description: Use to prioritize established rare-disease disease-gene hypotheses for one case by running a deterministic, fail-closed evidence-gating cascade that assigns each hypothesis an explicit evidence state with contradictions, missing-evidence codes, abstentions, provenance, and an optional reanalysis diff.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Prioritize rare-disease candidate genes from GA4GH Phenopackets."
+        description: "Evaluate rare-disease case candidates against GA4GH Phenopacket phenotypes and structured evidence manifests, auditing concordant, conflicting, or missing gene-disease support."
+      zh:
+        summary: "基于 Phenopacket 对罕见病候选致病基因进行可追溯证据排序"
+        description: "读取 GA4GH Phenopacket 临床表型与候选变异列表，按严谨的证据门控规则逐项核查支持、矛盾与缺失证据原因码，输出透明的优先复核清单。"
     domains:
     - clinical
     - variant-interpretation

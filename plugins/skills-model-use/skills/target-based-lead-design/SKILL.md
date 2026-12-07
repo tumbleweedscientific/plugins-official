@@ -3,6 +3,13 @@ name: target-based-lead-design
 description: 'Generate diverse lead compounds for a specific protein target using structure-based drug design with MolCraft. Use this skill when: (1) Designing drug candidates for a known protein target (PDB ID or disease name), (2) Generating structurally diverse molecules with optimized binding affinity, (3) Filtering candidates based on user-defined criteria (docking, ADMET, drug-likeness), (4) Iteratively refining leads through regeneration when criteria are not met.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Generate and iteratively optimize pocket-bound drug leads via MolCraft."
+        description: "Design structurally diverse small-molecule leads inside a protein target pocket (by PDB ID or disease) with MolCraft, screening and refining candidates by docking and ADMET."
+      zh:
+        summary: "面向指定靶点口袋用 MolCraft 生成并迭代优化小分子先导化合物"
+        description: "提供目标蛋白 PDB 编号或疾病名称，利用 MolCraft 基于三维结合口袋从头生成多样化先导分子，并结合对接与成药性指标多轮过滤优化。"
     domains:
     - medicinal-chemistry
     - docking

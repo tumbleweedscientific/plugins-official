@@ -3,6 +3,13 @@ name: boltz
 description: Structure prediction for protein, nucleic-acid, and small-molecule complexes with Boltz-2 (Passaro & Wohlwend et al. 2025, github.com/jwohlwend/boltz). Reach for this skill to validate designed binders against a target, to co-fold a protein with a SMILES or CCD ligand, or to get an open-source AlphaFold3 alternative with optional binding-affinity prediction.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Co-fold protein, DNA/RNA, and ligand complexes with open-weights Boltz-2."
+        description: "Predict biomolecular complex 3D structures and optional small-molecule binding affinity with Boltz-2 diffusion models to screen binders or fold protein-ligand pairs."
+      zh:
+        summary: "用开源 Boltz-2 联合预测蛋白、核酸与小分子复合物结构及亲和力"
+        description: "基于 MIT 开源 Boltz-2 扩散模型预测蛋白、DNA/RNA 与小分子配体的三维共折叠结构，可选输出小分子结合亲和力以筛选候选结合剂。"
     domains:
     - structural-biology
     - protein-design

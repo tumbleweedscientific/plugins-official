@@ -3,6 +3,13 @@ name: protein-function-prediction
 description: 'Predict protein function and properties from amino acid sequence using BioT5. Use this skill when: (1) You have a protein sequence and want to understand its biological function, (2) You need to identify enzyme activity, pathway involvement, or molecular interactions, (3) You want a concise description of protein properties from sequence alone.'
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Predict enzyme roles and biological functions from protein sequence."
+        description: "Infer biological function, enzymatic activities, pathway involvement, and molecular interactions for novel or unannotated protein FASTA sequences using BioT5."
+      zh:
+        summary: "依据蛋白氨基酸序列用 BioT5 预测生物学功能与酶活性特征"
+        description: "输入未知或未充分注释的蛋白氨基酸序列，借助 BioT5 跨模态模型预测其可能的酶催化活性、参与信号通路与主要分子生物学功能。"
     domains:
     - proteomics
     tags:

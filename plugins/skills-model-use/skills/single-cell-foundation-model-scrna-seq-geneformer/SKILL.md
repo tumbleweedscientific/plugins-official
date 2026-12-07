@@ -3,6 +3,13 @@ name: single-cell-foundation-model-scrna-seq-geneformer
 description: Use this skill when a task involves Geneformer workflows, especially TranscriptomeTokenizer input preparation, tokenized `.dataset` generation, cell or gene classification with `Classifier`, embedding extraction with `EmbExtractor`, and in silico perturbation analysis with `InSilicoPerturber`.
 metadata:
   tumbleweed:
+    display:
+      en:
+        summary: "Tokenize scRNA-seq data, classify states, and perturb genes via Geneformer."
+        description: "Run Geneformer workflows on a GPU to rank-tokenize raw scRNA-seq counts, fine-tune cell or gene classifiers, extract embeddings, and run in silico gene perturbation screens."
+      zh:
+        summary: "运行 Geneformer 单细胞分词编码、细胞分类与虚拟基因扰动实验"
+        description: "面向 Geneformer 工作流完成单细胞原始计数排序分词、细胞状态微调分类、基因嵌入向量提取以及虚拟基因敲除或过表达扰动模拟。"
     domains:
     - single-cell
     - transcriptomics
