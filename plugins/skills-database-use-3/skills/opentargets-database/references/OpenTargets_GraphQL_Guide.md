@@ -175,11 +175,92 @@ query getAssocDiseases($id: String!) {
 }
 ```
 
-### Search and ID Mapping
+### Search, Batched ID Mapping & Batched Queries (v4)
 
-If you only have a string (like a gene symbol or disease name), use the `search`
-or `mapIds` queries to find the correct canonical IDs.
+Use these verified Open Targets Platform v4 GraphQL patterns directly without `__type` introspection:
 
+1. **Batched ID mapping (`mapIds`)**:
+```graphql
+query MapIds($terms: [String!]!) {
+  mapIds(queryTerms: $terms, entityNames: ["target"]) {
+    mappings {
+      term
+      hits { id name entity }
+    }
+  }
+}
+```
+(Use `entityNames: ["disease"]` to resolve disease names.)
+
+2. **Batched targets + associated diseases (`targets`)**:
+```graphql
+query BatchTargets($ids: [String!]!) {
+  targets(ensemblIds: $ids) {
+    id
+    approvedSymbol
+    approvedName
+    biotype
+    associatedDiseases(page: { index: 0, size: 25 }) {
+      count
+      rows {
+        disease { id name }
+        score
+        datatypeScores { id score }
+      }
+    }
+  }
+}
+```
+
+3. **Disease-prioritized targets (`disease`, optional `Bs` filter for candidate targets)**:
+```graphql
+query DiseaseTargets($efoId: String!, $targetIds: [String!]) {
+  disease(efoId: $efoId) {
+    id
+    name
+    associatedTargets(Bs: $targetIds, page: { index: 0, size: 50 }) {
+      count
+      rows {
+        target { id approvedSymbol }
+        score
+        datatypeScores { id score }
+      }
+    }
+  }
+}
+```
+
+4. **Variant credible sets & L2G predictions (`variant` / `credibleSets`)**:
+```graphql
+query VariantL2G($variantId: String!) {
+  variant(variantId: $variantId) {
+    id
+    rsIds
+    chromosome
+    position
+    referenceAllele
+    alternateAllele
+    mostSevereConsequence { id label }
+    credibleSets(studyTypes: [gwas], page: { index: 0, size: 25 }) {
+      count
+      rows {
+        studyLocusId
+        confidence
+        finemappingMethod
+        pValueMantissa
+        pValueExponent
+        study { id traitFromSource diseases { id name } }
+        l2GPredictions(page: { index: 0, size: 10 }) {
+          rows { score target { id approvedSymbol } }
+        }
+      }
+    }
+  }
+}
+```
+Or batch across multiple variants using root `credibleSets(variantIds: $variantIds, page: { index: 0, size: 50 }) { count rows { studyLocusId studyType confidence pValueMantissa pValueExponent study { id traitFromSource } variant { id rsIds } l2GPredictions(page: { index: 0, size: 10 }) { rows { score target { id approvedSymbol } } } } }`.
+
+5. **Free-text search (`search`)**:
 ```graphql
 query searchEntity($query: String!) {
   search(
@@ -187,6 +268,7 @@ query searchEntity($query: String!) {
     entityNames: ["target", "disease"],
     page: {index: 0, size: 5}
   ) {
+    total
     hits {
       id
       entity
@@ -196,6 +278,7 @@ query searchEntity($query: String!) {
   }
 }
 ```
+(Use `entityNames: ["variant"]` to look up `CHROM_POS_REF_ALT` IDs from an rsID.)
 
 ## Best Practices & Tips for Agents
 

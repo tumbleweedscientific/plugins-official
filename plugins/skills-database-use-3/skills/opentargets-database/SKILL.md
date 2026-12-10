@@ -21,24 +21,15 @@ metadata:
     starterPrompts:
     - 'Use opentargets-database: Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identification.'
     requires:
-      environment: sandbox
+      environment: web
       gpu: false
-      tools:
-      - polite-http
-      - python
-      - requests
-      - star
+      tools: []
       dataSources:
       - open-targets
-      - ensembl
       models: []
       scienceModels: []
       credentials: []
       longRunning: false
-      image: bioinfo
-      resourceClass: standard
-      network:
-      - api.platform.opentargets.org
     inputs:
     - json
     outputs:
@@ -51,29 +42,168 @@ license: Apache-2.0
 
 ## Overview
 
-This skill provides access to the Open Targets Platform GraphQL API. It
-aggregates multi-modal evidence from genetics (GWAS/eQTL), pathways, animal
-models, and clinical trials to rank target-disease associations and identify
-druggable genes.
+This skill provides access to the Open Targets Platform v4 GraphQL API (`https://api.platform.opentargets.org/api/v4/graphql`). It aggregates multi-modal evidence from genetics (GWAS/eQTL credible sets and L2G predictions), pathways, animal models, and clinical trials to rank target-disease associations and identify druggable genes.
 
-## Core Rules
+## Web Mode (Default — `bio-open-targets` MCP Connector)
 
--   **Use the Wrapper**: ALWAYS execute the provided helper scripts to query the
-    database rather than accessing the database directly. The scripts
-    automatically enforce fair use and implement retry logic.
--   **Output Flag**: The `--output` flag is always required as output can be
-    very large. Use `jq` or write your own code to process this JSON file.
--   **Notification**: If this skill is used, ensure this is mentioned in the
-    output.
+In the Web environment (no sandbox needed), use the `bio-open-targets` MCP connector directly (`connector_call`):
 
-## Quick Reference
+- **Prefer high-level tools first**:
+  - `batch_locus_disease_evidence(genes, disease_query)`: Resolves a batch of HGNC gene symbols + a disease name/ID and returns ranked overall, genetic, clinical, and literature evidence scores in **1 round-trip**.
+  - `open_targets_disease_targets(efo_id, size)` / `open_targets_disease_drugs(efo_id, size)` / `open_targets_drug(chembl_id)`: Dedicated wrappers for common queries.
+- **Custom GraphQL via `open_targets_graphql(query, variables)`**: Use the verified v4 recipes below directly—do **not** run `__type` introspection queries first.
 
-Always use the provided Python script `scripts/query_opentargets.py` to quickly
-query the database. It handles API communication, retries, formatting, and
-automatically truncates overly large responses. NEVER write your own curl or
-similar requests.
+### Verified Open Targets Platform v4 GraphQL Recipes
 
-**Usage:**
+#### 1. Batched ID Mapping (Gene Symbols or Disease Names)
+
+```graphql
+query MapTargets($terms: [String!]!) {
+  mapIds(queryTerms: $terms, entityNames: ["target"]) {
+    mappings {
+      term
+      hits { id name entity }
+    }
+  }
+}
+```
+
+Use `entityNames: ["disease"]` to map disease names to EFO/MONDO IDs, or `search(queryString: $q, entityNames: ["disease"], page: { index: 0, size: 5 }) { total hits { id entity name } }` for fuzzy search.
+
+#### 2. Batched Targets + Associated Diseases
+
+```graphql
+query BatchTargets($ids: [String!]!) {
+  targets(ensemblIds: $ids) {
+    id
+    approvedSymbol
+    approvedName
+    biotype
+    associatedDiseases(page: { index: 0, size: 25 }) {
+      count
+      rows {
+        disease { id name }
+        score
+        datatypeScores { id score }
+      }
+    }
+  }
+}
+```
+
+#### 3. Disease-Prioritized Targets (All or Filtered to Candidate Genes via `Bs`)
+
+```graphql
+query DiseaseTargets($efoId: String!) {
+  disease(efoId: $efoId) {
+    id
+    name
+    associatedTargets(page: { index: 0, size: 50 }) {
+      count
+      rows {
+        target { id approvedSymbol }
+        score
+        datatypeScores { id score }
+      }
+    }
+  }
+}
+```
+
+To score only a specific candidate gene list against a disease in 1 query, pass `Bs: $targetIds` (`[String!]` of Ensembl IDs) to `associatedTargets(Bs: $targetIds, page: { index: 0, size: 50 })`.
+
+#### 4. Variant Credible Sets & Locus-to-Gene (L2G) Predictions
+
+Open Targets variant IDs use `CHROM_POS_REF_ALT` without `chr` (e.g., `19_44908822_C_T`). If you only have an rsID (e.g., `rs7412`), resolve it first with `search(queryString: "rs7412", entityNames: ["variant"], page: { index: 0, size: 5 }) { hits { id entity name } }`.
+
+```graphql
+query VariantL2G($variantId: String!) {
+  variant(variantId: $variantId) {
+    id
+    rsIds
+    chromosome
+    position
+    referenceAllele
+    alternateAllele
+    mostSevereConsequence { id label }
+    credibleSets(studyTypes: [gwas], page: { index: 0, size: 25 }) {
+      count
+      rows {
+        studyLocusId
+        confidence
+        finemappingMethod
+        pValueMantissa
+        pValueExponent
+        study {
+          id
+          traitFromSource
+          diseases { id name }
+        }
+        l2GPredictions(page: { index: 0, size: 10 }) {
+          rows {
+            score
+            target { id approvedSymbol }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+To query credible sets and L2G predictions across **multiple variants at once**, use the root `credibleSets` field:
+
+```graphql
+query BatchCredibleSets($variantIds: [String!]!) {
+  credibleSets(variantIds: $variantIds, page: { index: 0, size: 50 }) {
+    count
+    rows {
+      studyLocusId
+      studyType
+      confidence
+      pValueMantissa
+      pValueExponent
+      study { id traitFromSource }
+      variant { id rsIds }
+      l2GPredictions(page: { index: 0, size: 10 }) {
+        rows {
+          score
+          target { id approvedSymbol }
+        }
+      }
+    }
+  }
+}
+```
+
+#### 5. Drugs & Clinical Candidates for a Disease or Target
+
+Note: In Platform v4, `drugAndClinicalCandidates` replaced `knownDrugs` (and is **not** paginated—do not pass a `page` argument to `drugAndClinicalCandidates`):
+
+```graphql
+query DiseaseDrugs($id: String!) {
+  disease(efoId: $id) {
+    id
+    name
+    drugAndClinicalCandidates {
+      count
+      rows {
+        id
+        maxClinicalStage
+        drug { id name drugType }
+      }
+    }
+  }
+}
+```
+
+If a large connector response spills to `/workspace/connectors/bio-open-targets/*.json` in Web mode, screen candidate symbols/IDs in one call with `search_files(path, texts: [...], context_lines: 2)`.
+
+---
+
+## Sandbox Mode (Optional — Python CLI Wrappers)
+
+When the conversation is already running in a **sandbox** environment (with Python & outbound network to `api.platform.opentargets.org`), you may also use the bundled CLI script `scripts/query_opentargets.py`:
 
 ```bash
 python3 scripts/query_opentargets.py --output /tmp/opentargets_results.json [OPTIONS] COMMAND [ARGS]...
@@ -81,159 +211,39 @@ python3 scripts/query_opentargets.py --output /tmp/opentargets_results.json [OPT
 
 **Common Options:**
 
--   `--output PATH`: **Required**. Path to write the JSON output file.
--   `--limit N`: Limit the number of items returned in arrays (default is 50).
-    Use a smaller number like 10 when doing preliminary exploration.
--   `--page-size N`: Set the API pagination size (default is 200). Increase if
-    you need more results (e.g., a study with many credible sets).
+- `--output PATH`: **Required**. Path to write the JSON output file.
+- `--limit N`: Limit the number of items returned in arrays (default is 50).
+- `--page-size N`: Set the API pagination size (default is 200).
 
 **Available Commands:**
 
--   **`get-gwas-studies`** *`disease_id`*: Fetches all GWAS studies associated
-    with a specific disease ID (e.g. `MONDO_0008383` for Rheumatoid Arthritis).
--   **`get-study-credible-sets`** *`study_id`*: Fetches all credible sets for a
-    given study ID (e.g. `FINNGEN_R12_RX_CROHN_2NDLINE`). Returns confidence,
-    finemapping method, variant, and p-value info.
--   **`get-qtl-credible-sets`** *`variant_id`*: Retrieves QTL credible sets for
-    a specific variant ID (e.g. `19_44908822_C_T`).
--   **`get-l2g`** *`variant_id [--study-id ID]`*: Returns Locus-to-Gene (L2G)
-    predictions/scores for a locus to identify the most likely causal gene. Only
-    `variant_id` is required; use `--study-id` to filter to a specific study.
-    Accepts `chr` prefix (e.g. `chr1_113834946_A_G`).
--   **`get-target-druggability`** *`ensembl_id`*: Provides tractability data
-    (small molecule, antibody, etc.) and clinical trial safety info for a
-    gene/target.
--   **`get-associated-targets`** *`disease_id`*: Find all target genes
-    associated with a specific disease ID (EFO or MONDO).
--   **`get-disease-drugs`** *`disease_id [--min-stage STAGE]`*: Find all drugs
-    and clinical candidates associated with a disease. Use `--min-stage` to
-    filter (e.g., `PHASE_3` for Phase III or Approved).
--   **`get-associated-diseases`** *`ensembl_id`*: Find all diseases associated
-    with a specific target Ensembl ID.
--   **`search-disease`** *`query_string`*: Search for a disease by name to find
-    its ID and other metadata.
--   **`get-credible-sets-near-target`** *`ensembl_id [--window N]`*: Fetches
-    credible sets for a target and filters them to those within a genomic window
-    around the target. Useful for finding variants "nearby" a gene.
--   **`custom-query`** *`query [--variables '{}']`*: Run a raw GraphQL query for
-    any other Open Targets data.
-
-## L2G Query Usage
-
-The `get-l2g` command has two modes:
-
-*   **Variant only** (`get-l2g <variant_id>`): Returns L2G predictions from
-    **all credible sets across all studies** where that variant is the lead
-    variant. This can return a large number of results (e.g., hundreds). Use
-    this when the user wants a broad view of which gene is most likely causal at
-    a locus, or when no specific study is mentioned.
-*   **Variant + study** (`get-l2g <variant_id> --study-id <study_id>`): Returns
-    L2G predictions only for credible sets from that specific study. Use this
-    when the user asks about a specific GWAS study or when you need to narrow
-    down the results.
-
-> **Incomplete results warning:** The variant-only mode can return hundreds of
-> credible sets. The default `--page-size` is 200, so if the API reports a
-> `count` higher than the number of `rows` returned, **you are seeing incomplete
-> results**. Always compare `count` to the actual number of rows. If they
-> differ, either increase `--page-size` or inform the user that only a subset
-> was retrieved.
-
-## Querying by Region
-
-To find studies with variants "nearby" a gene, use
-`get-credible-sets-near-target`, which improves upon the base API by performing
-a flexible search based on genomic position: `python3 scripts/query_opentargets.py --output /tmp/results.json
-get-credible-sets-near-target ENSG00000156515 --window 500000`
-
-Note that the Open Targets GraphQL schema includes a `regions` parameter for
-`credibleSets`, however it performs an exact match against pre-computed region
-strings (e.g., `chr10:68769984-69903496`) and there is some missing data. Use
-get-credible-sets-near-target as it allows a genomic range overlap search.
-
-This fetches credible sets associated with the target and filters them in Python
-based on the variant's genomic position.
-
-## Advanced GraphQL Queries
-
-If you need to query endpoints or fields not exposed by the built-in
-subcommands, use the `custom-query` subcommand.
-
-**Before writing a custom query:** Read the reference documentation to
-understand the API schema, types, and see example queries. See
-[references/OpenTargets_GraphQL_Guide.md](references/OpenTargets_GraphQL_Guide)
-for full schema details, endpoints, and examples.
-
-**Example: Finding drugs for a disease**
-
-```bash
-python3 scripts/query_opentargets.py custom-query \
-  query drugsForDisease($id: String!) {
-    disease(efoId: $id) {
-      name
-      drugAndClinicalCandidates {
-        count
-        rows {
-          maxClinicalStage
-          drug {
-            id
-            name
-          }
-        }
-      }
-    }
-  }' \
---variables '{"id": "EFO_1001006"}'
---output '/tmp/opentargets_result.json'
-```
+- **`get-gwas-studies`** *`disease_id`*: GWAS studies associated with a disease ID (e.g. `MONDO_0008383`).
+- **`get-study-credible-sets`** *`study_id`*: All credible sets for a study ID (e.g. `FINNGEN_R12_RX_CROHN_2NDLINE`).
+- **`get-qtl-credible-sets`** *`variant_id`*: QTL credible sets for a variant ID (e.g. `19_44908822_C_T`).
+- **`get-l2g`** *`variant_id [--study-id ID]`*: Locus-to-Gene (L2G) predictions/scores for a variant.
+- **`get-target-druggability`** *`ensembl_id`*: Tractability and clinical trial safety info for a target.
+- **`get-associated-targets`** *`disease_id`*: Target genes associated with a disease ID (EFO or MONDO).
+- **`get-disease-drugs`** *`disease_id [--min-stage STAGE]`*: Drugs and clinical candidates for a disease.
+- **`get-associated-diseases`** *`ensembl_id`*: Diseases associated with an Ensembl ID.
+- **`search-disease`** *`query_string`*: Search for a disease by name to find its ID.
+- **`get-credible-sets-near-target`** *`ensembl_id [--window N]`*: Credible sets within a genomic window around a target.
+- **`custom-query`** *`query [--variables '{}']`*: Run a custom GraphQL query.
 
 ## Confidence Star Ratings
-
-The Open Targets Platform assigns a **confidence level** to each credible set
-based on the fine-mapping method and quality checks. These correspond to star
-ratings displayed in the platform UI:
 
 | Stars          | Confidence String (API value)                             |
 | -------------- | --------------------------------------------------------- |
 | ★★★★ (4 stars) | `SuSiE fine-mapped credible set with in-sample LD`        |
 | ★★★ (3 stars)  | `SuSiE fine-mapped credible set with out-of-sample LD`    |
-| ★★ (2 stars)   | `PICS fine-mapped credible set extracted from summary     |
-:                : statistics`                                               :
+| ★★ (2 stars)   | `PICS fine-mapped credible set extracted from summary statistics` |
 | ★ (1 star)     | `PICS fine-mapped credible set based on reported top hit` |
 | None           | `Unknown confidence`                                      |
 
-When users ask about "N-star confidence", match their request to the
-corresponding string in the `confidence` field of the API response.
+## Common Pitfalls & Context Hygiene
 
-## Tips and Common Mistakes
-
--   **ID Formats**:
-    -   Disease IDs are typically MONDO IDs (e.g. `MONDO_0008383` for Rheumatoid
-        Arthritis) or EFO IDs (e.g. `EFO_0009460`). Use the `search-disease`
-        command to find the correct ID.
-    -   Target IDs must be Ensembl IDs (e.g. `ENSG00000169083`), not HGNC
-        symbols. If you only have a gene symbol, you may need to map it first
-        using a custom GraphQL `search` query.
-    -   Variant IDs are formatted as `chromosome_position_ref_alt` (e.g.,
-        `1_154426264_C_T`). A `chr` prefix (e.g. `chr1_154426264_C_T`) is
-        automatically stripped by the tool.
-    -   Study IDs can be GWAS Catalog IDs (e.g. `GCST90204201`) or
-        project-specific IDs (e.g. `FINNGEN_R12_RX_CROHN_2NDLINE`).
--   **Truncation**: The tool truncates arrays longer than `--limit` to protect
-    the context window. If you see `"_truncated"`, you can run the query again
-    with a higher limit if you specifically need more data, but be cautious with
-    large limit values. Always use the `--output` flag to save the result to a
-    file and avoid terminal output truncation.
--   **Pagination and incomplete results**: The `--page-size` option
-    (default: 200) controls how many items are fetched from the API. **Always
-    check the `count` field in the response and compare it to the number of
-    `rows` actually returned.** If `count` > number of rows, you have incomplete
-    data — either increase `--page-size` to fetch more, or inform the user that
-    only a partial result set was returned. This is especially important for
-    `get-l2g` without `--study-id`, which can return hundreds of credible sets.
-
-## Compact Query Mode & Context Hygiene
-
-In addition to the primary CLI utilities above, compact stdin-JSON client script(s) (`scripts/opentargets_disease_heatmap.py`, `scripts/opentargets_graphql.py`, base `https://api.platform.opentargets.org/api/v4/graphql`) are bundled for concise, context-safe summaries:
-- Keep collection queries bounded (`max_items=3`–`10`) and GraphQL selection sets narrow.
-- Write large payloads to disk with `save_raw: true` / `--output` rather than printing full JSON into context, and re-run queries in long sessions rather than relying on truncated previews.
+- **ID Formats**:
+  - Disease IDs: MONDO or EFO IDs (e.g. `MONDO_0004975`, `EFO_0009460`).
+  - Target IDs: Ensembl IDs (e.g. `ENSG00000130203`), not HGNC symbols — batch-map symbols first via `mapIds`.
+  - Variant IDs: `CHROM_POS_REF_ALT` without `chr` (e.g. `19_44908822_C_T`).
+- **Pagination**: Always compare `count` to `len(rows)` on paginated fields (`associatedDiseases`, `associatedTargets`, `credibleSets`).
+- **Context hygiene**: Keep GraphQL selection sets narrow (`page: { index: 0, size: 25 }`–`50`) and write large sandbox CLI outputs to `/tmp` via `--output`.
