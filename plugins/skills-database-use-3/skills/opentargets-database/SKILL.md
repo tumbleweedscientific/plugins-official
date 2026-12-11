@@ -46,12 +46,12 @@ This skill provides access to the Open Targets Platform v4 GraphQL API (`https:/
 
 ## Web Mode (Default — `bio-open-targets` MCP Connector)
 
-In the Web environment (no sandbox needed), use the `bio-open-targets` MCP connector directly (`connector_call`):
+In the Web environment (no sandbox needed), use the `bio-open-targets` MCP connector directly via `connector_call` (pass `connector: "bio-open-targets"` and the **exact** unprefixed `tool` name below—do **not** prepend `bio_open_targets_` with underscores, e.g., never pass `bio_open_targets_batch_locus_disease_evidence`):
 
 - **Prefer high-level tools first**:
-  - `batch_locus_disease_evidence(genes, disease_query)`: Resolves a batch of HGNC gene symbols + a disease name/ID and returns ranked overall, genetic, clinical, and literature evidence scores in **1 round-trip**.
-  - `open_targets_disease_targets(efo_id, size)` / `open_targets_disease_drugs(efo_id, size)` / `open_targets_drug(chembl_id)`: Dedicated wrappers for common queries.
-- **Custom GraphQL via `open_targets_graphql(query, variables)`**: Use the verified v4 recipes below directly—do **not** run `__type` introspection queries first.
+  - `tool: "batch_locus_disease_evidence"` with `arguments: { genes: [...], disease_query: "..." }`: Resolves a batch of HGNC gene symbols or Ensembl IDs + a disease name/ID and returns ranked overall, genetic, clinical, and literature evidence scores in **1 round-trip**.
+  - `tool: "open_targets_disease_targets"` (`{ efo_id, size }`) / `tool: "open_targets_disease_drugs"` (`{ efo_id, size }`) / `tool: "open_targets_drug"` (`{ chembl_id }`): Dedicated wrappers for common queries.
+- **Custom GraphQL via `tool: "open_targets_graphql"`** (`{ query, variables }`): Use the verified v4 recipes below directly—do **not** run `__type` introspection queries first.
 
 ### Verified Open Targets Platform v4 GraphQL Recipes
 
