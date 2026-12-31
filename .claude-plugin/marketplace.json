@@ -2020,6 +2020,57 @@
           }
         }
       }
+    },
+    {
+      "name": "bifrost-local-chem-mcp",
+      "source": "./plugins/bifrost-local-chem-mcp",
+      "description": "Offline ChemDiv&Specs (+ ZINC FDA 3D) screening compound library and DrugBank 5.1.19 drug knowledgebase MCP servers unified via Tumbleweed Bifrost AI Gateway.",
+      "category": "Data",
+      "metadata": {
+        "tumbleweed": {
+          "origin": "official",
+          "status": "listed",
+          "featured": true,
+          "review": {
+            "network": [],
+            "credentials": [],
+            "connectors": {
+              "chemdiv-specs": {
+                "title": "ChemDiv&Specs",
+                "description": "Offline ChemDiv, ChemDiv Natural Products, Specs, and ZINC FDA screening library (578k compounds, 1.24M 3D conformers) with exact 2048-bit Morgan Tanimoto similarity, SMARTS substructure search, physicochemical filtering, and 3D SDF/PDBQT retrieval.",
+                "logo": "logos/chemdiv-specs.png",
+                "display": {
+                  "en": {
+                    "summary": "Screen 578k ChemDiv/Specs compounds by Tanimoto, SMARTS, properties, and 3D conformers.",
+                    "description": "Search the local offline ChemDiv, ChemDiv Natural Products, Specs, and ZINC FDA 3D screening library (578k unique compounds, 1.24M conformers) by physicochemical filters, exact 2048-bit Morgan Tanimoto similarity, SMARTS substructure, and 3D SDF/PDBQT conformer retrieval."
+                  },
+                  "zh": {
+                    "summary": "检索 57 万现货化合物与 124 万 3D 构象（相似度/子结构/理化）",
+                    "description": "离线检索 ChemDiv 常规库、ChemDiv 天然产物库、Specs 现货库与 ZINC FDA 3D 子集（57.8 万去重化合物、124 万 3D 构象），支持理化性质筛选、2048-bit Morgan 精确 Tanimoto 相似度、SMARTS 子结构检索及 3D SDF/PDBQT 对接构象导出。"
+                  }
+                }
+              },
+              "drugbank": {
+                "title": "DrugBank",
+                "description": "Offline DrugBank 5.1.19 drug knowledgebase (19.8k drugs, 2.91M DDIs, 39k target/enzyme/transporter links) for drug monographs, multi-drug DDI matrices, CYP450 metabolism profiles, and target-to-drug lookup.",
+                "logo": "logos/drugbank.png",
+                "display": {
+                  "en": {
+                    "summary": "Look up DrugBank 5.1.19 drug monographs, DDI matrices, CYP metabolism, and targets.",
+                    "description": "Query the offline DrugBank 5.1.19 knowledgebase (19,857 drugs, 2.91M drug-drug interactions, 39k target/enzyme/transporter links) for indications, mechanisms of action, ADME/toxicity, multi-drug DDI checks, CYP450 profiles, and UniProt/gene reverse drug lookup."
+                  },
+                  "zh": {
+                    "summary": "查 DrugBank 药物专论、291 万条 DDI 相互作用、CYP 代谢与靶点",
+                    "description": "离线检索 DrugBank 5.1.19 权威药物知识库（19,857 种药物、291 万条 DDI、3.9 万条靶点/酶/转运体关联），支持药物专论（适应症/MoA/ADME/毒性）、多药联合 DDI 矩阵核查、CYP450 代谢图谱与按 UniProt/基因名反查药物。"
+                  }
+                }
+              }
+            },
+            "reviewedBy": "guchen",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      }
     }
   ]
 }

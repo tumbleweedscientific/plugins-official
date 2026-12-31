@@ -215,6 +215,13 @@
       "description": "Bioactive molecules, targets and measured activities from the literature."
     },
     {
+      "id": "chemdiv",
+      "title": "ChemDiv",
+      "category": "chemistry",
+      "homepage": "https://www.chemdiv.com",
+      "description": "Purchasable screening compound libraries and natural-product building blocks with 3D conformers."
+    },
+    {
       "id": "civic",
       "title": "CIViC",
       "category": "clinical",
@@ -642,6 +649,13 @@
       "category": "expression",
       "homepage": "https://www.ebi.ac.uk/gxa/sc/home",
       "description": "Curated single-cell RNA-seq expression studies and marker genes at EMBL-EBI."
+    },
+    {
+      "id": "specs",
+      "title": "Specs",
+      "category": "chemistry",
+      "homepage": "https://www.specs.net",
+      "description": "Purchasable screening compounds and diversity libraries with 3D conformers."
     },
     {
       "id": "sra",

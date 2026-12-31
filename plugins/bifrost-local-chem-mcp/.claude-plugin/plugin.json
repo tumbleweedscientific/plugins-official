@@ -1,0 +1,51 @@
+{
+  "name": "bifrost-local-chem-mcp",
+  "version": "1.0.0",
+  "description": "Offline ChemDiv&Specs (+ ZINC FDA 3D) screening compound library and DrugBank 5.1.19 drug knowledgebase MCP servers unified via Tumbleweed Bifrost AI Gateway.",
+  "author": {
+    "name": "Tumbleweed Scientific"
+  },
+  "homepage": "https://ai-gateway.tumbleweedscientific.com",
+  "license": "Apache-2.0",
+  "metadata": {
+    "tumbleweed": {
+      "domains": [
+        "admet",
+        "cheminformatics",
+        "clinical",
+        "docking",
+        "medicinal-chemistry",
+        "pharmacology"
+      ],
+      "connectors": {
+        "chemdiv-specs": {
+          "dataSources": [
+            "chemdiv",
+            "specs",
+            "zinc"
+          ],
+          "domains": [
+            "cheminformatics",
+            "medicinal-chemistry",
+            "docking"
+          ],
+          "homepage": "https://www.chemdiv.com",
+          "toolLoading": "lazy"
+        },
+        "drugbank": {
+          "dataSources": [
+            "drugbank"
+          ],
+          "domains": [
+            "pharmacology",
+            "cheminformatics",
+            "admet",
+            "clinical"
+          ],
+          "homepage": "https://go.drugbank.com",
+          "toolLoading": "lazy"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chemdiv-specs": {
+      "type": "http",
+      "url": "https://ai-gateway.tumbleweedscientific.com/mcp/chemdiv-specs"
+    },
+    "drugbank": {
+      "type": "http",
+      "url": "https://ai-gateway.tumbleweedscientific.com/mcp/drugbank"
+    }
+  }
+}
