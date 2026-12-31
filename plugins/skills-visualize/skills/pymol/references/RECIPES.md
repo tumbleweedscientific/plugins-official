@@ -1,366 +1,165 @@
-# Common Recipes
+# PyMOL Publication Recipes (Tumbleweed Sandbox)
 
-Copy-paste ready recipes for common PyMOL visualization tasks. Each recipe
-assumes the init boilerplate has already been set up (see
-[PYMOL_REFERENCE.md](PYMOL_REFERENCE.md)).
+All recipes run directly with sandbox `python` (`/opt/conda/bin/python`) using `scripts/pymol_pub_kit.py`. Always verify `cmd.count_atoms(...) > 0` after loading and wrap in `try ... finally: cmd.quit()`.
 
-### Cartoon with secondary structure coloring
+## 1. Publication Binding Pocket + PLIP Sync + 3D/2D Plate
 
 ```python
-cmd.load("data/structure.cif", "protein")
-cmd.show("cartoon")
-cmd.color("green", "ss h")
-cmd.color("yellow", "ss s")
-cmd.color("gray", "ss l+''")
-cmd.orient()
-cmd.png("output/cartoon.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
+import sys
+from pathlib import Path
 
-### B-factor (pLDDT) coloring
+sys.path.insert(0, "/path/to/pymol/scripts")
+import pymol_pub_kit as ppk
 
-```python
-cmd.load("data/AF-P00520-F1-model_v4.cif", "protein")
-cmd.show("cartoon")
-cmd.spectrum("b", "red_white_blue", "polymer.protein")
-cmd.orient()
-cmd.png("output/bfactor.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### AlphaFold pLDDT coloring (canonical thresholds)
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.show("cartoon")
-# Define AlphaFold's canonical pLDDT colors
-cmd.set_color("af_very_low", [0xFF, 0x7D, 0x45])   # orange, pLDDT < 50
-cmd.set_color("af_low",      [0xFF, 0xDB, 0x13])   # yellow, 50 <= pLDDT < 70
-cmd.set_color("af_confident", [0x65, 0xCB, 0xF3])  # light blue, 70 <= pLDDT < 90
-cmd.set_color("af_very_high", [0x00, 0x53, 0xD6])  # dark blue, pLDDT >= 90
-# Apply from lowest to highest threshold
-cmd.color("af_very_low", "polymer.protein")
-cmd.color("af_low", "polymer.protein and b > 50")
-cmd.color("af_confident", "polymer.protein and b > 70")
-cmd.color("af_very_high", "polymer.protein and b > 90")
-cmd.orient()
-cmd.png("output/plddt.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Highlight specific residues
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.show("cartoon")
-cmd.color("gray", "all")
-cmd.select("active_site", "chain A and resi 100+102+150")
-cmd.show("sticks", "active_site")
-cmd.color("red", "active_site")
-cmd.orient()
-cmd.png("output/highlight.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Surface rendering
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.show("cartoon", "polymer.protein")
-cmd.color("green", "polymer.protein and ss h")
-cmd.color("yellow", "polymer.protein and ss s")
-cmd.color("gray", "polymer.protein and (ss l+'')")
-cmd.show("surface", "polymer.protein")
-cmd.set("surface_color", "white", "polymer.protein")
-cmd.set("transparency", 0.3, "polymer.protein")
-cmd.orient()
-cmd.png("output/surface.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Electrostatic surface rendering
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.remove("solvent")
-cmd.show("cartoon", "polymer.protein")
-cmd.color("gray80", "polymer.protein")
-util.protein_vacuum_esp("polymer.protein", quiet=0)
-cmd.show("surface", "polymer.protein")
-cmd.set("transparency", 0.0, "polymer.protein")
-cmd.set("two_sided_lighting", 1)
-cmd.orient()
-cmd.png("output/electrostatic.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Multi-chain complex colors
-
-```python
-cmd.load("data/complex.cif", "complex")
-cmd.remove("solvent")
-cmd.show("cartoon", "polymer.protein")
-
-chain_colors = ["cyan", "salmon", "green", "yellow", "magenta",
-                "orange", "slate", "limon", "deeppurple", "wheat"]
-chains = cmd.get_chains("complex")
-print(f"Chains found: {', '.join(chains)}")
-for i, chain in enumerate(chains):
-    color = chain_colors[i % len(chain_colors)]
-    cmd.color(color, f"chain {chain}")
-    print(f"  Chain {chain}: {color} ({cmd.count_atoms(f'chain {chain} and name CA')} residues)")
-
-cmd.orient()
-cmd.png("output/chains.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### B-factor putty analysis
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.remove("solvent")
-
-cmd.show("cartoon", "polymer.protein")
-cmd.cartoon("putty", "polymer.protein")
-cmd.set("cartoon_putty_scale_min", 0.3)
-cmd.set("cartoon_putty_scale_max", 3.0)
-cmd.set("cartoon_putty_transform", 0)
-cmd.spectrum("b", "blue_white_red", "polymer.protein")
-cmd.orient()
-cmd.png("output/putty.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Cavity and pocket visualization (including ligand focus)
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.remove("solvent")
-
-cmd.show("cartoon", "polymer.protein")
-cmd.color("gray80", "polymer.protein")
-
-# If a ligand is present, isolate one to focus the cavity view
-if cmd.count_atoms("organic") > 0:
-    # Isolate a single ligand to prevent zoomed-out views on symmetrical complexes
-    first_atom = cmd.get_model("organic").atom[0]
-    cmd.select("target_ligand", f"organic and chain '{first_atom.chain}' and resi '{first_atom.resi}'")
-
-    cmd.show("sticks", "target_ligand")
-    util.cnc("target_ligand")
-
-    # Orient on the single ligand and zoom with enough buffer to see the pocket context
-    cmd.orient("target_ligand")
-    cmd.zoom("target_ligand", buffer=10.0)
-else:
-    cmd.orient()
-
-cmd.show("surface", "polymer.protein")
-cmd.set("surface_color", "white", "polymer.protein")
-cmd.set("transparency", 0.6, "polymer.protein")
-
-cmd.set("surface_cavity_mode", 1)
-cmd.set("surface_cavity_radius", 5.0)
-cmd.set("surface_cavity_cutoff", -1.0)
-cmd.set("cavity_cull", 50)
-
-cmd.set("two_sided_lighting", 1)
-cmd.png("output/cavities.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-**`surface_cavity_mode` values:** `0` = no cavity (default), `1` = show cavities
-only, `2` = show outer surface trimmed around cavities.
-
-### Multi-structure batch rendering
-
-For comparing multiple structures side-by-side or generating consistent renders
-across a set of PDB files. This is common in design campaigns.
-
-```python
-import os
-import glob
-
-structures = glob.glob("data/*.pdb") + glob.glob("data/*.cif")
-print(f"Found {len(structures)} structures to render")
-
-for struct_path in sorted(structures):
-    name = os.path.splitext(os.path.basename(struct_path))[0]
-    cmd.load(struct_path, name)
-
-    n_atoms = cmd.count_atoms(name)
-    if n_atoms == 0:
-        print(f"  SKIP {name}: 0 atoms loaded")
-        cmd.delete(name)
-        continue
-
-    cmd.show("cartoon", name)
-    cmd.color("green", f"{name} and ss h")
-    cmd.color("yellow", f"{name} and ss s")
-    cmd.color("gray", f"{name} and (ss l+'')")
-    cmd.orient(name)
-    cmd.png(f"output/{name}.png", width=1200, height=900, dpi=150)
-    print(f"  Rendered {name} ({n_atoms} atoms)")
-    cmd.delete(name)
-```
-
-### Measure distance between residues
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.show("cartoon")
-cmd.distance("d1", "chain A and resi 10 and name CA", "chain A and resi 50 and name CA")
-print(f"Distance: {cmd.get_distance('chain A and resi 10 and name CA', 'chain A and resi 50 and name CA'):.2f} A")
-cmd.orient()
-cmd.png("output/distance.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Zoom into binding pocket
-
-```python
-cmd.load("data/complex.pdb", "complex")
-cmd.show("cartoon", "polymer.protein")
-cmd.color("gray", "polymer.protein")
-cmd.select("pocket", "byres (polymer.protein within 5.0 of organic)")
-cmd.show("sticks", "pocket")
-cmd.color("cyan", "pocket")
-cmd.zoom("pocket", buffer=3.0)
-cmd.png("output/pocket_zoom.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Protein-ligand interaction
-
-```python
-cmd.load("data/complex.pdb", "complex")
-
-# Isolate a single ligand to prevent zoomed-out views on symmetrical complexes
-if cmd.count_atoms("organic") > 0:
-    first_atom = cmd.get_model("organic").atom[0]
-    cmd.select("target_ligand", f"organic and chain '{first_atom.chain}'")
-else:
-    raise RuntimeError("No ligand found.")
-
-cmd.select("binding_site", "byres (polymer.protein within 4.0 of target_ligand)")
-
-# Styled rendering with heteroatom coloring
-cmd.show("cartoon", "polymer.protein")
-cmd.set("cartoon_transparency", 0.4, "polymer.protein")
-cmd.color("gray80", "polymer.protein")
-
-cmd.show("sticks", "binding_site")
-util.cbac("binding_site")
-util.cnc("binding_site")
-cmd.show("sticks", "target_ligand")
-util.cbag("target_ligand")
-util.cnc("target_ligand")
-cmd.hide("sticks", "hydro")
-
-# Show pocket waters
-cmd.select("pocket_waters", "solvent within 4.0 of target_ligand")
-cmd.show("spheres", "pocket_waters")
-cmd.color("red", "pocket_waters")
-cmd.set("sphere_scale", 0.15, "pocket_waters")
-
-# Polar contacts (hydrogen bonds)
-cmd.distance("polar_contacts", "target_ligand", "binding_site", cutoff=3.5, mode=2)
-cmd.set("dash_color", "yellow")
-cmd.set("dash_gap", 0.4)
-cmd.set("dash_radius", 0.08)
-cmd.hide("labels", "polar_contacts")
-
-cmd.orient("target_ligand | binding_site")
-cmd.zoom("target_ligand | binding_site", buffer=3.0)
-cmd.png("output/ligand.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### In silico mutagenesis
-
-```python
-cmd.load("data/structure.cif", "protein")
-cmd.show("cartoon")
-cmd.wizard("mutagenesis")
-cmd.get_wizard().set_mode("ALA")
-cmd.get_wizard().do_select("chain A and resi 100")
-cmd.get_wizard().apply()
-cmd.set_wizard()
-cmd.orient()
-cmd.png("output/mutant.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Two-structure superposition with RMSD
-
-PyMOL provides three structural alignment methods:
-
--   `align` — sequence-dependent; best when structures share >40% sequence
-    identity
--   `super` — sequence-independent superposition; use when structures are
-    structurally similar but have poor sequence identity
--   `cealign` — combinatorial extension; use when there is neither sequence nor
-    strong structural similarity
-
-The recipe below attempts `align` first and falls back to `cealign`
-automatically.
-
-```python
-cmd.load("data/structure1.cif", "model1")
-cmd.load("data/structure2.cif", "model2")
-
+cmd = ppk.init_headless()
 try:
-    result = cmd.align("model2", "model1")
-    if result[1] < 20:
-        raise ValueError("Poor sequence alignment")
-    print(f"Method: align (>40% sequence identity)")
-    print(f"RMSD: {result[0]:.3f} A over {result[1]} atoms")
-except Exception:
-    result = cmd.cealign("model1", "model2")
-    print(f"Method: cealign (low sequence identity fallback)")
-    print(f"RMSD: {result['RMSD']:.3f} A over {result['alignment_length']} atoms")
+    cmd.load("/workspace/1M17.pdb", "complex")
+    assert cmd.count_atoms("complex") > 0
 
+    ppk.apply_preset("matte_nature")
+    lig = ppk.isolate_single_ligand("complex", resname="AQ4", chain="A", resi="999")
+    info = ppk.style_binding_pocket(
+        "complex",
+        lig,
+        contacts_json="/workspace/figures/1M17_contacts.json",  # from ligplot_render.py
+        ligand_color="tw_ligand_plum",
+        show_surface=True,
+    )
+    print("Pocket stats:", info)
+
+    # Step 1: Scout angles and inspect visually
+    ppk.render_draft_angles("/workspace/figures/_1M17_angles.png", focus_sel=lig)
+
+    # Optional: pick best angle from draft (e.g. turn y 45)
+    # cmd.turn("y", 45)
+
+    # Step 2: 300 DPI publication render + editable .pse
+    ppk.render_publication(
+        "/workspace/figures/1M17_3d.png",
+        pse_path="/workspace/figures/1M17_3d.pse",
+        transparent=False,
+    )
+finally:
+    cmd.quit()
+
+# Step 3: Compose Nature double-column 3D + 2D plate
+ppk.compose_3d_2d_plate(
+    "/workspace/figures/1M17_3d.png",
+    "/workspace/figures/1M17_ligplot.png",
+    "/workspace/figures/1M17_figure1_plate.png",
+)
+```
+
+## 2. Two-Structure Superposition with Auto-RMSD
+
+```python
+import pymol_pub_kit as ppk
+
+cmd = ppk.init_headless()
+try:
+    cmd.load("/workspace/apo.pdb", "apo")
+    cmd.load("/workspace/holo.pdb", "holo")
+    ppk.apply_preset("superposition")
+
+    metrics = ppk.superpose_auto("holo", "apo")
+    print("Superposition:", metrics)
+
+    cmd.hide("everything", "all")
+    cmd.show("cartoon", "polymer.protein")
+    cmd.color("tw_ref_slate", "apo and polymer.protein")
+    cmd.set("cartoon_transparency", 0.45, "apo and polymer.protein")
+    cmd.color("tw_coral", "holo and polymer.protein")
+
+    if cmd.count_atoms("holo and organic") > 0:
+        lig = ppk.isolate_single_ligand("holo")
+        cmd.show("sticks", lig)
+        cmd.color("tw_ligand_teal", f"{lig} and elem C")
+        from pymol import util
+        util.cnc(lig)
+
+    cmd.orient("all")
+    ppk.render_publication("/workspace/figures/superposition.png", "/workspace/figures/superposition.pse")
+finally:
+    cmd.quit()
+```
+
+## 3. AlphaFold / OpenFold3 pLDDT Confidence Figure
+
+```python
+import pymol_pub_kit as ppk
+
+cmd = ppk.init_headless()
+try:
+    cmd.load("/workspace/predicted.cif", "model")
+    ppk.apply_preset("alphafold_plddt")
+    cmd.hide("everything", "all")
+    cmd.show("cartoon", "polymer.protein")
+    ppk.color_alphafold_plddt("polymer.protein")
+    cmd.orient("model")
+    ppk.render_publication("/workspace/figures/plddt.png", "/workspace/figures/plddt.pse")
+finally:
+    cmd.quit()
+```
+
+## 4. Multi-Chain Complex (Goodsell Illustrative Style)
+
+```python
+import pymol_pub_kit as ppk
+
+cmd = ppk.init_headless()
+try:
+    cmd.load("/workspace/complex.cif", "assembly")
+    cmd.remove("solvent")
+    ppk.apply_preset("illustrative_goodsell")
+    cmd.hide("everything", "all")
+    cmd.show("surface", "polymer.protein")
+    assigned = ppk.color_chains_publication("assembly")
+    print("Chain colors:", assigned)
+    cmd.orient("assembly")
+    ppk.render_publication("/workspace/figures/assembly_goodsell.png", "/workspace/figures/assembly.pse")
+finally:
+    cmd.quit()
+```
+
+## 5. Vacuum Electrostatic Potential Surface
+
+```python
+import pymol_pub_kit as ppk
+
+cmd = ppk.init_headless()
+try:
+    cmd.load("/workspace/protein.pdb", "prot")
+    cmd.remove("solvent")
+    ppk.apply_preset("matte_nature")
+    from pymol import util
+    util.protein_vacuum_esp("prot and polymer.protein", quiet=1)
+    cmd.show("surface", "prot and polymer.protein")
+    cmd.set("two_sided_lighting", 1)
+    cmd.orient("prot")
+    ppk.render_publication("/workspace/figures/esp.png", "/workspace/figures/esp.pse")
+finally:
+    cmd.quit()
+```
+
+## 6. Alpha-Carbon (Cα-Only) Trace Structures
+
+```python
+if cmd.count_atoms("name CA") == cmd.count_atoms("all"):
+    cmd.set("cartoon_trace", 1)
 cmd.show("cartoon", "all")
-cmd.color("cyan", "model1")
-cmd.color("salmon", "model2")
-cmd.orient()
-cmd.png("output/superposition.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
 ```
 
-### Alpha carbon trace cartoon
-
-If you have a structure with just an alpha carbon (CA) trace, PyMOL's default
-cartoon representation will look incorrect. You can force a cartoon trace. Note
-that this should only be used for CA-only structures.
+## 7. Reload and Refine an Existing `.pse` Session
 
 ```python
-cmd.load("data/ca_trace.pdb", "protein")
+import pymol_pub_kit as ppk
 
-# Force cartoon trace for CA-only structures
-cmd.set("cartoon_trace", 1)
-
-cmd.show("cartoon", "protein")
-cmd.orient()
-cmd.png("output/ca_trace.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-### Load and modify an existing session
-
-```python
-cmd.load("data/previous_session.pse")
-cmd.color("marine", "chain A")
-cmd.show("surface", "chain B")
-cmd.orient()
-cmd.png("output/modified.png", width=1200, height=900, dpi=150)
-cmd.save("output/session.pse")
-```
-
-To run any of these recipes, place the code in a Python script with the required
-header and boilerplate (see [SKILL.md](../SKILL.md)) and run it with:
-
-```bash
-python3 your_script.py
+cmd = ppk.init_headless()
+try:
+    cmd.load("/workspace/figures/1M17_3d.pse")
+    cmd.turn("y", 30)
+    cmd.clip("slab", 18)
+    ppk.render_publication("/workspace/figures/1M17_3d_v2.png", "/workspace/figures/1M17_3d_v2.pse")
+finally:
+    cmd.quit()
 ```
