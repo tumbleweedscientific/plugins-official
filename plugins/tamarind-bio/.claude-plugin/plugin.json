@@ -1,0 +1,37 @@
+{
+  "name": "tamarind-bio",
+  "displayName": "Tamarind Bio",
+  "version": "1.0.0",
+  "description": "Connect your Tamarind Bio account via OAuth 2.0 to run 250+ cloud computational biology and molecular design tools including AlphaFold, Boltz, Chai-1, RFdiffusion, and GROMACS.",
+  "author": {
+    "name": "Tumbleweed Scientific"
+  },
+  "homepage": "https://www.tamarind.bio",
+  "license": "Apache-2.0",
+  "metadata": {
+    "tumbleweed": {
+      "domains": [
+        "third-party-platforms",
+        "structural-biology",
+        "protein-design",
+        "docking",
+        "molecular-dynamics"
+      ],
+      "maturity": "beta",
+      "connectors": {
+        "tamarind-bio": {
+          "dataSources": [
+            "tamarind-bio"
+          ],
+          "domains": [
+            "third-party-platforms"
+          ],
+          "homepage": "https://www.tamarind.bio",
+          "toolLoading": "lazy",
+          "terms": "https://app.tamarind.bio/terms-of-service",
+          "cost": "Runs against your personal Tamarind Bio account plan and compute credits."
+        }
+      }
+    }
+  }
+}

@@ -1967,9 +1967,9 @@
       }
     },
     {
-      "name": "everrouter",
-      "source": "./plugins/everrouter",
-      "description": "Connect your EverRouter API key to run 37 curated molecular design endpoints (protein folding & ensembles, binder design, GPU GNINA docking, OpenMM/orb-mol MD, retrosynthesis, OpenADMET, CSP, OCR, and free read-only wet-lab sourcing) via Tumbleweed Bifrost Gateway.",
+      "name": "biohub",
+      "source": "./plugins/biohub",
+      "description": "Connect your Biohub account via OAuth 2.0 to search the ESM Atlas (structures, clusters, and SAE features), fold complexes with ESMFold2, and score mutations with ESMC.",
       "category": "AI4Science models",
       "metadata": {
         "tumbleweed": {
@@ -1980,43 +1980,86 @@
             "network": [],
             "credentials": [
               {
-                "id": "everrouter",
-                "kind": "api_key",
-                "type": "everrouter",
-                "label": "EverRouter API key",
-                "help": "Create a prepaid API key (hub_...) at everrouter.quantabricks.xyz/api; requests run on QuantaBricks EverRouter under your account.",
-                "envVar": "EVERROUTER_API_KEY",
-                "variable": "EVERROUTER_API_KEY",
-                "required": true,
+                "id": "biohub",
+                "kind": "oauth2",
+                "label": "Biohub account",
                 "inject": {
                   "kind": "mcp",
-                  "server": "everrouter"
+                  "server": "biohub"
                 }
               }
             ],
+            "oauth": {
+              "biohub": "biohub"
+            },
             "connectors": {
-              "everrouter": {
-                "title": "EverRouter",
-                "description": "Curated 37-endpoint molecular design gateway: BioEmu2/Chai-1/ESMFold2/Boltz-2/OpenFold3, RFdiffusion3/LigandMPNN/BoltzGen, GPU GNINA, OpenMM/orb-mol MD, retrosynthesis, OpenADMET, CSP, OCR, and read-only Onepot/supplier sourcing (BYOK + per-task approval).",
+              "biohub": {
+                "title": "Biohub",
+                "description": "Official Biohub MCP server for ESM Atlas protein/SAE lookups, ESMFold2 complex folding, and ESMC mutation scoring via your Biohub account.",
+                "logo": "logos/biohub.svg",
                 "display": {
                   "en": {
-                    "summary": "Access 37 cloud folding, docking, MD, and med-chem models via your key.",
-                    "description": "Use your personal EverRouter prepaid API key to run 37 molecular design endpoints—folding, binder design, GPU GNINA docking, OpenMM MD, retrosynthesis, OpenADMET, and free supplier sourcing—with per-task approval."
+                    "summary": "Query ESM Atlas, fold complexes with ESMFold2, and score mutations with ESMC.",
+                    "description": "Connect your Biohub account via OAuth to search the ESM Atlas (predicted structures, clusters, and SAE features), fold proteins and biomolecular complexes with ESMFold2, and score or scan mutations with ESMC."
                   },
                   "zh": {
-                    "summary": "接入个人 EverRouter Key，一键调用 37 个分子设计云端模型",
-                    "description": "使用个人 EverRouter 预付 API Key 调用 37 个分子与蛋白设计云端模型（折叠、结合蛋白设计、GPU 对接、分子动力学、逆合成、ADMET 及免费化合物查价），付费任务提交前需确认。"
+                    "summary": "连接 Biohub，查 ESM Atlas、ESMFold2 折叠与突变打分",
+                    "description": "通过 OAuth 连接你的 Biohub 官方账号，免费检索 ESM Atlas 蛋白结构、簇与 SAE 可解释特征，并调用 ESMFold2 预测蛋白/复合物三维结构及 ESMC 评估突变耐受度。"
                   }
                 }
               }
             },
-            "sandboxSkills": {
-              "everrouter-protein-design": false,
-              "everrouter-docking-and-md": false,
-              "everrouter-medchem-and-sourcing": false
+            "reviewedBy": "guchen",
+            "reviewedAt": "2027-01-01"
+          }
+        }
+      }
+    },
+    {
+      "name": "tamarind-bio",
+      "source": "./plugins/tamarind-bio",
+      "description": "Connect your Tamarind Bio account via OAuth 2.0 to run 250+ cloud computational biology and molecular design tools (AlphaFold, Boltz, Chai-1, RFdiffusion, GROMACS, and more).",
+      "category": "AI4Science models",
+      "metadata": {
+        "tumbleweed": {
+          "origin": "official",
+          "status": "listed",
+          "featured": true,
+          "review": {
+            "network": [],
+            "credentials": [
+              {
+                "id": "tamarind-bio",
+                "kind": "oauth2",
+                "label": "Tamarind Bio account",
+                "inject": {
+                  "kind": "mcp",
+                  "server": "tamarind-bio"
+                }
+              }
+            ],
+            "oauth": {
+              "tamarind-bio": "tamarind-bio"
+            },
+            "connectors": {
+              "tamarind-bio": {
+                "title": "Tamarind Bio",
+                "description": "Official Tamarind Bio MCP server for 250+ hosted structural biology, protein design, docking, and molecular dynamics tools via your Tamarind Bio account.",
+                "logo": "logos/tamarind-bio.svg",
+                "display": {
+                  "en": {
+                    "summary": "Run 250+ cloud protein design, folding, docking, and MD tools via Tamarind Bio.",
+                    "description": "Connect your Tamarind Bio account via OAuth to discover tool schemas, submit jobs, and retrieve outputs across 250+ computational biology tools including AlphaFold, Boltz, Chai-1, RFdiffusion, and GROMACS."
+                  },
+                  "zh": {
+                    "summary": "连接 Tamarind Bio，调用 250+ 云端折叠、设计与对接工具",
+                    "description": "通过 OAuth 连接你的 Tamarind Bio 官方账号，调用 250 余种云端计算生物学与分子设计工具（涵盖 AlphaFold、Boltz、Chai-1、RFdiffusion、GROMACS 等），支持作业提交、状态追踪与结果获取。"
+                  }
+                }
+              }
             },
             "reviewedBy": "guchen",
-            "reviewedAt": "2026-12-03"
+            "reviewedAt": "2027-01-01"
           }
         }
       }

@@ -1,7 +1,7 @@
 {
   "$schema": "./vocabularies.schema.json",
   "$comment": "Controlled vocabularies of research metadata (ADR 0041). Terms are permanent once a plugin uses them: add freely, and raise `version` when one is removed or renamed. Tools are package or command names as the toolchain image's tools.json lists them.",
-  "version": 1,
+  "version": 2,
   "domains": [
     {
       "id": "admet",
@@ -154,6 +154,13 @@
       "category": "proteins",
       "homepage": "https://thebiogrid.org",
       "description": "Curated protein, genetic, and chemical interactions across major model organisms and humans."
+    },
+    {
+      "id": "biohub",
+      "title": "Biohub",
+      "category": "proteins",
+      "homepage": "https://biohub.ai",
+      "description": "Biohub platform for ESM Atlas, ESMFold2 all-atom folding, ESMC mutation scoring, and life-science workflows."
     },
     {
       "id": "biorxiv",
@@ -327,13 +334,6 @@
     {
       "id": "eva",
       "title": "Eva"
-    },
-    {
-      "id": "everrouter",
-      "title": "EverRouter",
-      "category": "chemistry",
-      "homepage": "https://everrouter.quantabricks.xyz",
-      "description": "Curated molecular design endpoints (protein folding & ensembles, binder design, GPU GNINA docking, OpenMM/orb-mol MD, retrosynthesis, OpenADMET, CSP, OCR, and read-only wet-lab sourcing) via QuantaBricks EverRouter."
     },
     {
       "id": "expression-atlas",
@@ -685,6 +685,13 @@
       "homepage": "https://www.synapse.org",
       "icon": "https://www.synapse.org/favicon.png",
       "description": "Shared research datasets from collaborative biomedical projects."
+    },
+    {
+      "id": "tamarind-bio",
+      "title": "Tamarind Bio",
+      "category": "proteins",
+      "homepage": "https://www.tamarind.bio",
+      "description": "Cloud computational biology and molecular design platform offering 250+ structure prediction, binder design, docking, and MD tools."
     },
     {
       "id": "tpmi",
@@ -2891,25 +2898,6 @@
       "hosts": [
         "api.chem-space.com",
         "*.chem-space.com"
-      ]
-    },
-    {
-      "id": "everrouter",
-      "title": "EverRouter API",
-      "kind": "api_key",
-      "homepage": "https://everrouter.quantabricks.xyz/api",
-      "help": "Personal EverRouter prepaid API key (hub_...) for curated molecular design endpoints and read-only wet-lab sourcing.",
-      "envVar": "EVERROUTER_API_KEY",
-      "terms": {
-        "url": "https://everrouter.quantabricks.xyz/terms.html",
-        "summary": {
-          "en": "EverRouter is a third-party compute gateway operated by QuantaBricks LLC that routes submitted molecular inputs to external providers. Tumbleweed Scientific makes no guarantee regarding third-party data privacy or retention, and paid compute requests deduct from your EverRouter credit balance.",
-          "zh": "EverRouter 是由 QuantaBricks LLC 运营的第三方分子计算路由平台，会将提交的分子结构与参数转发至上游算力提供方。科学风滚草无法对第三方数据隐私或留存提供保障，付费计算请求将从您的 EverRouter 预付余额中扣费。"
-        }
-      },
-      "hosts": [
-        "ai-gateway.tumbleweedscientific.com",
-        "everrouter.quantabricks.xyz"
       ]
     },
     {

@@ -1,0 +1,35 @@
+{
+  "name": "biohub",
+  "displayName": "Biohub",
+  "version": "1.0.0",
+  "description": "Connect your Biohub account via OAuth 2.0 to search the ESM Atlas (structures, clusters, and SAE features), fold proteins and biomolecular complexes with ESMFold2, and score mutations with ESMC.",
+  "author": {
+    "name": "Tumbleweed Scientific"
+  },
+  "homepage": "https://biohub.ai",
+  "license": "Apache-2.0",
+  "metadata": {
+    "tumbleweed": {
+      "domains": [
+        "third-party-platforms",
+        "structural-biology",
+        "protein-design"
+      ],
+      "maturity": "beta",
+      "connectors": {
+        "biohub": {
+          "dataSources": [
+            "biohub"
+          ],
+          "domains": [
+            "third-party-platforms"
+          ],
+          "homepage": "https://biohub.ai",
+          "toolLoading": "lazy",
+          "terms": "https://biohub.org/terms-of-use/",
+          "cost": "ESM Atlas is free; ESMFold2 folding and ESMC scoring use your Biohub account credits."
+        }
+      }
+    }
+  }
+}
